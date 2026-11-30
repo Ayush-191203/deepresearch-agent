@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import time
 from collections import deque
 from contextlib import asynccontextmanager
@@ -97,7 +98,11 @@ def runs(req: Request) -> RunManager:
 # ------------------------------------------------------------------ routes
 @app.get("/health")
 async def health() -> dict:
-    return {"status": "ok", "llm_configured": bool(settings.llm_api_key)}
+    return {
+        "status": "ok",
+        "llm_configured": bool(settings.llm_api_key),
+        "version": os.getenv("RENDER_GIT_COMMIT", "dev")[:7],
+    }
 
 
 @app.get("/api/config")

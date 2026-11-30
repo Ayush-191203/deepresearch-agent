@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import { theme } from '#lib/app.svelte.ts';
 	import type { AgentGraph, NodeStatus } from '#lib/three/agentGraph.ts';
+	import { onFirstInteraction } from '#lib/interaction.ts';
 
 	let {
 		mode = 'hero',
@@ -29,13 +30,28 @@
 		return { destroy: () => labelEls.delete(id) };
 	}
 
-	/** Real GPU only: software rasterisers (SwiftShader, llvmpipe) would make the page janky. */
+	/**
+	 * Real GPU only: software rasterisers (SwiftShader, llvmpipe) would make the page janky.
+	 * Creating a probe context costs up to ~1 s on GPU-less machines, so it runs only after the
+	 * first interaction and the answer is cached for the session.
+	 */
 	function webglOk() {
 		try {
 			if (localStorage.getItem('force3d') === '1') return true;
+			const cached = sessionStorage.getItem('webgl-ok');
+			if (cached) return cached === '1';
 		} catch {
 			/* storage blocked */
 		}
+		const ok = probe();
+		try {
+			sessionStorage.setItem('webgl-ok', ok ? '1' : '0');
+		} catch {
+			/* storage blocked */
+		}
+		return ok;
+	}
+	function probe() {
 		try {
 			const c = document.createElement('canvas');
 			const gl = (c.getContext('webgl2') || c.getContext('webgl')) as WebGLRenderingContext | null;
@@ -51,9 +67,9 @@
 
 	onMount(() => {
 		let disposed = false;
-		if (!webglOk()) return;
 		const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 		const boot = async () => {
+			if (disposed || !webglOk()) return;
 			const { createAgentGraph } = await import('#lib/three/agentGraph.ts');
 			if (disposed || !canvas) return;
 			graph = createAgentGraph(canvas, {
@@ -67,29 +83,12 @@
 			lastN = researchers;
 			graph.setStates(states);
 		};
-		// Never compete with first paint: wait for load, then the first interaction or ~5 s,
-		// then an idle slot. Until then the static orb composition is shown.
-		const ric = (window as any).requestIdleCallback ?? ((f: () => void) => setTimeout(f, 200));
-		const events = ['pointermove', 'pointerdown', 'keydown', 'scroll', 'touchstart'] as const;
-		let started = false;
-		let timer: ReturnType<typeof setTimeout>;
-		const go = () => {
-			if (started) return;
-			started = true;
-			clearTimeout(timer);
-			events.forEach((e) => removeEventListener(e, go));
-			ric(boot, { timeout: 2000 });
-		};
-		const arm = () => {
-			events.forEach((e) => addEventListener(e, go, { once: true, passive: true }));
-			timer = setTimeout(go, 5000);
-		};
-		if (document.readyState === 'complete') arm();
-		else addEventListener('load', arm, { once: true });
+		// Decorative 3D waits for the first real interaction (mouse, touch, scroll, key), then an idle
+		// slot. Until then the static SVG network is shown. Never competes with loading.
+		const ric = (window as any).requestIdleCallback ?? ((f: () => void) => setTimeout(f, 50));
+		const cancel = onFirstInteraction(() => ric(boot, { timeout: 1000 }));
 		return () => {
-			clearTimeout(timer);
-			events.forEach((e) => removeEventListener(e, go));
-			removeEventListener('load', arm);
+			cancel();
 			disposed = true;
 			graph?.dispose();
 			graph = null;

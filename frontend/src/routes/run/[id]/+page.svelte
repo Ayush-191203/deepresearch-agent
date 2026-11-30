@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { untrack } from 'svelte';
 	import { page } from '$app/state';
 	import { api, ApiError } from '#lib/api.ts';
 	import { history, server } from '#lib/app.svelte.ts';
@@ -85,13 +86,15 @@
 	// keep local history + tab in sync with the run
 	$effect(() => {
 		if (!run || run.isDemo) return;
-		history.upsert({
+		const entry = {
 			id: run.id,
 			question: run.question,
 			status: run.status,
 			cost_usd: run.usage.cost_usd,
 			latency_s: run.latency
-		});
+		};
+		// upsert reads + writes history.items; untracked so this effect only depends on the run
+		untrack(() => history.upsert(entry));
 	});
 	$effect(() => {
 		if (run?.report && run.status === 'done') tab = 'report';

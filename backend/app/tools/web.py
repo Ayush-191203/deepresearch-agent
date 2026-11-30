@@ -106,9 +106,13 @@ class LiveWebTools:
         if cached := await self.cache.get(key):
             return [SearchHit(**h) for h in json.loads(cached)], True
         n = self.s.search_results_per_query
+        raw: list[SearchHit] = []
         if self.s.tavily_api_key:
-            raw = await self._tavily(query, n)
-        else:
+            try:
+                raw = await self._tavily(query, n)
+            except httpx.HTTPError as e:  # out of credits / outage: degrade to keyless search
+                log.warning("tavily_failed_fallback", error=str(e)[:200])
+        if not raw:
             raw = await self._ddg(query, n)
         hits = filter_hits(query, raw)
         if len(hits) < 2:  # keyless engines can return junk from datacenter IPs: add Wikipedia
@@ -123,7 +127,8 @@ class LiveWebTools:
     async def _tavily(self, query: str, n: int) -> list[SearchHit]:
         r = await self.http.post(
             "https://api.tavily.com/search",
-            json={"api_key": self.s.tavily_api_key, "query": query, "max_results": n},
+            headers={"Authorization": f"Bearer {self.s.tavily_api_key}"},
+            json={"api_key": self.s.tavily_api_key, "query": query, "max_results": n, "search_depth": "basic"},
         )
         r.raise_for_status()
         return [

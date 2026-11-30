@@ -154,7 +154,7 @@ Tests need no keys: `cd backend && uv run pytest` (the graph runs against a fake
 2. Render dashboard → **New → Blueprint** → select the repo. [`render.yaml`](render.yaml) creates:
    - `deepresearch-api`: Docker web service (free), health check `/health`
    - `deepresearch-agent`: static site with SPA rewrite and immutable caching for hashed assets
-3. Enter `GEMINI_API_KEY` when prompted (optionally `TAVILY_API_KEY`) → **Apply**.
+3. Enter `GEMINI_API_KEY` and `TAVILY_API_KEY` when prompted → **Apply**. Tavily's free tier (1,000 searches/month) is needed in the cloud: keyless search engines block or return junk to datacenter IPs (locally, keyless DuckDuckGo works).
 4. If Render gives your services different URLs, update `CORS_ORIGINS` (API) and `VITE_API_URL` (static site) and redeploy.
 
 ## Project structure
@@ -174,7 +174,7 @@ frontend/
 
 ## Limitations & future work
 
-- **Search quality is the ceiling.** Keyless DuckDuckGo sometimes returns thin or SEO-heavy results; Tavily (one env var) is noticeably better. Coverage misses in the eval are mostly retrieval misses, not writing misses.
+- **Search quality is the ceiling.** Keyless search works from a home connection but is blocked from cloud IPs (on Render it returned nothing — or unrelated, unsafe pages, now filtered by a blocklist + relevance gate), so the deployed demo uses Tavily. The published eval ran locally with DuckDuckGo.
 - **Credibility scoring is heuristic** (domain lists, institutional TLDs, HTTPS) — transparent but shallow. Next: cross-source agreement and publication dates.
 - **The judge is an LLM.** Coverage/faithfulness are LLM-judged against hand-written key points; treat them as indicative, and see the per-question table for what was missed.
 - **Single-process runtime.** Run state and SSE fan-out live in one worker (fine for the free tier). Horizontal scaling would need Postgres checkpoints + Redis pub/sub for events.

@@ -41,6 +41,8 @@ export class RunState {
 	startedAt = $state<number | null>(null);
 	lastSeq = -1;
 	isDemo = $state(false);
+	/** true once events arrive over SSE: then time with the browser clock (server clock may be skewed) */
+	live = false;
 
 	totalTokens = $derived(this.usage.prompt_tokens + this.usage.completion_tokens);
 	sourceCount = $derived(Object.keys(this.sources).length);
@@ -72,9 +74,9 @@ export class RunState {
 				if (d.question) this.question = d.question;
 				if (d.status === 'planning') {
 					this.planner = 'running';
-					this.startedAt ??= Date.parse(e.ts);
+					this.startedAt ??= this.live ? Date.now() : Date.parse(e.ts);
 				}
-				if (d.status === 'researching') this.startedAt = Date.parse(e.ts);
+				if (d.status === 'researching') this.startedAt = this.live ? Date.now() : Date.parse(e.ts);
 				if (d.latency_s != null) this.latency = d.latency_s;
 				if (d.error) this.error = d.error;
 				break;
@@ -199,6 +201,7 @@ export function connect(run: RunState, onError: (msg: string) => void): () => vo
 	let closed = false;
 	let retries = 0;
 
+	run.live = true;
 	const open = () => {
 		if (closed) return;
 		es = new EventSource(api.eventsUrl(run.id, run.lastSeq));

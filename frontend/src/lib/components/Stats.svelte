@@ -12,7 +12,7 @@
 		return () => clearInterval(t);
 	});
 
-	const seconds = $derived(run.latency ?? (run.startedAt && !run.isDemo ? (now - run.startedAt) / 1000 : null));
+	const seconds = $derived(run.latency ?? (run.startedAt && !run.isDemo ? Math.max(0, (now - run.startedAt) / 1000) : null));
 	const items = $derived<{ icon: IconName; label: string; value: string; title: string }[]>([
 		{ icon: 'coins', label: 'Cost', value: fmtCost(run.usage.cost_usd), title: 'LLM cost at list price for this run' },
 		{

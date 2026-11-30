@@ -1,0 +1,1558 @@
+{
+ "question": "What is the EU AI Act's risk-based classification, and when do obligations for general-purpose AI models apply?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What are the four risk tiers in the EU AI Act's risk-based classification framework?",
+   "rationale": "This question addresses the core definition and categorization of the EU AI Act's risk-based approach."
+  },
+  {
+   "id": "q2",
+   "question": "What specific criteria and thresholds define general-purpose AI (GPAI) models under the EU AI Act?",
+   "rationale": "This question clarifies which AI models fall under the regulatory definition of general-purpose AI."
+  },
+  {
+   "id": "q3",
+   "question": "When do the compliance obligations and enforcement timelines apply to general-purpose AI models under the EU AI Act?",
+   "rationale": "This question determines the exact dates and timelines when obligations become effective for GPAI models."
+  }
+ ],
+ "sources": {
+  "s_d28d53b1e1": {
+   "id": "s_d28d53b1e1",
+   "url": "https://www.jaggaer.com/blog/eu-ai-act-risk-categories",
+   "title": "EU AI Act Risk Categories: The 4 Tiers Explained 2026",
+   "domain": "jaggaer.com",
+   "snippet": "Jul 30, 2026 \u00b7 The EU AI Act classifies every in-scope AI system into one of four risk tiers: unacceptable, high, limited, or minimal. The higher the potential harm to rights and safety, the stricter the obligations.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_fc484bc712": {
+   "id": "s_fc484bc712",
+   "url": "https://deeploy.ai/eu-ai-act-hub/articles/eu-ai-act-risk-classification-4-tier-system/",
+   "title": "EU AI Act risk classification: 4-tier system explained",
+   "domain": "deeploy.ai",
+   "snippet": "Jul 31, 2026 \u00b7 The EU AI Act classifies every AI system into one of four risk tiers: unacceptable, high, limited, and minimal. The tier your system falls into determines your compliance obligations, documentation requirements, and exposure to fines. Risk classification is not optional, and it is not",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_0df6823c13": {
+   "id": "s_0df6823c13",
+   "url": "https://confir.eu/ai-risk-classification",
+   "title": "EU AI Act Risk Classification: The 4 Tiers Explained (2026)",
+   "domain": "confir.eu",
+   "snippet": "The EU AI Act sorts every AI system into one of four risk tiers \u2014 prohibited, high-risk, limited-risk, or minimal-risk \u2014 and attaches obligations to the top two.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_64b5d219a2": {
+   "id": "s_64b5d219a2",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+   "title": "Guidelines for providers of general-purpose AI models",
+   "domain": "digital-strategy.ec.europa.eu",
+   "snippet": "5 days ago \u00b7 From 2 August 2026, the Commission\u2019s enforcement powers enter into application. The Commission will enforce compliance with the obligations for providers of GPAI models, including with fines. By 2 August 2027, providers of GPAI models placed on the market before 2 August 2025 must compl",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_c9f34d2536": {
+   "id": "s_c9f34d2536",
+   "url": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers",
+   "title": "General-Purpose AI Models in the AI Act \u2013 Questions & Answers",
+   "domain": "digital-strategy.ec.europa.eu",
+   "snippet": "Sep 9, 2025 \u00b7 Based on Article 56 of the AI Act, the General-Purpose AI Code of Practice details the manner in which providers of general-purpose AI models and of general-purpose AI models with systemic risk may comply with their obligations under the AI Act.",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_f5ae5b199d": {
+   "id": "s_f5ae5b199d",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/resource/guidelines-scope-obligations-general-purpose-ai-models-0",
+   "title": "Guidelines on the scope of the obligations for general-purpose AI models",
+   "domain": "ai-act-service-desk.ec.europa.eu",
+   "snippet": "The Commission has issued guidelines to clarify the scope of the obligations for providers of general-purpose AI models under the AI Act. These obligations enter into application on 2 August 2025.",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_6ca9838164": {
+   "id": "s_6ca9838164",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+   "title": "Timeline for the Implementation of the EU AI Act",
+   "domain": "ai-act-service-desk.ec.europa.eu",
+   "snippet": "Aug 1, 2024 \u00b7 The EU\u2019s AI Act legislation applies progressively, with a full roll-out of the main application milestones foreseen by 2 August 2028. The timeline takes into account the AI Act amendments introduced by Digital Omnibus on AI.",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_816e7c9f51": {
+   "id": "s_816e7c9f51",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start",
+   "title": "When does enforcement start?",
+   "domain": "ai-act-service-desk.ec.europa.eu",
+   "snippet": "Aug 2, 2026 \u00b7 The rules for high-risk AI systems set out in Annex III to the AI Act will apply from 2 December 2027 and the rules for high-risk AI systems embedded into regulated products will apply from 2 August 2028.",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "The EU AI Act categorizes AI systems into four risk tiers: unacceptable, high, limited, and minimal.",
+   "quote": "The EU AI Act classifies every in-scope AI system into one of four risk tiers: unacceptable, high, limited, or minimal.",
+   "source_id": "s_d28d53b1e1",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states the act classifies every system into four risk tiers: unacceptable, high, limited, or minimal, perfectly matching the claim."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "The four risk tiers in the classification framework are prohibited (unacceptable), high-risk, limited-risk, and minimal-risk.",
+   "quote": "The EU AI Act sorts every AI system into one of four risk tiers \u2014 prohibited, high-risk, limited-risk, or minimal-risk \u2014 and attaches obligations to the top two.",
+   "source_id": "s_0df6823c13",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote lists the exact four tiers mentioned in the claim (prohibited/unacceptable, high-risk, limited-risk, minimal-risk)."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "The EU AI Act defines a general-purpose AI model as an AI model that displays significant generality, is capable of competently performing a wide range of distinct tasks regardless of how it is placed on the market, and can be integrated into a variety of downstream systems or applications.",
+   "quote": "The AI Act defines a general-purpose AI model as \u201can AI model, including where such an AI model is trained with a large amount of data using self-supervision at scale, that displays significant generality and is capable of competently performing a wide range of distinct tasks regardless of the way the model is placed on the market and that can be integrated into a variety of downstream systems or applications\u201d (Article 3(63) AI Act).",
+   "source_id": "s_c9f34d2536",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote provides the verbatim definition of a general-purpose AI model matching the claim."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "According to recital 98 of the AI Act, models with at least a billion parameters trained with a large amount of data using self-supervision at scale should be considered to display significant generality.",
+   "quote": "According to recital 98 AI Act, \u201cwhereas the generality of a model could, inter alia, also be determined by a number of parameters, models with at least a billion of parameters and trained with a large amount of data using self-supervision at scale should be considered to display significant generality and to competently perform a wide range of distinctive tasks.\u201d",
+   "source_id": "s_c9f34d2536",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the claim referencing recital 98 and the parameters threshold."
+  },
+  {
+   "id": "q2.r0.3",
+   "subquestion_id": "q2",
+   "claim": "Large generative AI models are noted as typical examples of general-purpose AI models due to their flexible generation of content like text, audio, images, or video.",
+   "quote": "Recital 99 AI Act adds that \u201clarge generative AI models are a typical example for a general-purpose AI model, given that they allow for flexible generation of content, such as in the form of text, audio, images or video, that can readily accommodate a wide range of distinctive tasks.\u201d",
+   "source_id": "s_c9f34d2536",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms recital 99's mention of large generative AI models as typical examples due to content generation."
+  },
+  {
+   "id": "q2.r0.4",
+   "subquestion_id": "q2",
+   "claim": "An indicative criterion provided by Commission guidelines for a general-purpose AI model is that its training compute is greater than 10^23 FLOP and it generates language, text-to-image, or text-to-video.",
+   "quote": "The Commission provides further clarification in section 2.1 of its guidelines on the scope of the obligations for general-purpose AI models. Notably, an indicative criterion for a model to be considered a general-purpose AI model is that its training compute is greater than 10^23 FLOP and it can generate language (whether in the form of text or audio), text-to-image, or text-to-video.",
+   "source_id": "s_c9f34d2536",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the indicative criterion involving >10^23 FLOP and specific generation types."
+  },
+  {
+   "id": "q2.r0.5",
+   "subquestion_id": "q2",
+   "claim": "A general-purpose AI model is classified as having systemic risk if it is one of the most advanced models at that point in time or has an equivalent impact under Article 51(1) of the AI Act.",
+   "quote": "Accordingly, the AI Act classifies a general-purpose AI model as a general-purpose AI model with systemic risk if it is one of the most advanced models at that point in time or if it has an equivalent impact (Article 51(1) AI Act).",
+   "source_id": "s_c9f34d2536",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim about classifying a GPAI model with systemic risk based on being the most advanced or having equivalent impact."
+  },
+  {
+   "id": "q2.r0.6",
+   "subquestion_id": "q2",
+   "claim": "The AI Act establishes a cumulative quantitative training threshold of 10^25 floating-point operations (FLOP) to capture models with systemic risk.",
+   "quote": "To capture the most advanced models, i.e. models that match or exceed the capabilities recorded in the most advanced models so far, the AI Act lays down a threshold of 10^25 floating-point operations (FLOP) used for training the model (Article 51(1)(a) and (2) AI Act).",
+   "source_id": "s_c9f34d2536",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote verifies the threshold of 10^25 FLOP for models with systemic risk."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "Obligations for providers of general-purpose AI models entered into application on 2 August 2025.",
+   "quote": "These obligations entered into application on 2 August 2025.",
+   "source_id": "s_64b5d219a2",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states the obligations entered into application on 2 August 2025."
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "From 2 August 2026, the Commission\u2019s enforcement powers for general-purpose AI models enter into application, including fines.",
+   "quote": "From 2 August 2026, the Commission\u2019s enforcement powers enter into application. The Commission will enforce compliance with the obligations for providers of GPAI models, including with fines.",
+   "source_id": "s_64b5d219a2",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim regarding the 2 August 2026 enforcement powers."
+  },
+  {
+   "id": "q3.r0.3",
+   "subquestion_id": "q3",
+   "claim": "Providers of general-purpose AI models placed on the market before 2 August 2025 must comply by 2 August 2027.",
+   "quote": "By 2 August 2027, providers of GPAI models placed on the market before 2 August 2025 must comply.",
+   "source_id": "s_64b5d219a2",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms the compliance deadline of 2 August 2027 for models placed on the market before 2 August 2025."
+  },
+  {
+   "id": "q3.r0.4",
+   "subquestion_id": "q3",
+   "claim": "Providers of the most advanced models posing systemic risks are legally obliged to notify the AI Office of these models starting from 2 August 2025.",
+   "quote": "In particular, providers of the most advanced models, i.e. those that pose systemic risks, are legally obliged to notify the AI Office of these models.",
+   "source_id": "s_64b5d219a2",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote states providers are obliged to notify the AI Office, but the specific start date of 'starting from 2 August 2025' is not mentioned in the quote."
+  }
+ ],
+ "report": {
+  "markdown": "# EU AI Act: Risk Classification and General-Purpose AI Obligations\n\nThe EU AI Act classifies AI systems into four distinct risk tiers and establishes a defined framework for the criteria and enforcement timelines of general-purpose AI models. Obligations for providers of general-purpose AI models began entering into application on 2 August 2025, with specific enforcement powers and grandfathering deadlines extending through 2027 [4].\n\n## Key findings\n- The EU AI Act categorizes AI systems into four tiers: unacceptable (or prohibited), high-risk, limited-risk, and minimal-risk [1][2].\n- General-purpose AI models are defined by significant generality, the ability to competently perform a wide range of distinct tasks, and integration capabilities into downstream systems [3].\n- Quantitative criteria for general-purpose AI include models with at least a billion parameters or those using greater than 10^23 FLOP for training [3].\n- Models with systemic risk are captured by a cumulative quantitative threshold of 10^25 FLOP or by being one of the most advanced models [3].\n- Obligations for general-purpose AI model providers entered into application on 2 August 2025, with Commission enforcement powers starting on 2 August 2026 [4].\n- Providers of general-purpose AI models placed on the market before 2 August 2025 have until 2 August 2027 to comply [4].\n\n## Risk-Based Classification Framework\nThe EU AI Act sorts every in-scope AI system into one of four risk tiers [1][2]. While sources use slightly overlapping terminology, the four categories are unacceptable (or prohibited), high-risk, limited-risk, and minimal-risk [1][2]. Obligations are attached specifically to the top tiers of this classification framework [2].\n\n## Criteria and Thresholds for General-Purpose AI Models\nA general-purpose AI model is defined as an AI model trained with a large amount of data using self-supervision at scale that displays significant generality, can competently perform a wide range of distinct tasks regardless of how it is placed on the market, and can be integrated into various downstream systems or applications [3]. Generality is indicated by models with at least a billion parameters, or those with training compute greater than 10^23 FLOP that generate language, text-to-image, or text-to-video [3]. Large generative AI models are noted as typical examples because they allow flexible content generation across text, audio, images, and video [3]. \n\nFurthermore, a general-purpose AI model is classified as carrying systemic risk if it is one of the most advanced models at that point in time, has an equivalent impact, or meets a cumulative quantitative training threshold of 10^25 floating-point operations (FLOP) [3].\n\n## Enforcement Timelines and Obligations\nObligations for providers of general-purpose AI models officially entered into application on 2 August 2025 [4]. Starting from this same date, providers of the most advanced models that pose systemic risks are legally obliged to notify the AI Office [4]. The European Commission\u2019s enforcement powers\u2014including the ability to issue fines for non-compliance\u2014enter into application on 2 August 2026 [4]. For providers whose general-purpose AI models were already placed on the market before 2 August 2025, compliance is required by 2 August 2027 [4].\n\n## Gaps and caveats\nThe provided evidence does not detail the specific compliance obligations or requirements attached to each of the four non-GPAI risk tiers, noting only that obligations attach to the top tiers [2]. Additionally, the exact details of how the AI Office processes notifications for models posing systemic risks beyond the August 2025 timeline are not fully established in the text.",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_d28d53b1e1",
+    "url": "https://www.jaggaer.com/blog/eu-ai-act-risk-categories",
+    "title": "EU AI Act Risk Categories: The 4 Tiers Explained 2026",
+    "domain": "jaggaer.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "The EU AI Act classifies every in-scope AI system into one of four risk tiers: unacceptable, high, limited, or minimal."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_0df6823c13",
+    "url": "https://confir.eu/ai-risk-classification",
+    "title": "EU AI Act Risk Classification: The 4 Tiers Explained (2026)",
+    "domain": "confir.eu",
+    "credibility_label": "medium",
+    "quotes": [
+     "The EU AI Act sorts every AI system into one of four risk tiers \u2014 prohibited, high-risk, limited-risk, or minimal-risk \u2014 and attaches obligations to the top two."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_c9f34d2536",
+    "url": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers",
+    "title": "General-Purpose AI Models in the AI Act \u2013 Questions & Answers",
+    "domain": "digital-strategy.ec.europa.eu",
+    "credibility_label": "high",
+    "quotes": [
+     "The AI Act defines a general-purpose AI model as \u201can AI model, including where such an AI model is trained with a large amount of data using self-supervision at scale, that displays significant generality and is capable of competently performing a wide range of distinct tasks regardless of the way the model is placed on the market and that can be integrated into a variety of downstream systems or applications\u201d (Article 3(63) AI Act).",
+     "According to recital 98 AI Act, \u201cwhereas the generality of a model could, inter alia, also be determined by a number of parameters, models with at least a billion of parameters and trained with a large amount of data using self-supervision at scale should be considered to display significant generality and to competently perform a wide range of distinctive tasks.\u201d",
+     "Recital 99 AI Act adds that \u201clarge generative AI models are a typical example for a general-purpose AI model, given that they allow for flexible generation of content, such as in the form of text, audio, images or video, that can readily accommodate a wide range of distinctive tasks.\u201d",
+     "The Commission provides further clarification in section 2.1 of its guidelines on the scope of the obligations for general-purpose AI models. Notably, an indicative criterion for a model to be considered a general-purpose AI model is that its training compute is greater than 10^23 FLOP and it can generate language (whether in the form of text or audio), text-to-image, or text-to-video.",
+     "Accordingly, the AI Act classifies a general-purpose AI model as a general-purpose AI model with systemic risk if it is one of the most advanced models at that point in time or if it has an equivalent impact (Article 51(1) AI Act).",
+     "To capture the most advanced models, i.e. models that match or exceed the capabilities recorded in the most advanced models so far, the AI Act lays down a threshold of 10^25 floating-point operations (FLOP) used for training the model (Article 51(1)(a) and (2) AI Act)."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_64b5d219a2",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+    "title": "Guidelines for providers of general-purpose AI models",
+    "domain": "digital-strategy.ec.europa.eu",
+    "credibility_label": "high",
+    "quotes": [
+     "These obligations entered into application on 2 August 2025.",
+     "From 2 August 2026, the Commission\u2019s enforcement powers enter into application. The Commission will enforce compliance with the obligations for providers of GPAI models, including with fines.",
+     "By 2 August 2027, providers of GPAI models placed on the market before 2 August 2025 must comply.",
+     "In particular, providers of the most advanced models, i.e. those that pose systemic risks, are legally obliged to notify the AI Office of these models."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.905,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 11496,
+  "completion_tokens": 3300,
+  "llm_calls": 6,
+  "cost_usd": 0.011699
+ },
+ "tool_calls": 12,
+ "notes": [],
+ "latency_s": 22.51,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:09:10.511+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:09:11.872+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 291,
+    "completion_tokens": 212,
+    "llm_calls": 1,
+    "cost_usd": 0.000617
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:09:11.872+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 3
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:09:11.876+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What are the four risk tiers in the EU AI Act's risk-based classification framework?",
+      "rationale": "This question addresses the core definition and categorization of the EU AI Act's risk-based approach."
+     },
+     {
+      "id": "q2",
+      "question": "What specific criteria and thresholds define general-purpose AI (GPAI) models under the EU AI Act?",
+      "rationale": "This question clarifies which AI models fall under the regulatory definition of general-purpose AI."
+     },
+     {
+      "id": "q3",
+      "question": "When do the compliance obligations and enforcement timelines apply to general-purpose AI models under the EU AI Act?",
+      "rationale": "This question determines the exact dates and timelines when obligations become effective for GPAI models."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:09:11.910+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What are the four risk tiers in the EU AI Act's risk-based classification framework?",
+     "rationale": "This question addresses the core definition and categorization of the EU AI Act's risk-based approach."
+    },
+    "query": "What are the four risk tiers in the EU AI Act's risk-based classification framework?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:09:11.910+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "What specific criteria and thresholds define general-purpose AI (GPAI) models under the EU AI Act?",
+     "rationale": "This question clarifies which AI models fall under the regulatory definition of general-purpose AI."
+    },
+    "query": "What specific criteria and thresholds define general-purpose AI (GPAI) models under the EU AI Act?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:09:11.910+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "When do the compliance obligations and enforcement timelines apply to general-purpose AI models under the EU AI Act?",
+     "rationale": "This question determines the exact dates and timelines when obligations become effective for GPAI models."
+    },
+    "query": "When do the compliance obligations and enforcement timelines apply to general-purpose AI models under the EU AI Act?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:09:14.023+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What are the four risk tiers in the EU AI Act's risk-based classification framework?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:09:14.918+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "What specific criteria and thresholds define general-purpose AI (GPAI) models under the EU AI Act?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:09:15.687+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:09:15.687+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_64b5d219a2",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+     "title": "Guidelines for providers of general-purpose AI models",
+     "domain": "digital-strategy.ec.europa.eu",
+     "snippet": "5 days ago \u00b7 The Commission has issued guidelines to clarify the scope of the obligations for providers of general-purpose AI models under the AI Act. These obligations entered into application on 2 August 2025.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:09:15.687+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:09:15.687+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_c9f34d2536",
+     "url": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers",
+     "title": "General-Purpose AI Models in the AI Act \u2013 Questions & Answers",
+     "domain": "digital-strategy.ec.europa.eu",
+     "snippet": "Sep 9, 2025 \u00b7 Based on Article 56 of the AI Act, the General-Purpose AI Code of Practice details the manner in which providers of general-purpose AI models and of general-purpose AI models with systemic risk may comply with their obligations under the AI Act.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:09:15.688+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/resource/guidelines-scope-obligations-general-purpose-ai-models-0",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:09:15.688+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_f5ae5b199d",
+     "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/resource/guidelines-scope-obligations-general-purpose-ai-models-0",
+     "title": "Guidelines on the scope of the obligations for general-purpose AI models",
+     "domain": "ai-act-service-desk.ec.europa.eu",
+     "snippet": "The Commission has issued guidelines to clarify the scope of the obligations for providers of general-purpose AI models under the AI Act. These obligations enter into application on 2 August 2025.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:09:15.707+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.jaggaer.com/blog/eu-ai-act-risk-categories",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:09:15.707+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_d28d53b1e1",
+     "url": "https://www.jaggaer.com/blog/eu-ai-act-risk-categories",
+     "title": "EU AI Act Risk Categories: The 4 Tiers Explained 2026",
+     "domain": "jaggaer.com",
+     "snippet": "Jul 30, 2026 \u00b7 The EU AI Act classifies every in-scope AI system into one of four risk tiers: unacceptable, high, limited, or minimal. The higher the potential harm to rights and safety, the stricter the obligations.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:09:15.707+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://deeploy.ai/eu-ai-act-hub/articles/eu-ai-act-risk-classification-4-tier-system/",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:09:15.707+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_fc484bc712",
+     "url": "https://deeploy.ai/eu-ai-act-hub/articles/eu-ai-act-risk-classification-4-tier-system/",
+     "title": "EU AI Act risk classification: 4-tier system explained",
+     "domain": "deeploy.ai",
+     "snippet": "Jul 31, 2026 \u00b7 The EU AI Act classifies every AI system into one of four risk tiers: unacceptable, high, limited, and minimal. The tier your system falls into determines your compliance obligations, documentation requirements, and exposure to fines. Risk classification is not optional, and it is not",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:09:15.707+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://confir.eu/ai-risk-classification",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:09:15.707+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_0df6823c13",
+     "url": "https://confir.eu/ai-risk-classification",
+     "title": "EU AI Act Risk Classification: The 4 Tiers Explained (2026)",
+     "domain": "confir.eu",
+     "snippet": "The EU AI Act sorts every AI system into one of four risk tiers \u2014 prohibited, high-risk, limited-risk, or minimal-risk \u2014 and attaches obligations to the top two.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:09:17.197+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "The EU AI Act categorizes AI systems into four risk tiers: unacceptable, high, limited, and minimal.",
+     "quote": "The EU AI Act classifies every in-scope AI system into one of four risk tiers: unacceptable, high, limited, or minimal.",
+     "source_id": "s_d28d53b1e1",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:09:17.197+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "The four risk tiers in the classification framework are prohibited (unacceptable), high-risk, limited-risk, and minimal-risk.",
+     "quote": "The EU AI Act sorts every AI system into one of four risk tiers \u2014 prohibited, high-risk, limited-risk, or minimal-risk \u2014 and attaches obligations to the top two.",
+     "source_id": "s_0df6823c13",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:09:17.197+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 3189,
+    "completion_tokens": 203,
+    "llm_calls": 1,
+    "cost_usd": 0.001464
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:09:17.197+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 5.32
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:09:18.774+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "The EU AI Act defines a general-purpose AI model as an AI model that displays significant generality, is capable of competently performing a wide range of distinct tasks regardless of how it is placed on the market, and can be integrated into a variety of downstream systems or applications.",
+     "quote": "The AI Act defines a general-purpose AI model as \u201can AI model, including where such an AI model is trained with a large amount of data using self-supervision at scale, that displays significant generality and is capable of competently performing a wide range of distinct tasks regardless of the way the model is placed on the market and that can be integrated into a variety of downstream systems or applications\u201d (Article 3(63) AI Act).",
+     "source_id": "s_c9f34d2536",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:09:18.774+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "According to recital 98 of the AI Act, models with at least a billion parameters trained with a large amount of data using self-supervision at scale should be considered to display significant generality.",
+     "quote": "According to recital 98 AI Act, \u201cwhereas the generality of a model could, inter alia, also be determined by a number of parameters, models with at least a billion of parameters and trained with a large amount of data using self-supervision at scale should be considered to display significant generality and to competently perform a wide range of distinctive tasks.\u201d",
+     "source_id": "s_c9f34d2536",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:09:18.774+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.3",
+     "subquestion_id": "q2",
+     "claim": "Large generative AI models are noted as typical examples of general-purpose AI models due to their flexible generation of content like text, audio, images, or video.",
+     "quote": "Recital 99 AI Act adds that \u201clarge generative AI models are a typical example for a general-purpose AI model, given that they allow for flexible generation of content, such as in the form of text, audio, images or video, that can readily accommodate a wide range of distinctive tasks.\u201d",
+     "source_id": "s_c9f34d2536",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:09:18.774+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.4",
+     "subquestion_id": "q2",
+     "claim": "An indicative criterion provided by Commission guidelines for a general-purpose AI model is that its training compute is greater than 10^23 FLOP and it generates language, text-to-image, or text-to-video.",
+     "quote": "The Commission provides further clarification in section 2.1 of its guidelines on the scope of the obligations for general-purpose AI models. Notably, an indicative criterion for a model to be considered a general-purpose AI model is that its training compute is greater than 10^23 FLOP and it can generate language (whether in the form of text or audio), text-to-image, or text-to-video.",
+     "source_id": "s_c9f34d2536",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:09:18.774+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.5",
+     "subquestion_id": "q2",
+     "claim": "A general-purpose AI model is classified as having systemic risk if it is one of the most advanced models at that point in time or has an equivalent impact under Article 51(1) of the AI Act.",
+     "quote": "Accordingly, the AI Act classifies a general-purpose AI model as a general-purpose AI model with systemic risk if it is one of the most advanced models at that point in time or if it has an equivalent impact (Article 51(1) AI Act).",
+     "source_id": "s_c9f34d2536",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:09:18.774+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.6",
+     "subquestion_id": "q2",
+     "claim": "The AI Act establishes a cumulative quantitative training threshold of 10^25 floating-point operations (FLOP) to capture models with systemic risk.",
+     "quote": "To capture the most advanced models, i.e. models that match or exceed the capabilities recorded in the most advanced models so far, the AI Act lays down a threshold of 10^25 floating-point operations (FLOP) used for training the model (Article 51(1)(a) and (2) AI Act).",
+     "source_id": "s_c9f34d2536",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:09:18.774+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 2626,
+    "completion_tokens": 938,
+    "llm_calls": 1,
+    "cost_usd": 0.003133
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:09:18.774+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 6,
+    "sources": 3,
+    "seconds": 6.86
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:09:24.959+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "When do the compliance obligations and enforcement timelines apply to general-purpose AI models under the EU AI Act?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:09:25.526+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:09:25.526+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_64b5d219a2",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+     "title": "Guidelines for providers of general-purpose AI models",
+     "domain": "digital-strategy.ec.europa.eu",
+     "snippet": "5 days ago \u00b7 From 2 August 2026, the Commission\u2019s enforcement powers enter into application. The Commission will enforce compliance with the obligations for providers of GPAI models, including with fines. By 2 August 2027, providers of GPAI models placed on the market before 2 August 2025 must compl",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:09:25.526+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:09:25.526+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_6ca9838164",
+     "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+     "title": "Timeline for the Implementation of the EU AI Act",
+     "domain": "ai-act-service-desk.ec.europa.eu",
+     "snippet": "Aug 1, 2024 \u00b7 The EU\u2019s AI Act legislation applies progressively, with a full roll-out of the main application milestones foreseen by 2 August 2028. The timeline takes into account the AI Act amendments introduced by Digital Omnibus on AI.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:09:25.526+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:09:25.526+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_816e7c9f51",
+     "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start",
+     "title": "When does enforcement start?",
+     "domain": "ai-act-service-desk.ec.europa.eu",
+     "snippet": "Aug 2, 2026 \u00b7 The rules for high-risk AI systems set out in Annex III to the AI Act will apply from 2 December 2027 and the rules for high-risk AI systems embedded into regulated products will apply from 2 August 2028.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:09:27.217+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "Obligations for providers of general-purpose AI models entered into application on 2 August 2025.",
+     "quote": "These obligations entered into application on 2 August 2025.",
+     "source_id": "s_64b5d219a2",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:09:27.217+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "From 2 August 2026, the Commission\u2019s enforcement powers for general-purpose AI models enter into application, including fines.",
+     "quote": "From 2 August 2026, the Commission\u2019s enforcement powers enter into application. The Commission will enforce compliance with the obligations for providers of GPAI models, including with fines.",
+     "source_id": "s_64b5d219a2",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:09:27.217+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.3",
+     "subquestion_id": "q3",
+     "claim": "Providers of general-purpose AI models placed on the market before 2 August 2025 must comply by 2 August 2027.",
+     "quote": "By 2 August 2027, providers of GPAI models placed on the market before 2 August 2025 must comply.",
+     "source_id": "s_64b5d219a2",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:09:27.217+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.4",
+     "subquestion_id": "q3",
+     "claim": "Providers of the most advanced models posing systemic risks are legally obliged to notify the AI Office of these models starting from 2 August 2025.",
+     "quote": "In particular, providers of the most advanced models, i.e. those that pose systemic risks, are legally obliged to notify the AI Office of these models.",
+     "source_id": "s_64b5d219a2",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:09:27.217+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 1969,
+    "completion_tokens": 400,
+    "llm_calls": 1,
+    "cost_usd": 0.001591
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:09:27.217+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 4,
+    "sources": 3,
+    "seconds": 15.31
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:09:27.224+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote states the act classifies every system into four risk tiers: unacceptable, high, limited, or minimal, perfectly matching the claim."
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote lists the exact four tiers mentioned in the claim (prohibited/unacceptable, high-risk, limited-risk, minimal-risk)."
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote provides the verbatim definition of a general-purpose AI model matching the claim."
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the claim referencing recital 98 and the parameters threshold."
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms recital 99's mention of large generative AI models as typical examples due to content generation."
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the indicative criterion involving >10^23 FLOP and specific generation types."
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim about classifying a GPAI model with systemic risk based on being the most advanced or having equivalent impact."
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.6",
+    "verdict": "supported",
+    "verdict_reason": "The quote verifies the threshold of 10^25 FLOP for models with systemic risk."
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote states the obligations entered into application on 2 August 2025."
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim regarding the 2 August 2026 enforcement powers."
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms the compliance deadline of 2 August 2027 for models placed on the market before 2 August 2025."
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.4",
+    "verdict": "partial",
+    "verdict_reason": "The quote states providers are obliged to notify the AI Office, but the specific start date of 'starting from 2 August 2025' is not mentioned in the quote."
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1731,
+    "completion_tokens": 739,
+    "llm_calls": 1,
+    "cost_usd": 0.002367
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:09:29.707+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 11,
+    "partial": 1,
+    "unsupported": 0,
+    "requeries": [],
+    "notes": []
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:09:29.714+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:09:30.801+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# EU"
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:09:30.801+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " AI Act: Risk Classification and General-Purpose AI Obligations\n\nThe EU AI Act classifies"
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:09:30.801+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " AI systems into four distinct risk tiers and establishes a defined framework for the criteria and enforcement timelines of general-purpose AI models"
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:09:30.896+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ". Obligations for providers of general-purpose AI models began entering into application on 2 August 2025, with specific"
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:09:30.914+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " enforcement powers and grandfathering deadlines extending through 2027 [4].\n\n## Key findings\n- The EU"
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:09:30.977+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " AI Act categorizes AI systems into four tiers: unacceptable (or prohibited), high-risk, limited-risk, and minimal-risk"
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:09:31.039+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " [1][2].\n- General-purpose AI models are defined by significant generality, the ability to competently perform a"
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:09:31.149+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " wide range of distinct tasks, and integration capabilities into downstream systems [3].\n- Quantitative criteria for general-purpose AI include models with"
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:09:31.225+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " at least a billion parameters or those using greater than 10^23 FLOP for training [3].\n- Models"
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:09:31.267+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " with systemic risk are captured by a cumulative quantitative threshold of 10^25 FLOP or by being one of the most"
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:09:31.375+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " advanced models [3].\n- Obligations for general-purpose AI model providers entered into application on 2 August 202"
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:09:31.440+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "5, with Commission enforcement powers starting on 2 August 2026 [4].\n- Providers of general"
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:09:31.491+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "-purpose AI models placed on the market before 2 August 2025 have until 2 August 2"
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:09:31.550+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "027 to comply [4].\n\n## Risk-Based Classification Framework\nThe EU AI Act sorts every in-scope AI system into one"
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:09:31.608+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of four risk tiers [1][2]. While sources use slightly overlapping terminology, the four categories are unacceptable (or prohibited),"
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:09:31.668+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " high-risk, limited-risk, and minimal-risk [1][2]. Obligations are attached specifically to the top tiers"
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:09:31.755+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of this classification framework [2].\n\n## Criteria and Thresholds for General-Purpose AI Models\nA general-purpose AI"
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:09:31.797+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " model is defined as an AI model trained with a large amount of data using self-supervision at scale that displays significant generality, can"
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:09:31.846+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " competently perform a wide range of distinct tasks regardless of how it is placed on the market, and can be integrated into"
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:09:31.913+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " various downstream systems or applications [3]. Generality is indicated by models with at least a billion parameters, or those with"
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:09:31.984+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " training compute greater than 10^23 FLOP that generate language, text-to-image, or text-to-"
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:09:32.052+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "video [3]. Large generative AI models are noted as typical examples because they allow flexible content generation across text, audio, images"
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:09:32.123+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", and video [3]. \n\nFurthermore, a general-purpose AI model is classified as carrying systemic risk if it is one"
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:09:32.184+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of the most advanced models at that point in time, has an equivalent impact, or meets a cumulative quantitative training threshold of 10^2"
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:09:32.286+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "5 floating-point operations (FLOP) [3].\n\n## Enforcement Timelines and Obligations\nObligations for providers"
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:09:32.364+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of general-purpose AI models officially entered into application on 2 August 2025 [4]. Starting from this"
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:09:32.430+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " same date, providers of the most advanced models that pose systemic risks are legally obliged to notify the AI Office [4]. The European"
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:09:32.517+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Commission\u2019s enforcement powers\u2014including the ability to issue fines for non-compliance\u2014enter into application on 2 August 20"
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:09:32.588+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "26 [4]. For providers whose general-purpose AI models were already placed on the market before 2 August 20"
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:09:32.650+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "25, compliance is required by 2 August 2027 [4].\n\n## Gaps and caveats\nThe provided evidence does"
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:09:32.739+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " not detail the specific compliance obligations or requirements attached to each of the four non-GPAI risk tiers, noting only that obligations attach"
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:09:32.805+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " to the top tiers [2]. Additionally, the exact details of how the AI Office processes notifications for models posing systemic risks beyond"
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:09:32.924+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the August 2025 timeline are not fully established in the text."
+   }
+  },
+  {
+   "seq": 95,
+   "ts": "2026-11-30T11:09:32.924+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1690,
+    "completion_tokens": 808,
+    "llm_calls": 1,
+    "cost_usd": 0.002527
+   }
+  },
+  {
+   "seq": 96,
+   "ts": "2026-11-30T11:09:32.924+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.905,
+    "dropped_citations": 0,
+    "sources": 4
+   }
+  }
+ ]
+}

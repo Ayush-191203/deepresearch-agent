@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "date": "2026-11-30",
+  "model": "gemini-3.5-flash-lite",
+  "judge": "gemini-3-flash-preview",
+  "search": "duckduckgo"
+ },
+ "aggregate": {
+  "questions": 2,
+  "completed": 2,
+  "coverage_mean": 0.625,
+  "faithfulness_supported": 0.949,
+  "faithfulness_supported_or_partial": 1.0,
+  "cited_sentence_ratio_mean": 0.864,
+  "invalid_citations_removed": 0,
+  "quotes_not_verbatim_rate": 0.038,
+  "verifier_rejected_rate": 0.0,
+  "runs_with_re_research": 1,
+  "cost_usd_mean": 0.0132,
+  "cost_usd_total": 0.0265,
+  "latency_s_p50": 36.8,
+  "latency_s_p95": 52.5,
+  "tokens_mean": 19304,
+  "sources_read_mean": 8
+ },
+ "rows": [
+  {
+   "id": "eu-ai-act",
+   "ok": true,
+   "coverage": 0.5,
+   "missed_points": [
+    "GPAI models with systemic risk face additional obligations (e.g. a presumption above 10^25 FLOPs of training compute)",
+    "The Act entered into force on 1 August 2024"
+   ],
+   "cited_sentences": 17,
+   "faith_supported": 15,
+   "faith_partial": 2,
+   "faith_unsupported": 0,
+   "cited_sentence_ratio": 0.81,
+   "dropped_citations": 0,
+   "extracted_claims": 11,
+   "quotes_not_verbatim": 0,
+   "verifier_rejected": 0,
+   "critic_loops": 1,
+   "sources_read": 9,
+   "sources_cited": 3,
+   "cost_usd": 0.010839,
+   "tokens": 13975,
+   "llm_calls": 6,
+   "tool_calls": 12,
+   "latency_s": 19.24,
+   "judge_cost_usd": 0.006317
+  },
+  {
+   "id": "rrf",
+   "ok": true,
+   "coverage": 0.75,
+   "missed_points": [
+    "RRF was proposed by Cormack, Clarke and Buettcher (SIGIR 2009)"
+   ],
+   "cited_sentences": 22,
+   "faith_supported": 22,
+   "faith_partial": 0,
+   "faith_unsupported": 0,
+   "cited_sentence_ratio": 0.917,
+   "dropped_citations": 0,
+   "extracted_claims": 15,
+   "quotes_not_verbatim": 1,
+   "verifier_rejected": 0,
+   "critic_loops": 2,
+   "sources_read": 7,
+   "sources_cited": 3,
+   "cost_usd": 0.015628,
+   "tokens": 24634,
+   "llm_calls": 9,
+   "tool_calls": 16,
+   "latency_s": 54.26,
+   "judge_cost_usd": 0.00934
+  }
+ ]
+}

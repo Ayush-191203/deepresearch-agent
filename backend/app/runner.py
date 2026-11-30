@@ -124,7 +124,7 @@ class RunManager:
         elif t == "verdict":
             for x in d.evidence:
                 if x.id == data["evidence_id"]:
-                    x.verdict, x.verdict_reason = data["verdict"], data.get("reason", "")
+                    x.verdict, x.verdict_reason = data["verdict"], data.get("verdict_reason", "")
         elif t == "usage":
             d.usage = d.usage + Usage.model_validate(data)
             d.cost_usd, d.total_tokens = d.usage.cost_usd, d.usage.total_tokens

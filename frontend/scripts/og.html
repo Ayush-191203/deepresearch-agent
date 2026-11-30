@@ -1,0 +1,153 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<style>
+			@import url('../node_modules/@fontsource-variable/inter/index.css');
+			@import url('../node_modules/@fontsource-variable/jetbrains-mono/index.css');
+			* {
+				box-sizing: border-box;
+				margin: 0;
+			}
+			body {
+				width: 1280px;
+				height: 640px;
+				background: #0c0c10;
+				color: #ededf2;
+				font-family: 'Inter Variable', sans-serif;
+				padding: 72px 80px;
+				position: relative;
+				overflow: hidden;
+			}
+			.grid {
+				position: absolute;
+				inset: 0;
+				background-image: linear-gradient(#1a1a21 1px, transparent 1px), linear-gradient(90deg, #1a1a21 1px, transparent 1px);
+				background-size: 40px 40px;
+				mask-image: radial-gradient(ellipse at 85% 50%, #000 10%, transparent 65%);
+			}
+			.brand {
+				display: flex;
+				align-items: center;
+				gap: 14px;
+				font-weight: 600;
+				font-size: 24px;
+				position: relative;
+			}
+			.logo {
+				width: 44px;
+				height: 44px;
+				border-radius: 11px;
+				background: #818cf8;
+				display: grid;
+				place-items: center;
+			}
+			h1 {
+				font-size: 62px;
+				line-height: 1.08;
+				letter-spacing: -0.03em;
+				font-weight: 650;
+				margin-top: 56px;
+				max-width: 700px;
+				position: relative;
+			}
+			h1 span {
+				color: #8c8c9b;
+			}
+			.chips {
+				display: flex;
+				gap: 10px;
+				margin-top: 40px;
+				position: relative;
+			}
+			.chip {
+				font: 500 17px 'JetBrains Mono Variable', monospace;
+				padding: 8px 14px;
+				border: 1px solid #34343f;
+				border-radius: 999px;
+				color: #b4b4c0;
+				background: #131318;
+			}
+			.flow {
+				position: absolute;
+				right: 72px;
+				top: 120px;
+				width: 380px;
+				display: flex;
+				flex-direction: column;
+				gap: 14px;
+			}
+			.node {
+				background: #131318;
+				border: 1px solid #34343f;
+				border-radius: 14px;
+				padding: 14px 18px;
+				font-size: 19px;
+				font-weight: 600;
+				display: flex;
+				align-items: center;
+				gap: 12px;
+			}
+			.node small {
+				margin-left: auto;
+				font: 500 14px 'JetBrains Mono Variable', monospace;
+				color: #8c8c9b;
+			}
+			.dot {
+				width: 10px;
+				height: 10px;
+				border-radius: 50%;
+				background: #34d399;
+			}
+			.workers {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+				gap: 10px;
+			}
+			.workers .node {
+				font-size: 15px;
+				padding: 12px;
+				justify-content: center;
+			}
+			.cite {
+				display: inline-block;
+				background: #1d1d3a;
+				color: #c7d2fe;
+				font: 600 15px 'JetBrains Mono Variable';
+				border-radius: 6px;
+				padding: 2px 7px;
+				margin-left: 4px;
+			}
+			.accent {
+				border-color: #818cf8;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="grid"></div>
+		<div class="brand">
+			<div class="logo">
+				<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0c0c10" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" /></svg>
+			</div>
+			DeepResearch Agent
+		</div>
+		<h1>Plans, searches in parallel, verifies every claim. <span>Writes a cited report.</span></h1>
+		<div class="chips">
+			<div class="chip">LangGraph</div>
+			<div class="chip">human-in-the-loop</div>
+			<div class="chip">SSE streaming</div>
+			<div class="chip">FastAPI · SvelteKit</div>
+		</div>
+		<div class="flow">
+			<div class="node"><span class="dot"></span>Planner<small>3–6 sub-questions</small></div>
+			<div class="node"><span class="dot" style="background:#fbbf24"></span>You approve the plan</div>
+			<div class="workers">
+				<div class="node">Researcher</div>
+				<div class="node">Researcher</div>
+				<div class="node">Researcher</div>
+			</div>
+			<div class="node accent"><span class="dot" style="background:#818cf8"></span>Critic<small>claim ↔ quote</small></div>
+			<div class="node"><span class="dot"></span>Writer<span class="cite">1</span><span class="cite">2</span></div>
+		</div>
+	</body>
+</html>

@@ -126,8 +126,19 @@ async def create_run(body: CreateRun, req: Request) -> RunSummary:
 
 
 @app.get("/api/runs", response_model=list[RunSummary])
-async def list_runs(req: Request) -> list[RunSummary]:
-    return await runs(req).store.list()
+async def list_runs(req: Request, ids: str = "") -> list[RunSummary]:
+    """Summaries for the given run ids only (the browser keeps its own history).
+
+    There is deliberately no "list everything" endpoint: on a public demo that would expose
+    other visitors' questions.
+    """
+    wanted = [i for i in ids.split(",") if i.isalnum()][:50]
+    out = []
+    for rid in wanted:
+        d = await runs(req).get(rid)
+        if d:
+            out.append(RunSummary.model_validate(d.model_dump(exclude={"events"})))
+    return out
 
 
 @app.get("/api/runs/{run_id}", response_model=RunDetail)

@@ -1,0 +1,184 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/jetbrains-mono';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ------------------------------------------------------------------
+   Design tokens: the single source of truth for colour, type, space,
+   radius and elevation. Components only use these (via Tailwind).
+   ------------------------------------------------------------------ */
+:root {
+	--bg: #fbfbfc;
+	--surface: #ffffff;
+	--surface-2: #f4f4f6;
+	--surface-3: #ececf0;
+	--border: #e4e4e9;
+	--border-strong: #d1d1d9;
+	--text: #17171c;
+	--text-2: #4a4a57;
+	--text-3: #6e6e7c; /* AA on --bg and --surface */
+	--accent: #4f46e5;
+	--accent-hover: #4338ca;
+	--accent-soft: #eef0ff;
+	--accent-text: #3730a3;
+	--on-accent: #ffffff;
+	--ok: #047857;
+	--ok-soft: #e7f6ef;
+	--warn: #a15c07;
+	--warn-soft: #fdf3e2;
+	--bad: #b42318;
+	--bad-soft: #fdecea;
+	--ring: #6366f1;
+	--shadow-sm: 0 1px 2px rgb(16 16 24 / 0.05);
+	--shadow-md: 0 1px 2px rgb(16 16 24 / 0.04), 0 4px 16px rgb(16 16 24 / 0.06);
+	--shadow-lg: 0 2px 4px rgb(16 16 24 / 0.04), 0 12px 40px rgb(16 16 24 / 0.12);
+	color-scheme: light;
+}
+
+.dark {
+	--bg: #0c0c10;
+	--surface: #131318;
+	--surface-2: #1a1a21;
+	--surface-3: #23232c;
+	--border: #262630;
+	--border-strong: #34343f;
+	--text: #ededf2;
+	--text-2: #b4b4c0;
+	--text-3: #8c8c9b;
+	--accent: #818cf8;
+	--accent-hover: #a5b4fc;
+	--accent-soft: #1d1d3a;
+	--accent-text: #c7d2fe;
+	--on-accent: #0c0c10;
+	--ok: #34d399;
+	--ok-soft: #0f2a21;
+	--warn: #fbbf24;
+	--warn-soft: #2c220c;
+	--bad: #f87171;
+	--bad-soft: #2e1414;
+	--ring: #818cf8;
+	--shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+	--shadow-md: 0 1px 2px rgb(0 0 0 / 0.3), 0 4px 16px rgb(0 0 0 / 0.35);
+	--shadow-lg: 0 2px 4px rgb(0 0 0 / 0.3), 0 12px 40px rgb(0 0 0 / 0.5);
+	color-scheme: dark;
+}
+
+@theme inline {
+	--font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+	--color-bg: var(--bg);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-surface-3: var(--surface-3);
+	--color-line: var(--border);
+	--color-line-strong: var(--border-strong);
+	--color-fg: var(--text);
+	--color-fg-2: var(--text-2);
+	--color-fg-3: var(--text-3);
+	--color-accent: var(--accent);
+	--color-accent-hover: var(--accent-hover);
+	--color-accent-soft: var(--accent-soft);
+	--color-accent-text: var(--accent-text);
+	--color-on-accent: var(--on-accent);
+	--color-ok: var(--ok);
+	--color-ok-soft: var(--ok-soft);
+	--color-warn: var(--warn);
+	--color-warn-soft: var(--warn-soft);
+	--color-bad: var(--bad);
+	--color-bad-soft: var(--bad-soft);
+	--color-ring: var(--ring);
+
+	--shadow-sm: var(--shadow-sm);
+	--shadow-md: var(--shadow-md);
+	--shadow-lg: var(--shadow-lg);
+
+	--radius-sm: 6px;
+	--radius-md: 10px;
+	--radius-lg: 14px;
+	--radius-xl: 20px;
+}
+
+@layer base {
+	html {
+		background: var(--bg);
+		color: var(--text);
+		font-family: var(--font-sans);
+		-webkit-font-smoothing: antialiased;
+		font-feature-settings: 'cv11', 'ss01';
+	}
+	body {
+		background: var(--bg);
+		min-height: 100dvh;
+	}
+	:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+		border-radius: 4px;
+	}
+	::selection {
+		background: var(--accent-soft);
+		color: var(--accent-text);
+	}
+}
+
+@utility btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+	border-radius: var(--radius-md);
+	padding: 0.5rem 0.875rem;
+	font-size: 0.875rem;
+	line-height: 1.25rem;
+	font-weight: 500;
+	transition: background-color 150ms, color 150ms, border-color 150ms;
+	user-select: none;
+	&:disabled {
+		cursor: not-allowed;
+		opacity: 0.5;
+	}
+}
+
+@layer components {
+	.btn-primary {
+		@apply btn bg-accent text-on-accent shadow-sm hover:bg-accent-hover;
+	}
+	.btn-secondary {
+		@apply btn border border-line bg-surface text-fg shadow-sm hover:bg-surface-2;
+	}
+	.btn-ghost {
+		@apply btn text-fg-2 hover:bg-surface-2 hover:text-fg;
+	}
+	.card {
+		@apply rounded-lg border border-line bg-surface shadow-sm;
+	}
+	.chip {
+		@apply inline-flex items-center gap-1 rounded-full border border-line bg-surface-2 px-2 py-0.5 text-xs font-medium text-fg-2;
+	}
+	.skeleton {
+		@apply animate-pulse rounded-md bg-surface-3;
+	}
+	.label {
+		@apply text-xs font-semibold tracking-wide text-fg-3 uppercase;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+@media print {
+	.no-print {
+		display: none !important;
+	}
+}

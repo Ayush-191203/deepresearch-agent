@@ -91,7 +91,8 @@ def test_api_end_to_end(client):
     d = client.get(f"/api/runs/{rid}").json()
     assert d["report"]["markdown"].startswith("# NIST")
     assert d["cost_usd"] > 0 and d["latency_s"] is not None
-    assert any(x["id"] == rid for x in client.get("/api/runs").json())
+    assert any(x["id"] == rid for x in client.get(f"/api/runs?ids={rid},nope").json())
+    assert client.get("/api/runs").json() == []  # no global listing
     assert client.post(f"/api/runs/{rid}/plan", json={"subquestions": plan}).status_code == 409
 
 

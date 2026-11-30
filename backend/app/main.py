@@ -13,6 +13,7 @@ from datetime import date
 import structlog
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import RedirectResponse
 from sse_starlette.sse import EventSourceResponse
 
 from .config import get_settings
@@ -96,6 +97,12 @@ def runs(req: Request) -> RunManager:
 
 
 # ------------------------------------------------------------------ routes
+@app.get("/", include_in_schema=False)
+async def root() -> RedirectResponse:
+    """People who open the API URL in a browser land on the app, not a JSON 404."""
+    return RedirectResponse(settings.cors_origins.split(",")[0].strip() if settings.cors_origins != "*" else "/docs")
+
+
 @app.get("/health")
 async def health() -> dict:
     return {

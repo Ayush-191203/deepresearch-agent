@@ -76,6 +76,7 @@ def _events(client, rid, after=-1):
 
 def test_api_end_to_end(client):
     assert client.get("/health").json()["status"] == "ok"
+    assert client.get("/", follow_redirects=False).status_code in (302, 307)
     r = client.post("/api/runs", json={"question": "What is the NIST AI RMF and when was it released?"})
     assert r.status_code == 201
     rid = r.json()["id"]

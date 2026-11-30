@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import re
 from dataclasses import asdict, dataclass
 from typing import Protocol
 
@@ -12,6 +13,7 @@ import structlog
 from cachetools import TTLCache
 
 from ..config import Settings, get_settings
+from .filters import filter_hits
 
 log = structlog.get_logger()
 UA = "Mozilla/5.0 (compatible; DeepResearchAgent/0.1; +https://github.com/Ayush-191203/deepresearch-agent)"
@@ -68,6 +70,22 @@ class Cache:
 
 class WebTools(Protocol):
     async def search(self, query: str) -> tuple[list[SearchHit], bool]: ...
+    async def _wikipedia(self, query: str, n: int) -> list[SearchHit]:
+        """Keyless, reliable from any IP. Used as a fallback source, never the only intended one."""
+        try:
+            r = await self.http.get(
+                "https://en.wikipedia.org/w/rest.php/v1/search/page", params={"q": query[:200], "limit": n}
+            )
+            r.raise_for_status()
+            return [
+                SearchHit(url=f"https://en.wikipedia.org/wiki/{p['key']}", title=p.get("title", ""),
+                          snippet=re.sub(r"<[^>]+>", "", p.get("excerpt") or p.get("description") or "")[:400])
+                for p in r.json().get("pages", [])
+            ]
+        except Exception as e:
+            log.warning("wikipedia_search_failed", error=str(e)[:200])
+            return []
+
     async def fetch(self, url: str) -> tuple[Page, bool]: ...
 
 
@@ -89,9 +107,15 @@ class LiveWebTools:
             return [SearchHit(**h) for h in json.loads(cached)], True
         n = self.s.search_results_per_query
         if self.s.tavily_api_key:
-            hits = await self._tavily(query, n)
+            raw = await self._tavily(query, n)
         else:
-            hits = await self._ddg(query, n)
+            raw = await self._ddg(query, n)
+        hits = filter_hits(query, raw)
+        if len(hits) < 2:  # keyless engines can return junk from datacenter IPs: add Wikipedia
+            hits += [h for h in filter_hits(query, await self._wikipedia(query, 4))
+                     if h.url not in {x.url for x in hits}]
+        if len(raw) != len(hits):
+            log.info("search_filtered", query=query[:80], raw=len(raw), kept=len(hits))
         if hits:
             await self.cache.set(key, json.dumps([asdict(h) for h in hits]))
         return hits, False
@@ -111,7 +135,10 @@ class LiveWebTools:
         from ddgs import DDGS  # lazy import: keeps cold start light
 
         def _run() -> list[dict]:
-            return list(DDGS().text(query, max_results=n, region="us-en", safesearch="moderate"))
+            # explicit backend order: these engines gave relevant results in testing; "auto" rotation
+            # returned unrelated (incl. adult) pages from a cloud IP
+            return list(DDGS().text(query, max_results=n, region="us-en", safesearch="on",
+                                    backend="yahoo,google,brave,bing,duckduckgo"))
 
         async with self._ddg_lock:
             for attempt in range(3):
@@ -126,6 +153,22 @@ class LiveWebTools:
                     log.warning("ddg_search_failed", attempt=attempt, error=str(e)[:200])
                     await asyncio.sleep(1.5 * (attempt + 1))
         return []
+
+    async def _wikipedia(self, query: str, n: int) -> list[SearchHit]:
+        """Keyless, reliable from any IP. Used as a fallback source, never the only intended one."""
+        try:
+            r = await self.http.get(
+                "https://en.wikipedia.org/w/rest.php/v1/search/page", params={"q": query[:200], "limit": n}
+            )
+            r.raise_for_status()
+            return [
+                SearchHit(url=f"https://en.wikipedia.org/wiki/{p['key']}", title=p.get("title", ""),
+                          snippet=re.sub(r"<[^>]+>", "", p.get("excerpt") or p.get("description") or "")[:400])
+                for p in r.json().get("pages", [])
+            ]
+        except Exception as e:
+            log.warning("wikipedia_search_failed", error=str(e)[:200])
+            return []
 
     async def fetch(self, url: str) -> tuple[Page, bool]:
         key = f"page:{url}"

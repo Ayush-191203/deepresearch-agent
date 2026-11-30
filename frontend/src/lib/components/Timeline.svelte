@@ -37,11 +37,11 @@
 
 {#snippet dot(status: NodeStatus)}
 	<span
-		class="relative z-10 flex size-6 items-center justify-center rounded-full border-2 bg-surface
+		class="relative z-10 flex size-6 items-center justify-center rounded-full border-2 bg-surface-solid transition-shadow
 		{status === 'done'
-			? 'border-ok text-ok'
+			? 'border-ok text-ok shadow-[0_0_12px_-2px_var(--ok)]'
 			: status === 'running'
-				? 'border-accent text-accent'
+				? 'border-accent text-accent shadow-[0_0_16px_-2px_var(--accent)]'
 				: status === 'error'
 					? 'border-bad text-bad'
 					: 'border-line-strong text-fg-3'}"
@@ -58,7 +58,7 @@
 
 {#snippet stage(title: string, status: NodeStatus, meta: string, body?: import('svelte').Snippet)}
 	<li class="relative flex gap-4 pb-7 last:pb-0">
-		<span class="absolute top-6 bottom-0 left-[11px] w-0.5 bg-line" aria-hidden="true"></span>
+		<span class="absolute top-6 bottom-0 left-[11px] w-0.5 bg-[linear-gradient(var(--border-strong),var(--border))]" aria-hidden="true"></span>
 		{@render dot(status)}
 		<div class="min-w-0 flex-1">
 			<div class="flex flex-wrap items-baseline gap-x-2">
@@ -88,7 +88,11 @@
 				{@const last = w.rounds[w.rounds.length - 1]}
 				{@const allEv = w.rounds.flatMap((r) => r.evidenceIds)}
 				{@const c = counts(allEv)}
-				<article class="card min-w-0 p-3.5">
+				<article
+					class="card min-w-0 animate-rise rounded-xl p-4 transition-shadow duration-500 {last?.status === 'running'
+						? 'edge shadow-glow'
+						: ''}"
+				>
 					<header class="flex items-start gap-2">
 						<span class="mt-0.5 rounded bg-surface-3 px-1.5 font-mono text-[11px] text-fg-2">{w.sq.id}</span>
 						<p class="min-w-0 flex-1 text-sm leading-snug font-medium">{w.sq.question}</p>

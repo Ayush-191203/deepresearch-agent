@@ -70,7 +70,7 @@
 
 		<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->
 		<article
-			class="report card prose max-w-none px-5 py-6 sm:px-8 sm:py-8 dark:prose-invert prose-headings:tracking-tight prose-h1:text-2xl prose-h1:font-semibold prose-h2:mt-8 prose-h2:text-lg prose-h2:font-semibold prose-p:leading-7 prose-a:text-accent prose-li:my-1"
+			class="report edge prose max-w-none rounded-2xl border border-line bg-surface-solid px-5 py-7 shadow-lg sm:px-10 sm:py-10 dark:prose-invert prose-headings:tracking-tight prose-h1:text-2xl prose-h1:font-semibold prose-h2:mt-8 prose-h2:text-lg prose-h2:font-semibold prose-p:leading-7 prose-a:text-accent prose-li:my-1"
 			onclick={onClick}
 			onmouseover={showHover}
 			onmouseout={hideHover}
@@ -152,7 +152,7 @@
 
 {#if hover}
 	<div
-		class="pointer-events-none fixed z-50 w-80 rounded-lg border border-line bg-surface p-3 shadow-lg"
+		class="pointer-events-none fixed z-50 w-80 rounded-xl border border-line bg-surface-solid p-3.5 shadow-lg"
 		style="left:{Math.max(8, hover.x)}px;top:{hover.y}px"
 		role="tooltip"
 	>
@@ -174,7 +174,7 @@
 	{#if s}
 		<div class="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Source {s.n}">
 			<button class="absolute inset-0 bg-black/50" aria-label="Close source" onclick={() => (sheet = false)}></button>
-			<div class="absolute inset-x-0 bottom-0 max-h-[75dvh] overflow-y-auto rounded-t-xl border-t border-line bg-surface p-5 shadow-lg">
+			<div class="absolute inset-x-0 bottom-0 max-h-[75dvh] overflow-y-auto rounded-t-2xl border-t border-line bg-surface-solid p-5 shadow-lg">
 				<div class="mx-auto mb-4 h-1 w-10 rounded-full bg-line-strong"></div>
 				<div class="flex items-start gap-2">
 					<span class="flex size-6 shrink-0 items-center justify-center rounded bg-surface-3 font-mono text-xs font-semibold">{s.n}</span>

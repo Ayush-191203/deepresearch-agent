@@ -99,13 +99,13 @@ flowchart TD
 
 ## Screenshots
 
-| Plan approval | Live agent trace |
+| Home — live 3D agent network | Plan approval (human-in-the-loop) |
 |---|---|
-| ![Plan approval](docs/screenshots/plan-desktop-light.png) | ![Trace](docs/screenshots/trace-desktop-dark.png) |
-| **Report with citation preview** | **Light theme** |
-| ![Citations](docs/screenshots/citation-desktop-dark.png) | ![Report light](docs/screenshots/report-desktop-light.png) |
+| ![Home](docs/screenshots/home-desktop-dark.png) | ![Plan approval](docs/screenshots/plan-desktop-light.png) |
+| **Mission control: agents light up as they work** | **Report with citation preview** |
+| ![Trace](docs/screenshots/trace-desktop-dark.png) | ![Citations](docs/screenshots/report-desktop-dark.png) |
 
-<p align="center"><img src="docs/screenshots/citation-mobile-dark.png" width="240" alt="Mobile: citation bottom sheet" /> &nbsp; <img src="docs/screenshots/trace-done-mobile-light.png" width="240" alt="Mobile: agent trace" /></p>
+<p align="center"><img src="docs/screenshots/home-mobile-dark.png" width="230" alt="Mobile home" /> &nbsp; <img src="docs/screenshots/trace-mobile-dark.png" width="230" alt="Mobile mission control" /> &nbsp; <img src="docs/screenshots/report-mobile-dark.png" width="230" alt="Mobile citation sheet" /></p>
 
 ## Tech stack
 
@@ -116,7 +116,7 @@ flowchart TD
 | API | FastAPI, Pydantic v2, SSE (`sse-starlette`), structlog JSON logs |
 | Retrieval | DuckDuckGo (keyless) or Tavily · httpx · trafilatura extraction |
 | State | SQLite checkpoints + run store (Postgres / Redis optional via env) |
-| UI | SvelteKit 3 (static + SPA fallback), Svelte 5 runes, Tailwind 4, marked + DOMPurify |
+| UI | SvelteKit 3 (static + SPA fallback), Svelte 5 runes, Tailwind 4, Three.js (lazy-loaded 3D agent network), marked + DOMPurify |
 | Quality | pytest (offline fakes), ruff, svelte-check, GitHub Actions, Playwright screenshots, Lighthouse |
 | Deploy | Render Blueprint: Docker web service + static site, $0 hosting |
 
@@ -127,6 +127,7 @@ flowchart TD
 - **Human-in-the-loop as a real graph interrupt.** The plan pause is a LangGraph `interrupt()` persisted by the checkpointer, so approval works across requests (and restarts, with Postgres). A race between "checkpoint flushed" and "resume" was caught by tests and fixed by awaiting the paused task under a per-run lock.
 - **Thin LLM adapter instead of LiteLLM.** All target providers speak the OpenAI wire format; a ~150-line adapter (retries, fallback model, JSON-schema validation with one repair turn, streaming, cost tracking) keeps the container at ~120 MB RSS, well inside Render's 512 MB.
 - **Cheap model everywhere, a different model as judge.** Flash-Lite runs every agent step (≈1 cent per run at list price, $0 on the free tier). The eval judge is a *different* model with fallback disabled, so every score in a run comes from the same judge; a stronger judge is one env var away.
+- **3D that never costs a first paint.** The agent network is Three.js, loaded only after the page is interactive (first input or ~5 s), shaders compiled with `compileAsync`, paused off-screen, skipped on software-only GPUs and for `prefers-reduced-motion` (a static SVG of the same network is shown instead). Glass panels avoid `backdrop-filter`, which would re-blur every animation frame.
 - **One reducer for live, reload and demo.** The UI is event-sourced: the same `apply(event)` renders a live SSE stream, a reloaded run, and the recorded demo (which pauses at plan approval just like a live run).
 - **Privacy on a public demo.** There is no "list all runs" endpoint; the browser keeps its own history and can only fetch runs by id.
 - **Free-tier trade-off.** SQLite on Render's ephemeral disk means server-side history resets on restart. `DATABASE_URL` / `REDIS_URL` switch to Postgres / Redis without code changes.

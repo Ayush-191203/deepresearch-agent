@@ -8,6 +8,7 @@
 	import ReportView from '#lib/components/ReportView.svelte';
 	import Stats from '#lib/components/Stats.svelte';
 	import Stepper from '#lib/components/Stepper.svelte';
+	import MissionControl from '#lib/components/MissionControl.svelte';
 	import Timeline from '#lib/components/Timeline.svelte';
 	import { connect, replay, RunState } from '#lib/run.svelte.ts';
 	import type { RunEvent, SubQuestion } from '#lib/types.ts';
@@ -122,7 +123,7 @@
 	<title>{run?.question ? `${run.question.slice(0, 60)} — DeepResearch` : 'Research run — DeepResearch'}</title>
 </svelte:head>
 
-<div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+<div class="mx-auto max-w-7xl px-4 py-6 sm:px-8 sm:py-8">
 	{#if loadError}
 		<div class="mx-auto mt-16 max-w-md text-center" role="alert">
 			<div class="mx-auto mb-4 flex size-11 items-center justify-center rounded-full bg-surface-2 text-fg-3">
@@ -150,19 +151,26 @@
 			{/if}
 		</div>
 	{:else}
-		<header class="mb-6">
+		<header class="mb-5">
 			<div class="mb-3 flex flex-wrap items-center gap-2">
 				{#if run.isDemo}
 					<span class="chip !border-accent/25 !bg-accent-soft !text-accent-text"><Icon name="play" size={11} /> Recorded demo · real run, replayed 5× faster</span>
 				{/if}
 				{#if run.status === 'failed'}<span class="chip !border-bad/30 !bg-bad-soft !text-bad">Failed</span>{/if}
 			</div>
-			<h1 class="text-xl leading-snug font-semibold tracking-tight text-balance sm:text-2xl">{run.question}</h1>
-			<div class="mt-4 flex flex-wrap items-center justify-between gap-3">
-				<Stepper {run} />
-				<Stats {run} />
-			</div>
+			<h1 class="max-w-4xl text-2xl leading-tight font-semibold tracking-tight text-balance sm:text-[1.85rem]">{run.question}</h1>
 		</header>
+
+		<div class="no-print mb-6">
+			{#if run.report && tab === 'report'}
+				<div class="glass flex flex-wrap items-center justify-between gap-3 rounded-2xl px-4 py-2.5">
+					<Stepper {run} />
+					<Stats {run} />
+				</div>
+			{:else}
+				<MissionControl {run} />
+			{/if}
+		</div>
 
 		{#if actionError}
 			<p class="mb-4 flex items-start gap-2 rounded-md border border-bad/30 bg-bad-soft px-3 py-2 text-sm text-bad" role="alert">
@@ -178,7 +186,7 @@
 		{/if}
 
 		{#if run.status === 'planning'}
-			<div class="card p-5" aria-busy="true">
+			<div class="card animate-rise p-5" aria-busy="true">
 				<p class="mb-4 flex items-center gap-2 text-sm text-fg-2">
 					<span class="size-3.5 animate-spin rounded-full border-2 border-accent/30 border-t-accent"></span>
 					The planner is breaking your question into sub-questions…
@@ -191,14 +199,14 @@
 			<PlanEditor plan={run.plan} busy={approving} demo={run.isDemo} onapprove={approve} />
 		{:else}
 			{#if run.report}
-				<div class="no-print mb-5 flex gap-1 border-b border-line" role="tablist" aria-label="Run views">
+				<div class="no-print mb-5 inline-flex rounded-xl border border-line bg-surface-2 p-1" role="tablist" aria-label="Run views">
 					{#each [['report', 'Report'], ['trace', 'Agent trace']] as [k, label] (k)}
 						<button
 							role="tab"
 							aria-selected={tab === k}
-							class="-mb-px border-b-2 px-3 py-2 text-sm font-medium transition-colors {tab === k
-								? 'border-accent text-fg'
-								: 'border-transparent text-fg-3 hover:text-fg'}"
+							class="rounded-lg px-4 py-1.5 text-sm font-medium transition-all {tab === k
+								? 'bg-surface-solid text-fg shadow-md'
+								: 'text-fg-3 hover:text-fg'}"
 							onclick={() => (tab = k as 'report' | 'trace')}>{label}</button
 						>
 					{/each}

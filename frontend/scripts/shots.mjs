@@ -23,7 +23,7 @@ if (mode === 'og') {
 	for (const theme of ['dark', 'light']) {
 		for (const [size, viewport] of Object.entries(sizes)) {
 			const ctx = await browser.newContext({ viewport, deviceScaleFactor: 2, colorScheme: theme });
-			await ctx.addInitScript((t) => localStorage.setItem('theme', t), theme);
+			await ctx.addInitScript((t) => (localStorage.setItem('theme', t), localStorage.setItem('force3d', '1')), theme);
 			const page = await ctx.newPage();
 			await page.goto(`${base}/`);
 			await page.waitForTimeout(600);

@@ -5,9 +5,16 @@ import { mkdirSync } from 'node:fs';
 
 const [base = 'http://localhost:4173', out = './frames'] = process.argv.slice(2);
 mkdirSync(out, { recursive: true });
-const browser = await chromium.launch();
+const browser = await chromium.launch({
+	args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
+});
 const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, colorScheme: 'dark' });
-await ctx.addInitScript(() => localStorage.setItem('theme', 'dark'));
+await ctx.addInitScript(() => {
+	localStorage.setItem('theme', 'dark');
+	localStorage.setItem('force3d', '1');
+});
+await ctx.route('**/health', (r) => r.fulfill({ json: { status: 'ok', llm_configured: true } }));
+await ctx.route('**/api/runs?ids=*', (r) => r.fulfill({ json: [] }));
 const page = await ctx.newPage();
 let n = 0;
 const snap = async (times = 1, gap = 90) => {
@@ -23,14 +30,18 @@ const film = async (ms) => {
 
 await page.goto(`${base}/`);
 await page.waitForLoadState('networkidle');
-await page.waitForTimeout(800);
-await snap(12);
+await page.mouse.move(900, 300);
+await page.waitForFunction(() => [...document.querySelectorAll('canvas')].some((c) => c.classList.contains('opacity-100')), null, { timeout: 60000 });
+await page.waitForTimeout(1500);
+await snap(20);
 await page.getByRole('link', { name: /try demo/i }).hover();
 await snap(4);
 await page.getByRole('link', { name: /try demo/i }).click();
 await page.waitForURL('**/run/demo');
 await page.getByRole('button', { name: /approve/i }).waitFor();
-await snap(18);
+await page.mouse.move(800, 250);
+await page.waitForTimeout(2500);
+await snap(16);
 await page.getByRole('button', { name: /approve/i }).hover();
 await snap(4);
 await page.getByRole('button', { name: /approve/i }).click();

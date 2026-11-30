@@ -175,13 +175,13 @@
 	body::before {
 		content: '';
 		position: fixed;
-		inset: -20vmax;
+		inset: 0; /* viewport-sized: an oversized layer is a huge raster job on GPU-less devices */
 		z-index: -2;
 		pointer-events: none;
 		background:
-			radial-gradient(40vmax 30vmax at 15% 10%, var(--aurora-1), transparent 70%),
-			radial-gradient(38vmax 28vmax at 90% 85%, var(--aurora-2), transparent 70%),
-			radial-gradient(30vmax 22vmax at 70% 15%, var(--aurora-3), transparent 70%);
+			radial-gradient(60vmax 45vmax at 10% 0%, var(--aurora-1), transparent 70%),
+			radial-gradient(55vmax 40vmax at 100% 100%, var(--aurora-2), transparent 70%),
+			radial-gradient(40vmax 30vmax at 75% 5%, var(--aurora-3), transparent 70%);
 		transform: translateZ(0); /* own compositor layer: never repainted on scroll */
 	}
 	body::after {

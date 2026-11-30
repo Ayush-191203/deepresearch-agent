@@ -1,0 +1,1960 @@
+{
+ "question": "What is ISO/IEC 42001 and what does it require?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is ISO/IEC 42001 and what is its primary purpose?",
+   "rationale": "Defines the standard and its overall context in artificial intelligence management."
+  },
+  {
+   "id": "q2",
+   "question": "What are the core requirements and structure of an Artificial Intelligence Management System (AIMS) under ISO/IEC 42001?",
+   "rationale": "Identifies the structural framework and mandatory clauses required for compliance."
+  },
+  {
+   "id": "q3",
+   "question": "What specific risk assessment and risk management controls does ISO/IEC 42001 mandate?",
+   "rationale": "Details how organizations must handle AI-specific risks and mitigations."
+  },
+  {
+   "id": "q4",
+   "question": "What are the requirements for transparency, accountability, and ethical considerations in ISO/IEC 42001?",
+   "rationale": "Covers the governance, stakeholder impact, and responsible AI practices required by the standard."
+  }
+ ],
+ "sources": {
+  "s_a501299fe6": {
+   "id": "s_a501299fe6",
+   "url": "https://www.iso.org/insights/iso-42001-explained",
+   "title": "ISO/IEC 42001 explained",
+   "domain": "iso.org",
+   "snippet": "ISO/IEC 42001 is the International Standard for AI management systems. It provides requirements and guidance for organizations that develop, provide or use AI systems. The standard helps organizations manage risks related to AI while supporting innovation, trust and accountability.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_e70c5ebc5e": {
+   "id": "s_e70c5ebc5e",
+   "url": "https://www.iso.org/standard/42001",
+   "title": "ISO/IEC 42001:2023",
+   "domain": "iso.org",
+   "snippet": "ISO/IEC 42001 is the world\u2019s first AI management system standard, providing valuable guidance for this rapidly changing field of technology. It addresses the unique challenges AI poses, such as ethical considerations, transparency, and continuous learning.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_67ee7a2441": {
+   "id": "s_67ee7a2441",
+   "url": "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-42001",
+   "title": "ISO/IEC 42001:2023 Artificial Intelligence Management System Standards",
+   "domain": "learn.microsoft.com",
+   "snippet": "Sep 11, 2026 \u00b7 ISO/IEC 42001 is an international standard that specifies requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within organizations.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_cb83ccfd1e": {
+   "id": "s_cb83ccfd1e",
+   "url": "https://www.researchgate.net/publication/407524882_ISOIEC_420012023_Artificial_Intelligence_Management_System_AIMS_-_A_Practical_Implementation_Guide_with_Templates_Risk_Registers_and_Operational_Controls",
+   "title": "(PDF) ISO/IEC 42001:2023 Artificial Intelligence Management ...",
+   "domain": "researchgate.net",
+   "snippet": "Jul 24, 2026 \u00b7 The book explains the structure, clauses, controls, and implementation requirements of ISO/IEC 42001:2023 while providing practical tools to support deployment.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_51903a4ddc": {
+   "id": "s_51903a4ddc",
+   "url": "https://certpro.com/hub/iso-42001/controls/iso-42001-controls-list/",
+   "title": "ISO 42001 Controls List: Annex A Explained",
+   "domain": "certpro.com",
+   "snippet": "According to the official ISO standard publication, each control must be assessed for applicability to your specific context. Controls that are applicable must be implemented and evidenced. Controls that are excluded must be formally justified in the Statement of Applicability.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "ISO/IEC 42001 is an international standard that specifies requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within organizations.",
+   "quote": "ISO/IEC 42001 is an international standard that specifies requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within organizations.",
+   "source_id": "s_e70c5ebc5e",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim word-for-word."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "It is designed for entities providing or utilizing AI-based products or services, ensuring responsible development and use of AI systems.",
+   "quote": "It is designed for entities providing or utilizing AI-based products or services, ensuring responsible development and use of AI systems.",
+   "source_id": "s_e70c5ebc5e",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim word-for-word."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "ISO/IEC 42001 is the world's first AI management system standard, providing valuable guidance for this rapidly changing field of technology.",
+   "quote": "ISO/IEC 42001 is the world\u2019s first AI management system standard, providing valuable guidance for this rapidly changing field of technology.",
+   "source_id": "s_e70c5ebc5e",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote is identical to the claim, aside from a minor punctuation difference (straight vs curly apostrophe)."
+  },
+  {
+   "id": "q1.r0.4",
+   "subquestion_id": "q1",
+   "claim": "For organizations, it sets out a structured way to manage risks and opportunities associated with AI, balancing innovation with governance.",
+   "quote": "For organizations, it sets out a structured way to manage risks and opportunities associated with AI, balancing innovation with governance.",
+   "source_id": "s_e70c5ebc5e",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim word-for-word."
+  },
+  {
+   "id": "q1.r0.5",
+   "subquestion_id": "q1",
+   "claim": "ISO/IEC 42001 provides requirements and guidance for organizations that develop, provide or use AI systems to help manage risks while supporting innovation, trust, and accountability.",
+   "quote": "It provides requirements and guidance for organizations that develop, provide or use AI systems. The standard helps organizations manage risks related to AI while supporting innovation, trust and accountability.",
+   "source_id": "s_a501299fe6",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the claim about providing requirements, guidance, risk management, and supporting innovation, trust, and accountability."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "The ISO/IEC 42001 standard uses the Plan-Do-Check-Act methodology for putting policies and procedures in place regarding AI governance.",
+   "quote": "Implementing this standard means putting in place policies and procedures for the sound governance of an organization in relation to AI, using the Plan\u2010Do\u2010Check\u2010Act methodology.",
+   "source_id": "s_e70c5ebc5e",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the claim that the standard uses the Plan-Do-Check-Act methodology for governance policies and procedures."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "ISO/IEC 42001 defines specific requirements for an Artificial Intelligence Management System (AIMS), which include leadership and organizational context, AI policy and objectives, and risk management.",
+   "quote": "ISO/IEC 42001 defines requirements for an AI management system, including:\n- leadership and organizational context\n- AI policy and objectives\n- risk management for AI systems",
+   "source_id": "s_a501299fe6",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote lists the exact requirements mentioned in the claim."
+  },
+  {
+   "id": "q2.r0.3",
+   "subquestion_id": "q2",
+   "claim": "Additional requirements of an AIMS under ISO/IEC 42001 include data governance, system lifecycle controls, transparency, performance evaluation, and continual improvement.",
+   "quote": "- data governance and system lifecycle controls\n- transparency and information provision\n- performance evaluation and monitoring\n- continual improvement",
+   "source_id": "s_a501299fe6",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote lists the additional requirements matching the claim."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "ISO/IEC 42001 requires organizations to establish a risk management process for AI systems, which includes identifying and assessing AI-related risks.",
+   "quote": "ISO/IEC 42001 defines requirements for an AI management system, including: ... risk management for AI systems",
+   "source_id": "s_a501299fe6",
+   "quote_found": false,
+   "verdict": "unsupported",
+   "verdict_reason": "quote not found verbatim in the fetched page"
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "The standard utilizes Annex A to provide a structured set of controls that organizations must use to treat risks identified during their risk assessment process.",
+   "quote": "It serves the same purpose in the AIMS standard that Annex A serves in ISO 27001 \u2014 providing a structured reference set of controls that organizations use to treat the risks identified in their risk assessment process.",
+   "source_id": "s_51903a4ddc",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote clearly states that Annex A provides a structured reference set of controls used to treat risks identified in the risk assessment process."
+  },
+  {
+   "id": "q3.r0.3",
+   "subquestion_id": "q3",
+   "claim": "Organizations are required to assess the applicability of each control in Annex A to their specific context, implementing applicable controls and justifying any exclusions in a Statement of Applicability.",
+   "quote": "According to the official ISO standard publication, each control must be assessed for applicability to your specific context. Controls that are applicable must be implemented and evidenced. Controls that are excluded must be formally justified in the Statement of Applicability.",
+   "source_id": "s_51903a4ddc",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the requirement to assess applicability, implement applicable controls, and justify exclusions in a Statement of Applicability."
+  },
+  {
+   "id": "q3.r0.4",
+   "subquestion_id": "q3",
+   "claim": "ISO/IEC 42001 mandates that organizations define and assign specific roles and responsibilities for AI governance, including accountability for AI risk assessment.",
+   "quote": "This control requires organizations to define and assign specific roles and responsibilities for AI governance. Who is accountable for AI risk assessment? Who owns the AIMS documentation? Who has authority to approve AI system deployments?",
+   "source_id": "s_51903a4ddc",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the claim that organizations must define and assign specific roles and responsibilities for AI governance, including risk assessment."
+  },
+  {
+   "id": "q3.r0.5",
+   "subquestion_id": "q3",
+   "claim": "Before deploying an AI system, organizations are required to conduct an impact assessment to evaluate potential effects on individuals, communities, and society.",
+   "quote": "Before deploying any AI system, organizations must assess its potential impacts on individuals, communities, and society \u2014 and assign clear responsibility for conducting and documenting that assessment.",
+   "source_id": "s_51903a4ddc",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the requirement to assess potential impacts on individuals, communities, and society before deploying an AI system."
+  },
+  {
+   "id": "q3.r0.6",
+   "subquestion_id": "q3",
+   "claim": "The standard requires organizations to establish a formal AI policy that is approved by senior leadership and communicated throughout the organization.",
+   "quote": "This control requires organizations to establish, document, and maintain a formal AI policy. The policy must be approved at senior leadership level and communicated across the organization.",
+   "source_id": "s_51903a4ddc",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the claim that organizations must establish a formal AI policy approved by senior leadership and communicated across the organization."
+  },
+  {
+   "id": "q4.r0.1",
+   "subquestion_id": "q4",
+   "claim": "The standard helps organizations manage risks related to AI while supporting innovation, trust, and accountability.",
+   "quote": "The standard helps organizations manage risks related to AI while supporting innovation, trust and accountability.",
+   "source_id": "s_a501299fe6",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim word-for-word."
+  },
+  {
+   "id": "q4.r0.2",
+   "subquestion_id": "q4",
+   "claim": "An AI management system helps organizations ensure transparency and accountability.",
+   "quote": "- ensure transparency and accountability",
+   "source_id": "s_a501299fe6",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the claim that an AI management system helps ensure transparency and accountability."
+  },
+  {
+   "id": "q4.r0.3",
+   "subquestion_id": "q4",
+   "claim": "An AI management system helps organizations address ethical, legal, and societal concerns.",
+   "quote": "- address ethical, legal and societal concerns",
+   "source_id": "s_a501299fe6",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote mentions addressing ethical, legal and societal concerns, but the claim adds that this is done by an AI management system."
+  },
+  {
+   "id": "q4.r0.4",
+   "subquestion_id": "q4",
+   "claim": "ISO/IEC 42001 defines requirements for an AI management system, including transparency and information provision.",
+   "quote": "- transparency and information provision",
+   "source_id": "s_a501299fe6",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote mentions transparency and information provision, but the claim introduces ISO/IEC 42001 and its definition of requirements for an AI management system."
+  },
+  {
+   "id": "q4.r0.5",
+   "subquestion_id": "q4",
+   "claim": "ISO/IEC 42001 addresses the unique challenges AI poses, such as ethical considerations, transparency, and continuous learning.",
+   "quote": "It addresses the unique challenges AI poses, such as ethical considerations, transparency, and continuous learning.",
+   "source_id": "s_e70c5ebc5e",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that it addresses the unique challenges AI poses, such as ethical considerations, transparency, and continuous learning."
+  },
+  {
+   "id": "q4.r0.6",
+   "subquestion_id": "q4",
+   "claim": "Responsible AI under the standard ensures ethical and responsible use of artificial intelligence.",
+   "quote": "- Responsible AI: ensures ethical and responsible use of artificial intelligence.",
+   "source_id": "s_e70c5ebc5e",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that Responsible AI ensures ethical and responsible use of artificial intelligence under the standard."
+  }
+ ],
+ "report": {
+  "markdown": "# Overview of ISO/IEC 42001 and its Requirements\n\nISO/IEC 42001 is the world's first international standard for an Artificial Intelligence Management System (AIMS), designed to help organizations responsibly manage, develop, and use AI systems. It requires entities to implement structured policies for AI governance, risk management, data governance, and transparency using the Plan-Do-Check-Act methodology [1][2].\n\n## Key findings\n- ISO/IEC 42001 is an international standard that specifies requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) [1].\n- It utilizes the Plan-Do-Check-Act methodology to put sound AI governance policies and procedures into practice [1].\n- The standard requires leadership and organizational context, AI policy and objectives, risk management, data governance, and system lifecycle controls [2].\n- Organizations must use Annex A as a structured reference set of controls to treat identified risks, implementing applicable controls and justifying any exclusions in a Statement of Applicability [3].\n- Prior to deploying an AI system, organizations are mandated to conduct an impact assessment on individuals, communities, and society [3].\n- The standard addresses unique AI challenges including transparency, accountability, continuous learning, and ethical, legal, and societal concerns [1][2].\n\n## Purpose and Scope of ISO/IEC 42001\nISO/IEC 42001 is designed for entities that provide or utilize AI-based products and services to ensure the responsible development and use of AI [1]. As the world's first AI management system standard, it provides guidance for a rapidly changing technological field by offering a structured way to balance innovation with governance [1]. The standard helps organizations manage risks related to artificial intelligence while actively supporting trust, accountability, and innovation [2].\n\n## Structure and Core Requirements of an AIMS\nAn Artificial Intelligence Management System under ISO/IEC 42001 defines specific requirements that are implemented using the Plan-Do-Check-Act methodology [1][2]. The foundational requirements include leadership and organizational context, AI policy and objectives, and risk management for AI systems [2]. Furthermore, the AIMS encompasses data governance, system lifecycle controls, transparency and information provision, performance evaluation and monitoring, and continual improvement [2]. \n\n## Risk Assessment and Management Controls\nThe standard mandates that organizations establish a formal AI policy approved by senior leadership and communicated across the organization [3]. It requires organizations to define and assign specific roles and responsibilities for AI governance, including accountability for AI risk assessments [3]. To treat risks identified during the risk assessment process, organizations must use Annex A as a structured set of controls [3]. Each control must be assessed for applicability; applicable controls must be implemented, and any exclusions must be formally justified in a Statement of Applicability [3]. Additionally, organizations must conduct an impact assessment to evaluate potential effects on individuals, communities, and society before deploying any AI system [3].\n\n## Transparency, Accountability, and Ethical Considerations\nISO/IEC 42001 is built to address the unique challenges posed by artificial intelligence, such as ethical considerations, transparency, and continuous learning [1]. The standard supports the ethical and responsible use of artificial intelligence while addressing broader legal and societal concerns [1][2]. Through information provision and systematic controls, the management system helps organizations ensure transparency and maintain accountability [2].\n\n## Gaps and caveats\nThe provided evidence outlines the general categories of requirements and specific controls such as Annex A, but it does not detail the exact step-by-step auditing criteria or specific technical thresholds required for compliance. Additionally, while the evidence notes that the standard addresses ethical and legal concerns, it does not provide an exhaustive list of all specific legal or ethical statutes covered.",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_e70c5ebc5e",
+    "url": "https://www.iso.org/standard/42001",
+    "title": "ISO/IEC 42001:2023",
+    "domain": "iso.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "ISO/IEC 42001 is an international standard that specifies requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within organizations.",
+     "It is designed for entities providing or utilizing AI-based products or services, ensuring responsible development and use of AI systems.",
+     "ISO/IEC 42001 is the world\u2019s first AI management system standard, providing valuable guidance for this rapidly changing field of technology.",
+     "For organizations, it sets out a structured way to manage risks and opportunities associated with AI, balancing innovation with governance.",
+     "Implementing this standard means putting in place policies and procedures for the sound governance of an organization in relation to AI, using the Plan\u2010Do\u2010Check\u2010Act methodology.",
+     "It addresses the unique challenges AI poses, such as ethical considerations, transparency, and continuous learning."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_a501299fe6",
+    "url": "https://www.iso.org/insights/iso-42001-explained",
+    "title": "ISO/IEC 42001 explained",
+    "domain": "iso.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "It provides requirements and guidance for organizations that develop, provide or use AI systems. The standard helps organizations manage risks related to AI while supporting innovation, trust and accountability.",
+     "ISO/IEC 42001 defines requirements for an AI management system, including:\n- leadership and organizational context\n- AI policy and objectives\n- risk management for AI systems",
+     "- data governance and system lifecycle controls\n- transparency and information provision\n- performance evaluation and monitoring\n- continual improvement",
+     "The standard helps organizations manage risks related to AI while supporting innovation, trust and accountability.",
+     "- ensure transparency and accountability",
+     "- address ethical, legal and societal concerns"
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_51903a4ddc",
+    "url": "https://certpro.com/hub/iso-42001/controls/iso-42001-controls-list/",
+    "title": "ISO 42001 Controls List: Annex A Explained",
+    "domain": "certpro.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "It serves the same purpose in the AIMS standard that Annex A serves in ISO 27001 \u2014 providing a structured reference set of controls that organizations use to treat the risks identified in their risk assessment process.",
+     "According to the official ISO standard publication, each control must be assessed for applicability to your specific context. Controls that are applicable must be implemented and evidenced. Controls that are excluded must be formally justified in the Statement of Applicability.",
+     "This control requires organizations to define and assign specific roles and responsibilities for AI governance. Who is accountable for AI risk assessment? Who owns the AIMS documentation? Who has authority to approve AI system deployments?",
+     "Before deploying any AI system, organizations must assess its potential impacts on individuals, communities, and society \u2014 and assign clear responsibility for conducting and documenting that assessment.",
+     "This control requires organizations to establish, document, and maintain a formal AI policy. The policy must be approved at senior leadership level and communicated across the organization."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.875,
+  "dropped_citations": 0,
+  "unverified_claims": 1
+ },
+ "usage": {
+  "prompt_tokens": 15423,
+  "completion_tokens": 3778,
+  "llm_calls": 8,
+  "cost_usd": 0.014072
+ },
+ "tool_calls": 16,
+ "notes": [],
+ "latency_s": 29.13,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:21:02.829+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:21:04.419+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 283,
+    "completion_tokens": 269,
+    "llm_calls": 1,
+    "cost_usd": 0.000757
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:21:04.419+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 4
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:21:04.425+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is ISO/IEC 42001 and what is its primary purpose?",
+      "rationale": "Defines the standard and its overall context in artificial intelligence management."
+     },
+     {
+      "id": "q2",
+      "question": "What are the core requirements and structure of an Artificial Intelligence Management System (AIMS) under ISO/IEC 42001?",
+      "rationale": "Identifies the structural framework and mandatory clauses required for compliance."
+     },
+     {
+      "id": "q3",
+      "question": "What specific risk assessment and risk management controls does ISO/IEC 42001 mandate?",
+      "rationale": "Details how organizations must handle AI-specific risks and mitigations."
+     },
+     {
+      "id": "q4",
+      "question": "What are the requirements for transparency, accountability, and ethical considerations in ISO/IEC 42001?",
+      "rationale": "Covers the governance, stakeholder impact, and responsible AI practices required by the standard."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:21:04.428+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is ISO/IEC 42001 and what is its primary purpose?",
+     "rationale": "Defines the standard and its overall context in artificial intelligence management."
+    },
+    "query": "What is ISO/IEC 42001 and what is its primary purpose?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:21:04.428+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "What are the core requirements and structure of an Artificial Intelligence Management System (AIMS) under ISO/IEC 42001?",
+     "rationale": "Identifies the structural framework and mandatory clauses required for compliance."
+    },
+    "query": "What are the core requirements and structure of an Artificial Intelligence Management System (AIMS) under ISO/IEC 42001?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:21:04.428+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What specific risk assessment and risk management controls does ISO/IEC 42001 mandate?",
+     "rationale": "Details how organizations must handle AI-specific risks and mitigations."
+    },
+    "query": "What specific risk assessment and risk management controls does ISO/IEC 42001 mandate?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:21:04.428+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "What are the requirements for transparency, accountability, and ethical considerations in ISO/IEC 42001?",
+     "rationale": "Covers the governance, stakeholder impact, and responsible AI practices required by the standard."
+    },
+    "query": "What are the requirements for transparency, accountability, and ethical considerations in ISO/IEC 42001?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:21:07.204+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is ISO/IEC 42001 and what is its primary purpose?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:21:07.647+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.iso.org/insights/iso-42001-explained",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:21:07.647+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_a501299fe6",
+     "url": "https://www.iso.org/insights/iso-42001-explained",
+     "title": "ISO/IEC 42001 explained",
+     "domain": "iso.org",
+     "snippet": "ISO/IEC 42001 is the International Standard for AI management systems. It provides requirements and guidance for organizations that develop, provide or use AI systems. The standard helps organizations manage risks related to AI while supporting innovation, trust and accountability.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:21:07.647+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.iso.org/standard/42001",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:21:07.647+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_e70c5ebc5e",
+     "url": "https://www.iso.org/standard/42001",
+     "title": "ISO/IEC 42001:2023",
+     "domain": "iso.org",
+     "snippet": "What is ISO/IEC 42001? ISO/IEC 42001 is an international standard that specifies requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within organizations.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:21:07.647+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-42001",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:21:07.647+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_67ee7a2441",
+     "url": "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-42001",
+     "title": "ISO/IEC 42001:2023 Artificial Intelligence Management System Standards",
+     "domain": "learn.microsoft.com",
+     "snippet": "Sep 11, 2026 \u00b7 ISO/IEC 42001 is an international standard that specifies requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within organizations.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:21:09.513+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "ISO/IEC 42001 is an international standard that specifies requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within organizations.",
+     "quote": "ISO/IEC 42001 is an international standard that specifies requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within organizations.",
+     "source_id": "s_e70c5ebc5e",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:21:09.513+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "It is designed for entities providing or utilizing AI-based products or services, ensuring responsible development and use of AI systems.",
+     "quote": "It is designed for entities providing or utilizing AI-based products or services, ensuring responsible development and use of AI systems.",
+     "source_id": "s_e70c5ebc5e",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:21:09.513+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "ISO/IEC 42001 is the world's first AI management system standard, providing valuable guidance for this rapidly changing field of technology.",
+     "quote": "ISO/IEC 42001 is the world\u2019s first AI management system standard, providing valuable guidance for this rapidly changing field of technology.",
+     "source_id": "s_e70c5ebc5e",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:21:09.513+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.4",
+     "subquestion_id": "q1",
+     "claim": "For organizations, it sets out a structured way to manage risks and opportunities associated with AI, balancing innovation with governance.",
+     "quote": "For organizations, it sets out a structured way to manage risks and opportunities associated with AI, balancing innovation with governance.",
+     "source_id": "s_e70c5ebc5e",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:21:09.513+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.5",
+     "subquestion_id": "q1",
+     "claim": "ISO/IEC 42001 provides requirements and guidance for organizations that develop, provide or use AI systems to help manage risks while supporting innovation, trust, and accountability.",
+     "quote": "It provides requirements and guidance for organizations that develop, provide or use AI systems. The standard helps organizations manage risks related to AI while supporting innovation, trust and accountability.",
+     "source_id": "s_a501299fe6",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:21:09.513+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 3266,
+    "completion_tokens": 503,
+    "llm_calls": 1,
+    "cost_usd": 0.002237
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:21:09.513+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 5,
+    "sources": 3,
+    "seconds": 5.09
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:21:10.221+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "What are the core requirements and structure of an Artificial Intelligence Management System (AIMS) under ISO/IEC 42001?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:21:10.359+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.iso.org/standard/42001",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:21:10.359+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_e70c5ebc5e",
+     "url": "https://www.iso.org/standard/42001",
+     "title": "ISO/IEC 42001:2023",
+     "domain": "iso.org",
+     "snippet": "ISO/IEC 42001 specifies the requirements and provides guidance for establishing, implementing, maintaining and continually improving an AI management system within the context of an organization.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:21:10.359+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.iso.org/insights/iso-42001-explained",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:21:10.359+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_a501299fe6",
+     "url": "https://www.iso.org/insights/iso-42001-explained",
+     "title": "ISO/IEC 42001 explained",
+     "domain": "iso.org",
+     "snippet": "ISO/IEC 42001 is the International Standard for AI management systems. It provides requirements and guidance for organizations that develop, provide or use AI systems. The standard helps organizations manage risks related to AI while supporting innovation, trust and accountability.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:21:10.359+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.researchgate.net/publication/407524882_ISOIEC_420012023_Artificial_Intelligence_Management_System_AIMS_-_A_Practical_Implementation_Guide_with_Templates_Risk_Registers_and_Operational_Controls",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:21:10.359+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_cb83ccfd1e",
+     "url": "https://www.researchgate.net/publication/407524882_ISOIEC_420012023_Artificial_Intelligence_Management_System_AIMS_-_A_Practical_Implementation_Guide_with_Templates_Risk_Registers_and_Operational_Controls",
+     "title": "(PDF) ISO/IEC 42001:2023 Artificial Intelligence Management ...",
+     "domain": "researchgate.net",
+     "snippet": "Jul 24, 2026 \u00b7 The book explains the structure, clauses, controls, and implementation requirements of ISO/IEC 42001:2023 while providing practical tools to support deployment.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:21:12.012+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "The ISO/IEC 42001 standard uses the Plan-Do-Check-Act methodology for putting policies and procedures in place regarding AI governance.",
+     "quote": "Implementing this standard means putting in place policies and procedures for the sound governance of an organization in relation to AI, using the Plan\u2010Do\u2010Check\u2010Act methodology.",
+     "source_id": "s_e70c5ebc5e",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:21:12.012+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "ISO/IEC 42001 defines specific requirements for an Artificial Intelligence Management System (AIMS), which include leadership and organizational context, AI policy and objectives, and risk management.",
+     "quote": "ISO/IEC 42001 defines requirements for an AI management system, including:\n- leadership and organizational context\n- AI policy and objectives\n- risk management for AI systems",
+     "source_id": "s_a501299fe6",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:21:12.012+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.3",
+     "subquestion_id": "q2",
+     "claim": "Additional requirements of an AIMS under ISO/IEC 42001 include data governance, system lifecycle controls, transparency, performance evaluation, and continual improvement.",
+     "quote": "- data governance and system lifecycle controls\n- transparency and information provision\n- performance evaluation and monitoring\n- continual improvement",
+     "source_id": "s_a501299fe6",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:21:12.012+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 2245,
+    "completion_tokens": 329,
+    "llm_calls": 1,
+    "cost_usd": 0.001496
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:21:12.012+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 7.59
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:21:12.029+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What specific risk assessment and risk management controls does ISO/IEC 42001 mandate?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:21:14.582+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.iso.org/insights/iso-42001-explained",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:21:14.582+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_a501299fe6",
+     "url": "https://www.iso.org/insights/iso-42001-explained",
+     "title": "ISO/IEC 42001 explained",
+     "domain": "iso.org",
+     "snippet": "ISO/IEC 42001 is the International Standard for AI management systems. It provides requirements and guidance for organizations that develop, provide or use AI systems. The standard helps organizations manage risks related to AI while supporting innovation, trust and accountability.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:21:14.582+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.iso.org/standard/42001",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:21:14.582+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_e70c5ebc5e",
+     "url": "https://www.iso.org/standard/42001",
+     "title": "ISO/IEC 42001:2023",
+     "domain": "iso.org",
+     "snippet": "ISO/IEC 42001 is the world\u2019s first AI management system standard, providing valuable guidance for this rapidly changing field of technology. It addresses the unique challenges AI poses, such as ethical considerations, transparency, and continuous learning.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:21:14.582+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://certpro.com/hub/iso-42001/controls/iso-42001-controls-list/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:21:14.582+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_51903a4ddc",
+     "url": "https://certpro.com/hub/iso-42001/controls/iso-42001-controls-list/",
+     "title": "ISO 42001 Controls List: Annex A Explained",
+     "domain": "certpro.com",
+     "snippet": "According to the official ISO standard publication, each control must be assessed for applicability to your specific context. Controls that are applicable must be implemented and evidenced. Controls that are excluded must be formally justified in the Statement of Applicability.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:21:23.235+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "ISO/IEC 42001 requires organizations to establish a risk management process for AI systems, which includes identifying and assessing AI-related risks.",
+     "quote": "ISO/IEC 42001 defines requirements for an AI management system, including: ... risk management for AI systems",
+     "source_id": "s_a501299fe6",
+     "quote_found": false,
+     "verdict": "unsupported",
+     "verdict_reason": "quote not found verbatim in the fetched page"
+    }
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:21:23.235+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "The standard utilizes Annex A to provide a structured set of controls that organizations must use to treat risks identified during their risk assessment process.",
+     "quote": "It serves the same purpose in the AIMS standard that Annex A serves in ISO 27001 \u2014 providing a structured reference set of controls that organizations use to treat the risks identified in their risk assessment process.",
+     "source_id": "s_51903a4ddc",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:21:23.235+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.3",
+     "subquestion_id": "q3",
+     "claim": "Organizations are required to assess the applicability of each control in Annex A to their specific context, implementing applicable controls and justifying any exclusions in a Statement of Applicability.",
+     "quote": "According to the official ISO standard publication, each control must be assessed for applicability to your specific context. Controls that are applicable must be implemented and evidenced. Controls that are excluded must be formally justified in the Statement of Applicability.",
+     "source_id": "s_51903a4ddc",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:21:23.235+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.4",
+     "subquestion_id": "q3",
+     "claim": "ISO/IEC 42001 mandates that organizations define and assign specific roles and responsibilities for AI governance, including accountability for AI risk assessment.",
+     "quote": "This control requires organizations to define and assign specific roles and responsibilities for AI governance. Who is accountable for AI risk assessment? Who owns the AIMS documentation? Who has authority to approve AI system deployments?",
+     "source_id": "s_51903a4ddc",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:21:23.235+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.5",
+     "subquestion_id": "q3",
+     "claim": "Before deploying an AI system, organizations are required to conduct an impact assessment to evaluate potential effects on individuals, communities, and society.",
+     "quote": "Before deploying any AI system, organizations must assess its potential impacts on individuals, communities, and society \u2014 and assign clear responsibility for conducting and documenting that assessment.",
+     "source_id": "s_51903a4ddc",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:21:23.235+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.6",
+     "subquestion_id": "q3",
+     "claim": "The standard requires organizations to establish a formal AI policy that is approved by senior leadership and communicated throughout the organization.",
+     "quote": "This control requires organizations to establish, document, and maintain a formal AI policy. The policy must be approved at senior leadership level and communicated across the organization.",
+     "source_id": "s_51903a4ddc",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:21:23.235+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 3416,
+    "completion_tokens": 626,
+    "llm_calls": 1,
+    "cost_usd": 0.00259
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:21:23.235+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 6,
+    "sources": 3,
+    "seconds": 18.81
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:21:24.526+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "What are the requirements for transparency, accountability, and ethical considerations in ISO/IEC 42001?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:21:24.591+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.iso.org/insights/iso-42001-explained",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:21:24.591+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_a501299fe6",
+     "url": "https://www.iso.org/insights/iso-42001-explained",
+     "title": "ISO/IEC 42001 explained",
+     "domain": "iso.org",
+     "snippet": "ISO/IEC 42001 is the International Standard for AI management systems. It provides requirements and guidance for organizations that develop, provide or use AI systems. The standard helps organizations manage risks related to AI while supporting innovation, trust and accountability.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:21:24.591+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.iso.org/standard/42001",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:21:24.591+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_e70c5ebc5e",
+     "url": "https://www.iso.org/standard/42001",
+     "title": "ISO/IEC 42001:2023",
+     "domain": "iso.org",
+     "snippet": "ISO/IEC 42001 is the world\u2019s first AI management system standard, providing valuable guidance for this rapidly changing field of technology. It addresses the unique challenges AI poses, such as ethical considerations, transparency, and continuous learning.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:21:24.591+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.researchgate.net/publication/407524882_ISOIEC_420012023_Artificial_Intelligence_Management_System_AIMS_-_A_Practical_Implementation_Guide_with_Templates_Risk_Registers_and_Operational_Controls",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:21:24.591+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_cb83ccfd1e",
+     "url": "https://www.researchgate.net/publication/407524882_ISOIEC_420012023_Artificial_Intelligence_Management_System_AIMS_-_A_Practical_Implementation_Guide_with_Templates_Risk_Registers_and_Operational_Controls",
+     "title": "(PDF) ISO/IEC 42001:2023 Artificial Intelligence Management ...",
+     "domain": "researchgate.net",
+     "snippet": "Jul 24, 2026 \u00b7 The book explains the structure, clauses, controls, and implementation requirements of ISO/IEC 42001:2023 while providing practical tools to support deployment.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:21:26.371+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.1",
+     "subquestion_id": "q4",
+     "claim": "The standard helps organizations manage risks related to AI while supporting innovation, trust, and accountability.",
+     "quote": "The standard helps organizations manage risks related to AI while supporting innovation, trust and accountability.",
+     "source_id": "s_a501299fe6",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:21:26.371+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.2",
+     "subquestion_id": "q4",
+     "claim": "An AI management system helps organizations ensure transparency and accountability.",
+     "quote": "- ensure transparency and accountability",
+     "source_id": "s_a501299fe6",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:21:26.371+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.3",
+     "subquestion_id": "q4",
+     "claim": "An AI management system helps organizations address ethical, legal, and societal concerns.",
+     "quote": "- address ethical, legal and societal concerns",
+     "source_id": "s_a501299fe6",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:21:26.371+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.4",
+     "subquestion_id": "q4",
+     "claim": "ISO/IEC 42001 defines requirements for an AI management system, including transparency and information provision.",
+     "quote": "- transparency and information provision",
+     "source_id": "s_a501299fe6",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:21:26.371+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.5",
+     "subquestion_id": "q4",
+     "claim": "ISO/IEC 42001 addresses the unique challenges AI poses, such as ethical considerations, transparency, and continuous learning.",
+     "quote": "It addresses the unique challenges AI poses, such as ethical considerations, transparency, and continuous learning.",
+     "source_id": "s_e70c5ebc5e",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:21:26.371+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.6",
+     "subquestion_id": "q4",
+     "claim": "Responsible AI under the standard ensures ethical and responsible use of artificial intelligence.",
+     "quote": "- Responsible AI: ensures ethical and responsible use of artificial intelligence.",
+     "source_id": "s_e70c5ebc5e",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:21:26.371+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 2240,
+    "completion_tokens": 414,
+    "llm_calls": 1,
+    "cost_usd": 0.001707
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:21:26.371+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 6,
+    "sources": 3,
+    "seconds": 21.94
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:21:26.374+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim word-for-word."
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim word-for-word."
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote is identical to the claim, aside from a minor punctuation difference (straight vs curly apostrophe)."
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim word-for-word."
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the claim about providing requirements, guidance, risk management, and supporting innovation, trust, and accountability."
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the claim that the standard uses the Plan-Do-Check-Act methodology for governance policies and procedures."
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote lists the exact requirements mentioned in the claim."
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote lists the additional requirements matching the claim."
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote clearly states that Annex A provides a structured reference set of controls used to treat risks identified in the risk assessment process."
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the requirement to assess applicability, implement applicable controls, and justify exclusions in a Statement of Applicability."
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the claim that organizations must define and assign specific roles and responsibilities for AI governance, including risk assessment."
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the requirement to assess potential impacts on individuals, communities, and society before deploying an AI system."
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.6",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the claim that organizations must establish a formal AI policy approved by senior leadership and communicated across the organization."
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim word-for-word."
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the claim that an AI management system helps ensure transparency and accountability."
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.3",
+    "verdict": "partial",
+    "verdict_reason": "The quote mentions addressing ethical, legal and societal concerns, but the claim adds that this is done by an AI management system."
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.4",
+    "verdict": "partial",
+    "verdict_reason": "The quote mentions transparency and information provision, but the claim introduces ISO/IEC 42001 and its definition of requirements for an AI management system."
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that it addresses the unique challenges AI poses, such as ethical considerations, transparency, and continuous learning."
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.6",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that Responsible AI ensures ethical and responsible use of artificial intelligence under the standard."
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 2221,
+    "completion_tokens": 851,
+    "llm_calls": 2,
+    "cost_usd": 0.002794
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:21:28.331+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 17,
+    "partial": 2,
+    "unsupported": 1,
+    "requeries": [],
+    "notes": []
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:21:28.334+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:21:30.018+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# Overview"
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:21:30.018+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of ISO/IEC 42001 and its Requirements\n\nISO/IEC "
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:21:30.018+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "42001 is the world's first international standard for an Artificial Intelligence Management System (AIMS), designed to"
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:21:30.018+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " help organizations responsibly manage, develop, and use AI systems. It requires entities to implement structured policies for AI governance, risk"
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:21:30.054+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " management, data governance, and transparency using the Plan-Do-Check-Act methodology [1][2].\n\n## Key findings\n"
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:21:30.120+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "- ISO/IEC 42001 is an international standard that specifies requirements for establishing, implementing, maintaining, and continually improving an Artificial"
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:21:30.199+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Intelligence Management System (AIMS) [1].\n- It utilizes the Plan-Do-Check-Act methodology to"
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:21:30.259+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " put sound AI governance policies and procedures into practice [1].\n- The standard requires leadership and organizational context, AI policy and objectives, risk management"
+   }
+  },
+  {
+   "seq": 95,
+   "ts": "2026-11-30T11:21:30.317+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", data governance, and system lifecycle controls [2].\n- Organizations must use Annex A as a structured reference set of controls"
+   }
+  },
+  {
+   "seq": 96,
+   "ts": "2026-11-30T11:21:30.375+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " to treat identified risks, implementing applicable controls and justifying any exclusions in a Statement of Applicability [3].\n- Prior to deploying an AI system"
+   }
+  },
+  {
+   "seq": 97,
+   "ts": "2026-11-30T11:21:30.456+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", organizations are mandated to conduct an impact assessment on individuals, communities, and society [3].\n- The standard addresses unique AI challenges including"
+   }
+  },
+  {
+   "seq": 98,
+   "ts": "2026-11-30T11:21:30.506+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " transparency, accountability, continuous learning, and ethical, legal, and societal concerns [1][2].\n\n## Purpose and Scope"
+   }
+  },
+  {
+   "seq": 99,
+   "ts": "2026-11-30T11:21:30.568+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of ISO/IEC 42001\nISO/IEC 42001 is designed for entities that provide or utilize"
+   }
+  },
+  {
+   "seq": 100,
+   "ts": "2026-11-30T11:21:30.626+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " AI-based products and services to ensure the responsible development and use of AI [1]. As the world's first AI"
+   }
+  },
+  {
+   "seq": 101,
+   "ts": "2026-11-30T11:21:30.695+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " management system standard, it provides guidance for a rapidly changing technological field by offering a structured way to balance innovation with governance [1]. The"
+   }
+  },
+  {
+   "seq": 102,
+   "ts": "2026-11-30T11:21:30.751+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " standard helps organizations manage risks related to artificial intelligence while actively supporting trust, accountability, and innovation [2].\n\n## Structure and Core Requirements of an"
+   }
+  },
+  {
+   "seq": 103,
+   "ts": "2026-11-30T11:21:30.843+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " AIMS\nAn Artificial Intelligence Management System under ISO/IEC 42001 defines specific requirements that are implemented using the Plan"
+   }
+  },
+  {
+   "seq": 104,
+   "ts": "2026-11-30T11:21:30.901+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "-Do-Check-Act methodology [1][2]. The foundational requirements include leadership and organizational context, AI policy and objectives, and"
+   }
+  },
+  {
+   "seq": 105,
+   "ts": "2026-11-30T11:21:30.976+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " risk management for AI systems [2]. Furthermore, the AIMS encompasses data governance, system lifecycle controls, transparency and information provision,"
+   }
+  },
+  {
+   "seq": 106,
+   "ts": "2026-11-30T11:21:31.039+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " performance evaluation and monitoring, and continual improvement [2]. \n\n## Risk Assessment and Management Controls\nThe standard mandates that"
+   }
+  },
+  {
+   "seq": 107,
+   "ts": "2026-11-30T11:21:31.142+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " organizations establish a formal AI policy approved by senior leadership and communicated across the organization [3]. It requires organizations to define and assign specific"
+   }
+  },
+  {
+   "seq": 108,
+   "ts": "2026-11-30T11:21:31.198+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " roles and responsibilities for AI governance, including accountability for AI risk assessments [3]. To treat risks identified during the risk"
+   }
+  },
+  {
+   "seq": 109,
+   "ts": "2026-11-30T11:21:31.269+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " assessment process, organizations must use Annex A as a structured set of controls [3]. Each control must be assessed for applicability"
+   }
+  },
+  {
+   "seq": 110,
+   "ts": "2026-11-30T11:21:31.333+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "; applicable controls must be implemented, and any exclusions must be formally justified in a Statement of Applicability [3]. Additionally, organizations"
+   }
+  },
+  {
+   "seq": 111,
+   "ts": "2026-11-30T11:21:31.396+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " must conduct an impact assessment to evaluate potential effects on individuals, communities, and society before deploying any AI system [3]."
+   }
+  },
+  {
+   "seq": 112,
+   "ts": "2026-11-30T11:21:31.458+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "\n\n## Transparency, Accountability, and Ethical Considerations\nISO/IEC 42001 is built to address the"
+   }
+  },
+  {
+   "seq": 113,
+   "ts": "2026-11-30T11:21:31.553+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " unique challenges posed by artificial intelligence, such as ethical considerations, transparency, and continuous learning [1]. The standard supports the ethical"
+   }
+  },
+  {
+   "seq": 114,
+   "ts": "2026-11-30T11:21:31.614+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " and responsible use of artificial intelligence while addressing broader legal and societal concerns [1][2]. Through information provision and systematic controls, the management"
+   }
+  },
+  {
+   "seq": 115,
+   "ts": "2026-11-30T11:21:31.746+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " system helps organizations ensure transparency and maintain accountability [2].\n\n## Gaps and caveats\nThe provided evidence outlines the general categories"
+   }
+  },
+  {
+   "seq": 116,
+   "ts": "2026-11-30T11:21:31.748+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of requirements and specific controls such as Annex A, but it does not detail the exact step-by-step auditing criteria or specific"
+   }
+  },
+  {
+   "seq": 117,
+   "ts": "2026-11-30T11:21:31.841+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " technical thresholds required for compliance. Additionally, while the evidence notes that the standard addresses ethical and legal concerns, it does not provide an"
+   }
+  },
+  {
+   "seq": 118,
+   "ts": "2026-11-30T11:21:31.955+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " exhaustive list of all specific legal or ethical statutes covered."
+   }
+  },
+  {
+   "seq": 119,
+   "ts": "2026-11-30T11:21:31.956+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1752,
+    "completion_tokens": 786,
+    "llm_calls": 1,
+    "cost_usd": 0.002491
+   }
+  },
+  {
+   "seq": 120,
+   "ts": "2026-11-30T11:21:31.958+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.875,
+    "dropped_citations": 0,
+    "sources": 3
+   }
+  }
+ ]
+}

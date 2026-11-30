@@ -1,0 +1,2263 @@
+{
+ "question": "How does Self-RAG work and how does it differ from standard RAG?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is the core architecture and working mechanism of Self-RAG (Self-Reflective Retrieval-Augmented Generation)?",
+   "rationale": "To understand the fundamental components, training approach, and inference workflow of Self-RAG."
+  },
+  {
+   "id": "q2",
+   "question": "How do standard RAG systems operate compared to Self-RAG in terms of retrieval timing and generation control?",
+   "rationale": "To establish a clear baseline of standard RAG for direct comparison against Self-RAG's reflective token mechanism."
+  },
+  {
+   "id": "q3",
+   "question": "What are the specific critique and generation tokens used by Self-RAG to evaluate relevance, support, and utility?",
+   "rationale": "To detail the specialized special tokens that enable Self-RAG's self-reflection and dynamic decision-making during generation."
+  },
+  {
+   "id": "q4",
+   "question": "What are the performance benchmarks and advantages of Self-RAG over standard RAG on open-domain QA and factuality tasks?",
+   "rationale": "To provide empirical evidence and metrics demonstrating how and why Self-RAG outperforms standard RAG."
+  }
+ ],
+ "sources": {
+  "s_e3ad733812": {
+   "id": "s_e3ad733812",
+   "url": "https://arxiv.org/abs/2310.11511",
+   "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+   "domain": "arxiv.org",
+   "snippet": "Oct 17, 2023 \u00b7 We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (Self-RAG) that enhances an LM's quality and factuality through retrieval and self-reflection. Oct 20, 2026 \u00b7 Self-RAG augments generation with special signals for retrieval and reflection. Its training",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_79c755895d": {
+   "id": "s_79c755895d",
+   "url": "https://www.geeksforgeeks.org/artificial-intelligence/self-rag-retrieval-augmented-generation/",
+   "title": "Self RAG (Retrieval Augmented Generation)",
+   "domain": "geeksforgeeks.org",
+   "snippet": "Sep 22, 2025 \u00b7 While RAG offered improvements over plain LLMs, it remained inflexible, noisy, slow and costly. Self RAG addresses these issues by being adaptive, targeted, faster and more streamlined.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_e0b6e79c19": {
+   "id": "s_e0b6e79c19",
+   "url": "https://www.meilisearch.com/blog/self-rag",
+   "title": "Self-RAG explained: how self-reflective retrieval boosts AI outputs",
+   "domain": "meilisearch.com",
+   "snippet": "Mar 31, 2026 \u00b7 Learn what self-RAG is, how it works, and why self-reflective retrieval-augmented generation reduces hallucinations and improves reliability in LLM systems.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_83bdabfdc0": {
+   "id": "s_83bdabfdc0",
+   "url": "https://arxiv.org/html/2506.00054v1",
+   "title": "Retrieval-Augmented Generation: A Comprehensive Survey of Architectures, Enhancements, and Robustness Frontiers",
+   "domain": "arxiv.org",
+   "snippet": "This survey aims to consolidate current knowledge in RAG research and serve as a foundation for the next generation of retrieval-augmented language modeling systems.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_ed9bd071ee": {
+   "id": "s_ed9bd071ee",
+   "url": "https://arxiv.org/pdf/2507.18910",
+   "title": "A Systematic Review of Key Retrieval-Augmented Generation ...",
+   "domain": "arxiv.org",
+   "snippet": "Jul 28, 2025 \u00b7 A comparative evaluation of RAG implementations is conducted, benchmarking performance on retrieval accuracy, generation fluency, latency, and computational efficiency. Persistent challenges such as retrieval quality, privacy concerns, and integration overhead are critically assessed.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_1c9c0ad611": {
+   "id": "s_1c9c0ad611",
+   "url": "https://towardsdatascience.com/agentic-rag-vs-classic-rag-from-a-pipeline-to-a-control-loop/",
+   "title": "Agentic RAG vs Classic RAG: From a Pipeline to a Control Loop",
+   "domain": "towardsdatascience.com",
+   "snippet": "Mar 3, 2026 \u00b7 Agentic RAG retains the retriever and generator components but changes the control structure. Instead of relying on a single retrieval pass, retrieval is wrapped in a loop, allowing the system to review its evidence, identify gaps, and attempt retrieval again if needed.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_0c3b07bb83": {
+   "id": "s_0c3b07bb83",
+   "url": "https://arxiv.org/html/2310.11511",
+   "title": "Self-rag: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+   "domain": "arxiv.org",
+   "snippet": "Self-Rag trains an LM to learn to retrieve, generate, and critique text passages and its own generation by predicting the next tokens from its original vocabulary as well as newly added special tokens, called reflection tokens.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_e4522eda0e": {
+   "id": "s_e4522eda0e",
+   "url": "https://www.codersarts.com/post/self-rag-how-a-model-learns-to-decide-when-to-retrieve-and-critique-its-own-answers",
+   "title": "Self-RAG: How a Model Learns to Decide When to Retrieve and Critique Its Own Answers",
+   "domain": "codersarts.com",
+   "snippet": "Nov 4, 2026 \u00b7 Learn how reflection tokens let a language model decide when to retrieve, judge relevance and support, and critique its own output, and how teams approximate it in practice.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_041f7b8fd8": {
+   "id": "s_041f7b8fd8",
+   "url": "https://arxiv.org/html/2310.11511v1",
+   "title": "Self-rag: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+   "domain": "arxiv.org",
+   "snippet": "Specifically, Self-Rag outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models. 1",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_a44a1a658a": {
+   "id": "s_a44a1a658a",
+   "url": "https://selfrag.github.io/?trk=public_post-text",
+   "title": "Self-RAG: Learning to Retrieve, Generate and Critique through Self-Reflections",
+   "domain": "selfrag.github.io",
+   "snippet": "Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_63b4a3bb08": {
+   "id": "s_63b4a3bb08",
+   "url": "https://arxiv.org/pdf/2310.11511v1",
+   "title": "SELF RAG: LEARNING TO RETRIEVE, GENERATE AND CRITIQUE THROUGH ...",
+   "domain": "arxiv.org",
+   "snippet": "Figure 1: Overview of SELF-RAG. SELF-RAG learns to retrieve, critique, and generate text passages to enhance overall generation quality, factuality, and verifiability.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_b9ef8fb457": {
+   "id": "s_b9ef8fb457",
+   "url": "https://par.nsf.gov/servlets/purl/10539591",
+   "title": "SELF-RAG: LEARNING TO RETRIEVE, GENERATE, AND CRITIQUE ...",
+   "domain": "par.nsf.gov",
+   "snippet": "SELF-RAG trains an LM to learn to retrieve, generate, and critique text passages and its own generation by predicting the next tokens from its original vocabulary as well as newly added special tokens, called reflection tokens.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain"
+   ],
+   "fetched": false
+  },
+  "s_dc60aedd7e": {
+   "id": "s_dc60aedd7e",
+   "url": "https://github.com/AkariAsai/self-rag",
+   "title": "GitHub - AkariAsai/self-rag: This includes the original implementation of SELF-RAG: Learning to Retrieve, Generate and Critique through self-reflection by Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Si",
+   "domain": "github.com",
+   "snippet": "This includes the original implementation of SELF-RAG: Learning to Retrieve, Generate and Critique through self-reflection (ICLR 2024, Oral top 1%) by Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, and Hannaneh Hajishirzi. Website | 7B Model | 13B Model | Paper | Training data | Twitter summary | U",
+   "credibility": 0.6,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "established reference site"
+   ],
+   "fetched": true
+  },
+  "s_b6c465e2f2": {
+   "id": "s_b6c465e2f2",
+   "url": "https://selfrag.github.io/",
+   "title": "Self-RAG: Learning to Retrieve, Generate and Critique through Self-Reflections",
+   "domain": "selfrag.github.io",
+   "snippet": "Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_f8f8758019": {
+   "id": "s_f8f8758019",
+   "url": "https://openreview.net/forum?id=hSyW5go0v8",
+   "title": "Verifying your browser",
+   "domain": "openreview.net",
+   "snippet": "Feb 1, 2024 \u00b7 Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning, and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models. Our code and traine",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_abdc1372be": {
+   "id": "s_abdc1372be",
+   "url": "https://openreview.net/pdf/9a78cf641fab9032078e65ae2734293ae8e2f398.pdf",
+   "title": "SELF RAG: LEARNING TO RETRIEVE, GENERATE AND ... - OpenReview",
+   "domain": "openreview.net",
+   "snippet": "Figure 1: Overview of SELF-RAG. SELF-RAG learns to retrieve, critique, and generate text passages to enhance overall generation quality, factuality, and verifiability.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "Self-RAG uses special tokens called reflection tokens to enable the model to adaptively decide when to retrieve, evaluate retrieved passages, and critique its own generations.",
+   "quote": "Our framework trains a single arbitrary LM that adaptively retrieves passages on-demand, and generates and reflects on retrieved passages and its own generations using special tokens, called reflection tokens.",
+   "source_id": "s_e3ad733812",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly states that the framework uses reflection tokens to adaptively retrieve, generate, and reflect on retrieved passages and generations."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "Reflection tokens are categorized into retrieval decision tokens (such as [Retrieve] and [No Retrieval]) and critique quality tokens (such as [ISREL], [ISSUP], and [ISUSE]).",
+   "quote": "There are two types of Retrieval Tokens i.e [Retrieve] and [No Retrieval].\n- Critique Quality Tokens: It indicates the relevance, supportiveness and usefulness of the retrieved information. Some of the Critique Quality Tokens are [ISREL] , [ISSUP] and [ISUSE].",
+   "source_id": "s_79c755895d",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms the categorization of reflection tokens into retrieval decision tokens and critique quality tokens, providing the specified examples for both."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "The Self-RAG architecture is trained through a process involving a generator and a critic model using reflection tokens.",
+   "quote": "Self-RAG Architecture is trained through a two-step process involving a generator and a critic model, using special reflection tokens.",
+   "source_id": "s_79c755895d",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the claim that the architecture involves a generator and a critic model using reflection tokens."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "Classic RAG operates via a linear, single-pass pipeline where a fixed set of passages is retrieved once and an answer is generated based on that single retrieval.",
+   "quote": "Classic RAG is straightforward to understand because it follows a linear process. A user query is received, the system retrieves a fixed set of passages, and the model generates an answer based on that single retrieval.",
+   "source_id": "s_1c9c0ad611",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms that classic RAG follows a linear process, retrieves a fixed set of passages, and generates an answer based on that single retrieval."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "Unlike standard RAG which uses a fixed top-k retrieval step, Self-RAG retrieves critiques and passages on demand rather than always following a fixed retrieval step.",
+   "quote": "Self-RAG is a good example of this research direction: it is designed to retrieve on demand the critique of retrieved passages and to generate them, rather than always using a fixed top-k retrieval step.",
+   "source_id": "s_1c9c0ad611",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms that Self-RAG retrieves on demand rather than always using a fixed top-k retrieval step."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "Self-RAG uses reflection tokens categorized into retrieval and critique tokens to evaluate generation quality and determine retrieval needs.",
+   "quote": "Reflection tokens are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively (Figure 1 right).",
+   "source_id": "s_0c3b07bb83",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms the categorization of reflection tokens into retrieval and critique tokens and their purpose."
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "The retrieve signal indicates whether retrieval is needed at a given point, with options such as yes, no, or continue using earlier evidence.",
+   "quote": "The Retrieve Signal\nSays whether retrieval is needed at this point, with options such as yes, no, or continue using earlier evidence.",
+   "source_id": "s_e4522eda0e",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms the retrieve signal indicates if retrieval is needed and lists the specified options."
+  },
+  {
+   "id": "q3.r0.3",
+   "subquestion_id": "q3",
+   "claim": "The relevance signal marks whether a retrieved passage is relevant to the question for each passage.",
+   "quote": "The Relevance Signal\nMarks whether a retrieved passage is relevant to the question. The mark is produced for each passage.",
+   "source_id": "s_e4522eda0e",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms the relevance signal marks whether a retrieved passage is relevant to the question for each passage."
+  },
+  {
+   "id": "q3.r0.4",
+   "subquestion_id": "q3",
+   "claim": "The support signal marks whether the generated text is fully supported, partly supported, or not supported by the passage.",
+   "quote": "The Support Signal\nMarks whether the generated text is fully supported, partly supported, or not supported by the passage.",
+   "source_id": "s_e4522eda0e",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms the support signal marks whether the generated text is fully, partly, or not supported by the passage."
+  },
+  {
+   "id": "q3.r0.5",
+   "subquestion_id": "q3",
+   "claim": "The usefulness signal rates how useful the overall response is to the question.",
+   "quote": "The Usefulness Signal\nRates how useful the overall response is to the question. A response can be supported and still miss the point.",
+   "source_id": "s_e4522eda0e",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms the usefulness signal rates how useful the overall response is to the question."
+  },
+  {
+   "id": "q4.r0.1",
+   "subquestion_id": "q4",
+   "claim": "Self-RAG (7B and 13B parameters) significantly outperforms ChatGPT and retrieval-augmented Llama2-chat on open-domain QA, reasoning, and fact verification tasks.",
+   "quote": "Specifically, Self-Rag outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+   "source_id": "s_041f7b8fd8",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote supports that Self-RAG outperforms the mentioned models on the specified tasks, but it does not explicitly mention the 7B and 13B parameter sizes."
+  },
+  {
+   "id": "q4.r0.2",
+   "subquestion_id": "q4",
+   "claim": "Self-RAG shows significant gains in improving factuality and citation accuracy for long-form generations compared to state-of-the-art models like ChatGPT and retrieval-augmented Llama2-chat.",
+   "quote": "Specifically, Self-Rag outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+   "source_id": "s_041f7b8fd8",
+   "quote_found": true,
+   "verdict": "unsupported",
+   "verdict_reason": "duplicate of q4.r0.1",
+   "duplicate": true
+  },
+  {
+   "id": "q4.r2.1",
+   "subquestion_id": "q4",
+   "claim": "Self-RAG (7B and 13B parameters) outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning, and fact verification tasks.",
+   "quote": "Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+   "source_id": "s_b6c465e2f2",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly states that Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning, and fact verification tasks."
+  },
+  {
+   "id": "q4.r2.2",
+   "subquestion_id": "q4",
+   "claim": "Self-RAG outperforms vanilla ChatGPT and Llama2-chat across six tasks, and outperforms state-of-the-art models with standard retrieval-augmentation methods by a large margin in most tasks.",
+   "quote": "Self-RAG outperforms vanilla ChatGPT or LLama2-chat across six tasks, and outperforms those SOTA models with widely-used retrieval-augmentation methods in most tasks by large margin.",
+   "source_id": "s_b6c465e2f2",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms that Self-RAG outperforms vanilla ChatGPT or LLama2-chat across six tasks and outperforms SOTA models with widely-used retrieval-augmentation methods in most tasks by a large margin."
+  }
+ ],
+ "report": {
+  "markdown": "# How Self-RAG Works and Differs from Standard RAG\n\nSelf-RAG (Self-Reflective Retrieval-Augmented Generation) is a framework that uses a single language model trained to adaptively decide when to retrieve information, evaluate retrieved passages, and critique its own generations using special reflection tokens. In contrast to standard RAG pipelines which rely on a fixed, linear single-pass retrieval step, Self-RAG dynamically controls generation and retrieval on demand.\n\n## Key findings\n- Self-RAG utilizes reflection tokens divided into retrieval decision tokens and critique quality tokens to guide and assess model generation [1][2].\n- Standard RAG operates via a linear, single-pass pipeline using a fixed set of passages, whereas Self-RAG retrieves information on-demand [3].\n- Specific reflection tokens include retrieval signals (such as yes, no, or continue using earlier evidence), relevance signals, support signals, and usefulness signals [5].\n- The architecture is trained through a process involving both a generator and a critic model [2].\n- Self-RAG (7B and 13B parameter versions) outperforms ChatGPT and retrieval-augmented Llama2-chat on open-domain question answering, reasoning, and fact verification tasks [6][7].\n\n## Core Architecture and Mechanism of Self-RAG\nSelf-RAG relies on a framework that trains a single arbitrary language model to adaptively retrieve passages on demand [1]. The model both generates text and reflects on the retrieved passages and its own outputs using special reflection tokens [1]. This architecture is trained through a two-step process that involves a generator and a critic model using these reflection tokens [2].\n\n## Comparison of Retrieval Timing and Generation Control\nStandard RAG systems operate through a straightforward, linear, and single-pass pipeline where a fixed set of passages is retrieved once, and an answer is generated based entirely on that single retrieval step [3]. Unlike this traditional approach which always uses a fixed top-k retrieval step, Self-RAG is designed to retrieve passages and critiques on demand [3]. \n\n## Critique and Generation Tokens\nSelf-RAG categorizes reflection tokens into retrieval and critique tokens to indicate retrieval needs and generation quality [4]. The retrieval signal determines whether retrieval is needed at a given point, offering options such as yes, no, or continuing to use earlier evidence [5]. Critique quality tokens include relevance signals that mark whether a passage is relevant to the question, support signals that indicate whether generated text is fully supported, partly supported, or unsupported by the passage, and usefulness signals that rate the overall utility of the response [2][5].\n\n## Performance Benchmarks and Advantages\nIn performance evaluations, Self-RAG models with 7B and 13B parameters significantly outperform ChatGPT and retrieval-augmented Llama2-chat across open-domain question answering, reasoning, and fact verification tasks [6][7]. Additionally, it achieves substantial gains in improving factuality and citation accuracy for long-form generations, outperforming state-of-the-art models using standard retrieval-augmentation methods by a large margin across most tasks [6][7].\n\n## Gaps and caveats\nThe provided evidence does not detail the exact mathematical training loss functions or specific algorithmic implementations of the generator and critic models beyond stating they are part of a two-step training process [2].",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_e3ad733812",
+    "url": "https://arxiv.org/abs/2310.11511",
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "domain": "arxiv.org",
+    "credibility_label": "high",
+    "quotes": [
+     "Our framework trains a single arbitrary LM that adaptively retrieves passages on-demand, and generates and reflects on retrieved passages and its own generations using special tokens, called reflection tokens."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_79c755895d",
+    "url": "https://www.geeksforgeeks.org/artificial-intelligence/self-rag-retrieval-augmented-generation/",
+    "title": "Self RAG (Retrieval Augmented Generation)",
+    "domain": "geeksforgeeks.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "There are two types of Retrieval Tokens i.e [Retrieve] and [No Retrieval].\n- Critique Quality Tokens: It indicates the relevance, supportiveness and usefulness of the retrieved information. Some of the Critique Quality Tokens are [ISREL] , [ISSUP] and [ISUSE].",
+     "Self-RAG Architecture is trained through a two-step process involving a generator and a critic model, using special reflection tokens."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_1c9c0ad611",
+    "url": "https://towardsdatascience.com/agentic-rag-vs-classic-rag-from-a-pipeline-to-a-control-loop/",
+    "title": "Agentic RAG vs Classic RAG: From a Pipeline to a Control Loop",
+    "domain": "towardsdatascience.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Classic RAG is straightforward to understand because it follows a linear process. A user query is received, the system retrieves a fixed set of passages, and the model generates an answer based on that single retrieval.",
+     "Self-RAG is a good example of this research direction: it is designed to retrieve on demand the critique of retrieved passages and to generate them, rather than always using a fixed top-k retrieval step."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_0c3b07bb83",
+    "url": "https://arxiv.org/html/2310.11511",
+    "title": "Self-rag: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "domain": "arxiv.org",
+    "credibility_label": "high",
+    "quotes": [
+     "Reflection tokens are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively (Figure 1 right)."
+    ]
+   },
+   {
+    "n": 5,
+    "source_id": "s_e4522eda0e",
+    "url": "https://www.codersarts.com/post/self-rag-how-a-model-learns-to-decide-when-to-retrieve-and-critique-its-own-answers",
+    "title": "Self-RAG: How a Model Learns to Decide When to Retrieve and Critique Its Own Answers",
+    "domain": "codersarts.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "The Retrieve Signal\nSays whether retrieval is needed at this point, with options such as yes, no, or continue using earlier evidence.",
+     "The Relevance Signal\nMarks whether a retrieved passage is relevant to the question. The mark is produced for each passage.",
+     "The Support Signal\nMarks whether the generated text is fully supported, partly supported, or not supported by the passage.",
+     "The Usefulness Signal\nRates how useful the overall response is to the question. A response can be supported and still miss the point."
+    ]
+   },
+   {
+    "n": 6,
+    "source_id": "s_041f7b8fd8",
+    "url": "https://arxiv.org/html/2310.11511v1",
+    "title": "Self-rag: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "domain": "arxiv.org",
+    "credibility_label": "high",
+    "quotes": [
+     "Specifically, Self-Rag outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models."
+    ]
+   },
+   {
+    "n": 7,
+    "source_id": "s_b6c465e2f2",
+    "url": "https://selfrag.github.io/",
+    "title": "Self-RAG: Learning to Retrieve, Generate and Critique through Self-Reflections",
+    "domain": "selfrag.github.io",
+    "credibility_label": "medium",
+    "quotes": [
+     "Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+     "Self-RAG outperforms vanilla ChatGPT or LLama2-chat across six tasks, and outperforms those SOTA models with widely-used retrieval-augmentation methods in most tasks by large margin."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.889,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 21252,
+  "completion_tokens": 3455,
+  "llm_calls": 12,
+  "cost_usd": 0.015013
+ },
+ "tool_calls": 24,
+ "notes": [],
+ "latency_s": 76.91,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:19:39.528+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:19:40.900+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 283,
+    "completion_tokens": 306,
+    "llm_calls": 1,
+    "cost_usd": 0.00085
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:19:40.900+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 4
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:19:40.904+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is the core architecture and working mechanism of Self-RAG (Self-Reflective Retrieval-Augmented Generation)?",
+      "rationale": "To understand the fundamental components, training approach, and inference workflow of Self-RAG."
+     },
+     {
+      "id": "q2",
+      "question": "How do standard RAG systems operate compared to Self-RAG in terms of retrieval timing and generation control?",
+      "rationale": "To establish a clear baseline of standard RAG for direct comparison against Self-RAG's reflective token mechanism."
+     },
+     {
+      "id": "q3",
+      "question": "What are the specific critique and generation tokens used by Self-RAG to evaluate relevance, support, and utility?",
+      "rationale": "To detail the specialized special tokens that enable Self-RAG's self-reflection and dynamic decision-making during generation."
+     },
+     {
+      "id": "q4",
+      "question": "What are the performance benchmarks and advantages of Self-RAG over standard RAG on open-domain QA and factuality tasks?",
+      "rationale": "To provide empirical evidence and metrics demonstrating how and why Self-RAG outperforms standard RAG."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:19:40.907+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is the core architecture and working mechanism of Self-RAG (Self-Reflective Retrieval-Augmented Generation)?",
+     "rationale": "To understand the fundamental components, training approach, and inference workflow of Self-RAG."
+    },
+    "query": "What is the core architecture and working mechanism of Self-RAG (Self-Reflective Retrieval-Augmented Generation)?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:19:40.907+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "How do standard RAG systems operate compared to Self-RAG in terms of retrieval timing and generation control?",
+     "rationale": "To establish a clear baseline of standard RAG for direct comparison against Self-RAG's reflective token mechanism."
+    },
+    "query": "How do standard RAG systems operate compared to Self-RAG in terms of retrieval timing and generation control?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:19:40.907+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What are the specific critique and generation tokens used by Self-RAG to evaluate relevance, support, and utility?",
+     "rationale": "To detail the specialized special tokens that enable Self-RAG's self-reflection and dynamic decision-making during generation."
+    },
+    "query": "What are the specific critique and generation tokens used by Self-RAG to evaluate relevance, support, and utility?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:19:40.907+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "What are the performance benchmarks and advantages of Self-RAG over standard RAG on open-domain QA and factuality tasks?",
+     "rationale": "To provide empirical evidence and metrics demonstrating how and why Self-RAG outperforms standard RAG."
+    },
+    "query": "What are the performance benchmarks and advantages of Self-RAG over standard RAG on open-domain QA and factuality tasks?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:19:43.019+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "How do standard RAG systems operate compared to Self-RAG in terms of retrieval timing and generation control?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:19:43.251+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/html/2506.00054v1",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:19:43.251+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_83bdabfdc0",
+     "url": "https://arxiv.org/html/2506.00054v1",
+     "title": "Retrieval-Augmented Generation: A Comprehensive Survey of Architectures, Enhancements, and Robustness Frontiers",
+     "domain": "arxiv.org",
+     "snippet": "This survey aims to consolidate current knowledge in RAG research and serve as a foundation for the next generation of retrieval-augmented language modeling systems.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:19:43.251+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/pdf/2507.18910",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:19:43.251+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_ed9bd071ee",
+     "url": "https://arxiv.org/pdf/2507.18910",
+     "title": "A Systematic Review of Key Retrieval-Augmented Generation ...",
+     "domain": "arxiv.org",
+     "snippet": "Jul 28, 2025 \u00b7 A comparative evaluation of RAG implementations is conducted, benchmarking performance on retrieval accuracy, generation fluency, latency, and computational efficiency. Persistent challenges such as retrieval quality, privacy concerns, and integration overhead are critically assessed.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:19:43.251+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://towardsdatascience.com/agentic-rag-vs-classic-rag-from-a-pipeline-to-a-control-loop/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:19:43.251+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_1c9c0ad611",
+     "url": "https://towardsdatascience.com/agentic-rag-vs-classic-rag-from-a-pipeline-to-a-control-loop/",
+     "title": "Agentic RAG vs Classic RAG: From a Pipeline to a Control Loop",
+     "domain": "towardsdatascience.com",
+     "snippet": "Mar 3, 2026 \u00b7 Agentic RAG retains the retriever and generator components but changes the control structure. Instead of relying on a single retrieval pass, retrieval is wrapped in a loop, allowing the system to review its evidence, identify gaps, and attempt retrieval again if needed.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:19:45.357+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "Classic RAG operates via a linear, single-pass pipeline where a fixed set of passages is retrieved once and an answer is generated based on that single retrieval.",
+     "quote": "Classic RAG is straightforward to understand because it follows a linear process. A user query is received, the system retrieves a fixed set of passages, and the model generates an answer based on that single retrieval.",
+     "source_id": "s_1c9c0ad611",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:19:45.357+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "Unlike standard RAG which uses a fixed top-k retrieval step, Self-RAG retrieves critiques and passages on demand rather than always following a fixed retrieval step.",
+     "quote": "Self-RAG is a good example of this research direction: it is designed to retrieve on demand the critique of retrieved passages and to generate them, rather than always using a fixed top-k retrieval step.",
+     "source_id": "s_1c9c0ad611",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:19:45.357+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 2979,
+    "completion_tokens": 236,
+    "llm_calls": 1,
+    "cost_usd": 0.001484
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:19:45.357+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 4.45
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:19:47.797+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is the core architecture and working mechanism of Self-RAG (Self-Reflective Retrieval-Augmented Generation)?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:19:49.533+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/2310.11511",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:19:49.533+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_e3ad733812",
+     "url": "https://arxiv.org/abs/2310.11511",
+     "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+     "domain": "arxiv.org",
+     "snippet": "Oct 17, 2023 \u00b7 Our framework trains a single arbitrary LM that adaptively retrieves passages on-demand, and generates and reflects on retrieved passages and its own generations using special tokens, called reflection tokens. Mar 31, 2026 \u00b7 Learn what self-RAG is, how it works, and why self-reflectiv",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:19:49.533+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.geeksforgeeks.org/artificial-intelligence/self-rag-retrieval-augmented-generation/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:19:49.533+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_79c755895d",
+     "url": "https://www.geeksforgeeks.org/artificial-intelligence/self-rag-retrieval-augmented-generation/",
+     "title": "Self RAG (Retrieval Augmented Generation)",
+     "domain": "geeksforgeeks.org",
+     "snippet": "Sep 22, 2025 \u00b7 Self Reflective Retrieval Augmented Generation builds on this by letting the model decide when to retrieve information using reflection tokens. It evaluates its own outputs and only fetches external data when needed making the model more reliable and controllable during inference.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:19:49.533+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.meilisearch.com/blog/self-rag",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:19:49.533+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_e0b6e79c19",
+     "url": "https://www.meilisearch.com/blog/self-rag",
+     "title": "Self-RAG explained: how self-reflective retrieval boosts AI outputs",
+     "domain": "meilisearch.com",
+     "snippet": "Mar 31, 2026 \u00b7 Learn what self-RAG is, how it works, and why self-reflective retrieval-augmented generation reduces hallucinations and improves reliability in LLM systems.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:19:49.966+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What are the specific critique and generation tokens used by Self-RAG to evaluate relevance, support, and utility?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:19:50.951+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "Self-RAG uses special tokens called reflection tokens to enable the model to adaptively decide when to retrieve, evaluate retrieved passages, and critique its own generations.",
+     "quote": "Our framework trains a single arbitrary LM that adaptively retrieves passages on-demand, and generates and reflects on retrieved passages and its own generations using special tokens, called reflection tokens.",
+     "source_id": "s_e3ad733812",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:19:50.951+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "Reflection tokens are categorized into retrieval decision tokens (such as [Retrieve] and [No Retrieval]) and critique quality tokens (such as [ISREL], [ISSUP], and [ISUSE]).",
+     "quote": "There are two types of Retrieval Tokens i.e [Retrieve] and [No Retrieval].\n- Critique Quality Tokens: It indicates the relevance, supportiveness and usefulness of the retrieved information. Some of the Critique Quality Tokens are [ISREL] , [ISSUP] and [ISUSE].",
+     "source_id": "s_79c755895d",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:19:50.951+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "The Self-RAG architecture is trained through a process involving a generator and a critic model using reflection tokens.",
+     "quote": "Self-RAG Architecture is trained through a two-step process involving a generator and a critic model, using special reflection tokens.",
+     "source_id": "s_79c755895d",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:19:50.951+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 3507,
+    "completion_tokens": 344,
+    "llm_calls": 1,
+    "cost_usd": 0.001912
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:19:50.951+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 10.04
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:19:51.596+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/html/2310.11511",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:19:51.596+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_0c3b07bb83",
+     "url": "https://arxiv.org/html/2310.11511",
+     "title": "Self-rag: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+     "domain": "arxiv.org",
+     "snippet": "Self-Rag trains an LM to learn to retrieve, generate, and critique text passages and its own generation by predicting the next tokens from its original vocabulary as well as newly added special tokens, called reflection tokens.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:19:51.596+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/2310.11511",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:19:51.596+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_e3ad733812",
+     "url": "https://arxiv.org/abs/2310.11511",
+     "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+     "domain": "arxiv.org",
+     "snippet": "Oct 17, 2023 \u00b7 We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (Self-RAG) that enhances an LM's quality and factuality through retrieval and self-reflection. Oct 20, 2026 \u00b7 Self-RAG augments generation with special signals for retrieval and reflection. Its training",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:19:51.596+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.codersarts.com/post/self-rag-how-a-model-learns-to-decide-when-to-retrieve-and-critique-its-own-answers",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:19:51.596+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_e4522eda0e",
+     "url": "https://www.codersarts.com/post/self-rag-how-a-model-learns-to-decide-when-to-retrieve-and-critique-its-own-answers",
+     "title": "Self-RAG: How a Model Learns to Decide When to Retrieve and Critique Its Own Answers",
+     "domain": "codersarts.com",
+     "snippet": "Nov 4, 2026 \u00b7 Learn how reflection tokens let a language model decide when to retrieve, judge relevance and support, and critique its own output, and how teams approximate it in practice.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:19:53.445+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "Self-RAG uses reflection tokens categorized into retrieval and critique tokens to evaluate generation quality and determine retrieval needs.",
+     "quote": "Reflection tokens are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively (Figure 1 right).",
+     "source_id": "s_0c3b07bb83",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:19:53.445+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "The retrieve signal indicates whether retrieval is needed at a given point, with options such as yes, no, or continue using earlier evidence.",
+     "quote": "The Retrieve Signal\nSays whether retrieval is needed at this point, with options such as yes, no, or continue using earlier evidence.",
+     "source_id": "s_e4522eda0e",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:19:53.445+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.3",
+     "subquestion_id": "q3",
+     "claim": "The relevance signal marks whether a retrieved passage is relevant to the question for each passage.",
+     "quote": "The Relevance Signal\nMarks whether a retrieved passage is relevant to the question. The mark is produced for each passage.",
+     "source_id": "s_e4522eda0e",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:19:53.445+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.4",
+     "subquestion_id": "q3",
+     "claim": "The support signal marks whether the generated text is fully supported, partly supported, or not supported by the passage.",
+     "quote": "The Support Signal\nMarks whether the generated text is fully supported, partly supported, or not supported by the passage.",
+     "source_id": "s_e4522eda0e",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:19:53.445+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.5",
+     "subquestion_id": "q3",
+     "claim": "The usefulness signal rates how useful the overall response is to the question.",
+     "quote": "The Usefulness Signal\nRates how useful the overall response is to the question. A response can be supported and still miss the point.",
+     "source_id": "s_e4522eda0e",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:19:53.445+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 3419,
+    "completion_tokens": 431,
+    "llm_calls": 1,
+    "cost_usd": 0.002103
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:19:53.445+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 5,
+    "sources": 3,
+    "seconds": 12.54
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:19:55.650+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "What are the performance benchmarks and advantages of Self-RAG over standard RAG on open-domain QA and factuality tasks?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:19:57.563+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/html/2310.11511v1",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:19:57.563+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_041f7b8fd8",
+     "url": "https://arxiv.org/html/2310.11511v1",
+     "title": "Self-rag: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+     "domain": "arxiv.org",
+     "snippet": "Specifically, Self-Rag outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models. 1",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:19:57.564+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.geeksforgeeks.org/artificial-intelligence/self-rag-retrieval-augmented-generation/",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:19:57.564+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_79c755895d",
+     "url": "https://www.geeksforgeeks.org/artificial-intelligence/self-rag-retrieval-augmented-generation/",
+     "title": "Self RAG (Retrieval Augmented Generation)",
+     "domain": "geeksforgeeks.org",
+     "snippet": "Sep 22, 2025 \u00b7 While RAG offered improvements over plain LLMs, it remained inflexible, noisy, slow and costly. Self RAG addresses these issues by being adaptive, targeted, faster and more streamlined.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:19:57.564+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://selfrag.github.io/?trk=public_post-text",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:19:57.564+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_a44a1a658a",
+     "url": "https://selfrag.github.io/?trk=public_post-text",
+     "title": "Self-RAG: Learning to Retrieve, Generate and Critique through Self-Reflections",
+     "domain": "selfrag.github.io",
+     "snippet": "Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:19:59.305+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.1",
+     "subquestion_id": "q4",
+     "claim": "Self-RAG (7B and 13B parameters) significantly outperforms ChatGPT and retrieval-augmented Llama2-chat on open-domain QA, reasoning, and fact verification tasks.",
+     "quote": "Specifically, Self-Rag outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+     "source_id": "s_041f7b8fd8",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:19:59.305+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.2",
+     "subquestion_id": "q4",
+     "claim": "Self-RAG shows significant gains in improving factuality and citation accuracy for long-form generations compared to state-of-the-art models like ChatGPT and retrieval-augmented Llama2-chat.",
+     "quote": "Specifically, Self-Rag outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+     "source_id": "s_041f7b8fd8",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:19:59.305+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 3929,
+    "completion_tokens": 268,
+    "llm_calls": 1,
+    "cost_usd": 0.001849
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:19:59.305+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 18.4
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:19:59.311+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:20:07.799+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly states that the framework uses reflection tokens to adaptively retrieve, generate, and reflect on retrieved passages and generations."
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:20:07.799+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms the categorization of reflection tokens into retrieval decision tokens and critique quality tokens, providing the specified examples for both."
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:20:07.799+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the claim that the architecture involves a generator and a critic model using reflection tokens."
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:20:07.799+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms that classic RAG follows a linear process, retrieves a fixed set of passages, and generates an answer based on that single retrieval."
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:20:07.799+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms that Self-RAG retrieves on demand rather than always using a fixed top-k retrieval step."
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:20:07.799+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms the categorization of reflection tokens into retrieval and critique tokens and their purpose."
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:20:07.799+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms the retrieve signal indicates if retrieval is needed and lists the specified options."
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:20:07.799+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms the relevance signal marks whether a retrieved passage is relevant to the question for each passage."
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:20:07.799+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms the support signal marks whether the generated text is fully, partly, or not supported by the passage."
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:20:07.799+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms the usefulness signal rates how useful the overall response is to the question."
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:20:07.799+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.1",
+    "verdict": "partial",
+    "verdict_reason": "The quote supports that Self-RAG outperforms the mentioned models on the specified tasks, but it does not explicitly mention the 7B and 13B parameter sizes."
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:20:14.827+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1542,
+    "completion_tokens": 733,
+    "llm_calls": 2,
+    "cost_usd": 0.002295
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:20:14.827+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 10,
+    "partial": 1,
+    "unsupported": 1,
+    "requeries": [
+     "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection paper performance benchmarks open-domain QA"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:20:14.829+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "What are the performance benchmarks and advantages of Self-RAG over standard RAG on open-domain QA and factuality tasks?",
+     "rationale": "To provide empirical evidence and metrics demonstrating how and why Self-RAG outperforms standard RAG."
+    },
+    "query": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection paper performance benchmarks open-domain QA",
+    "round": 1
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:20:29.099+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection paper performance benchmarks open-domain QA",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:20:42.999+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/pdf/2310.11511v1",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:20:42.999+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_63b4a3bb08",
+     "url": "https://arxiv.org/pdf/2310.11511v1",
+     "title": "SELF RAG: LEARNING TO RETRIEVE, GENERATE AND CRITIQUE THROUGH ...",
+     "domain": "arxiv.org",
+     "snippet": "Figure 1: Overview of SELF-RAG. SELF-RAG learns to retrieve, critique, and generate text passages to enhance overall generation quality, factuality, and verifiability.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:20:42.999+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://par.nsf.gov/servlets/purl/10539591",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:20:42.999+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_b9ef8fb457",
+     "url": "https://par.nsf.gov/servlets/purl/10539591",
+     "title": "SELF-RAG: LEARNING TO RETRIEVE, GENERATE, AND CRITIQUE ...",
+     "domain": "par.nsf.gov",
+     "snippet": "SELF-RAG trains an LM to learn to retrieve, generate, and critique text passages and its own generation by predicting the next tokens from its original vocabulary as well as newly added special tokens, called reflection tokens.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:20:42.999+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://github.com/AkariAsai/self-rag",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:20:42.999+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_dc60aedd7e",
+     "url": "https://github.com/AkariAsai/self-rag",
+     "title": "GitHub - AkariAsai/self-rag: This includes the original implementation of SELF-RAG: Learning to Retrieve, Generate and Critique through self-reflection by Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Si",
+     "domain": "github.com",
+     "snippet": "This includes the original implementation of SELF-RAG: Learning to Retrieve, Generate and Critique through self-reflection (ICLR 2024, Oral top 1%) by Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, and Hannaneh Hajishirzi. Website | 7B Model | 13B Model | Paper | Training data | Twitter summary | U",
+     "credibility": 0.6,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "established reference site"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:20:44.248+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 2021,
+    "completion_tokens": 4,
+    "llm_calls": 1,
+    "cost_usd": 0.000616
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:20:44.248+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 29.42
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:20:44.252+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 1
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:20:45.541+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 202,
+    "completion_tokens": 58,
+    "llm_calls": 1,
+    "cost_usd": 0.000206
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:20:45.541+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 2,
+    "supported": 10,
+    "partial": 1,
+    "unsupported": 1,
+    "requeries": [
+     "\"Self-RAG\" \"learning to retrieve\" performance benchmarks open-domain QA factuality"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:20:45.544+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "What are the performance benchmarks and advantages of Self-RAG over standard RAG on open-domain QA and factuality tasks?",
+     "rationale": "To provide empirical evidence and metrics demonstrating how and why Self-RAG outperforms standard RAG."
+    },
+    "query": "\"Self-RAG\" \"learning to retrieve\" performance benchmarks open-domain QA factuality",
+    "round": 2
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:20:49.062+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "\"Self-RAG\" \"learning to retrieve\" performance benchmarks open-domain QA factuality",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:20:50.189+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://selfrag.github.io/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:20:50.189+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_b6c465e2f2",
+     "url": "https://selfrag.github.io/",
+     "title": "Self-RAG: Learning to Retrieve, Generate and Critique through Self-Reflections",
+     "domain": "selfrag.github.io",
+     "snippet": "Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:20:50.189+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://openreview.net/forum?id=hSyW5go0v8",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:20:50.189+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_f8f8758019",
+     "url": "https://openreview.net/forum?id=hSyW5go0v8",
+     "title": "Verifying your browser",
+     "domain": "openreview.net",
+     "snippet": "Feb 1, 2024 \u00b7 Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning, and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models. Our code and traine",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:20:50.189+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://openreview.net/pdf/9a78cf641fab9032078e65ae2734293ae8e2f398.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:20:50.189+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_abdc1372be",
+     "url": "https://openreview.net/pdf/9a78cf641fab9032078e65ae2734293ae8e2f398.pdf",
+     "title": "SELF RAG: LEARNING TO RETRIEVE, GENERATE AND ... - OpenReview",
+     "domain": "openreview.net",
+     "snippet": "Figure 1: Overview of SELF-RAG. SELF-RAG learns to retrieve, critique, and generate text passages to enhance overall generation quality, factuality, and verifiability.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:20:52.743+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r2.1",
+     "subquestion_id": "q4",
+     "claim": "Self-RAG (7B and 13B parameters) outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning, and fact verification tasks.",
+     "quote": "Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+     "source_id": "s_b6c465e2f2",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:20:52.743+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r2.2",
+     "subquestion_id": "q4",
+     "claim": "Self-RAG outperforms vanilla ChatGPT and Llama2-chat across six tasks, and outperforms state-of-the-art models with standard retrieval-augmentation methods by a large margin in most tasks.",
+     "quote": "Self-RAG outperforms vanilla ChatGPT or LLama2-chat across six tasks, and outperforms those SOTA models with widely-used retrieval-augmentation methods in most tasks by large margin.",
+     "source_id": "s_b6c465e2f2",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:20:52.743+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 1351,
+    "completion_tokens": 258,
+    "llm_calls": 1,
+    "cost_usd": 0.00105
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:20:52.743+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 7.2
+   }
+  },
+  {
+   "seq": 95,
+   "ts": "2026-11-30T11:20:52.748+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 2
+   }
+  },
+  {
+   "seq": 96,
+   "ts": "2026-11-30T11:20:53.775+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r2.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly states that Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning, and fact verification tasks."
+   }
+  },
+  {
+   "seq": 97,
+   "ts": "2026-11-30T11:20:53.775+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r2.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms that Self-RAG outperforms vanilla ChatGPT or LLama2-chat across six tasks and outperforms SOTA models with widely-used retrieval-augmentation methods in most tasks by a large margin."
+   }
+  },
+  {
+   "seq": 98,
+   "ts": "2026-11-30T11:20:53.775+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 505,
+    "completion_tokens": 128,
+    "llm_calls": 1,
+    "cost_usd": 0.000471
+   }
+  },
+  {
+   "seq": 99,
+   "ts": "2026-11-30T11:20:53.775+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 3,
+    "supported": 12,
+    "partial": 1,
+    "unsupported": 1,
+    "requeries": [],
+    "notes": []
+   }
+  },
+  {
+   "seq": 100,
+   "ts": "2026-11-30T11:20:53.780+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 101,
+   "ts": "2026-11-30T11:20:54.552+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# How"
+   }
+  },
+  {
+   "seq": 102,
+   "ts": "2026-11-30T11:20:54.552+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Self-RAG Works and Differs from Standard RAG\n\nSelf-RAG ("
+   }
+  },
+  {
+   "seq": 103,
+   "ts": "2026-11-30T11:20:54.552+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "Self-Reflective Retrieval-Augmented Generation) is a framework that uses a single language model trained to adaptively decide"
+   }
+  },
+  {
+   "seq": 104,
+   "ts": "2026-11-30T11:20:54.602+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " when to retrieve information, evaluate retrieved passages, and critique its own generations using special reflection tokens. In contrast to standard RAG pipelines"
+   }
+  },
+  {
+   "seq": 105,
+   "ts": "2026-11-30T11:20:54.681+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " which rely on a fixed, linear single-pass retrieval step, Self-RAG dynamically controls generation and retrieval on demand."
+   }
+  },
+  {
+   "seq": 106,
+   "ts": "2026-11-30T11:20:54.758+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "\n\n## Key findings\n- Self-RAG utilizes reflection tokens divided into retrieval decision tokens and critique quality tokens to guide"
+   }
+  },
+  {
+   "seq": 107,
+   "ts": "2026-11-30T11:20:54.839+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " and assess model generation [1][2].\n- Standard RAG operates via a linear, single-pass pipeline using"
+   }
+  },
+  {
+   "seq": 108,
+   "ts": "2026-11-30T11:20:54.898+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " a fixed set of passages, whereas Self-RAG retrieves information on-demand [3].\n- Specific reflection tokens"
+   }
+  },
+  {
+   "seq": 109,
+   "ts": "2026-11-30T11:20:54.978+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " include retrieval signals (such as yes, no, or continue using earlier evidence), relevance signals, support signals, and usefulness"
+   }
+  },
+  {
+   "seq": 110,
+   "ts": "2026-11-30T11:20:55.046+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " signals [5].\n- The architecture is trained through a process involving both a generator and a critic model [2].\n- Self-"
+   }
+  },
+  {
+   "seq": 111,
+   "ts": "2026-11-30T11:20:55.104+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "RAG (7B and 13B parameter versions) outperforms ChatGPT and retrieval-augmented Llama2-chat"
+   }
+  },
+  {
+   "seq": 112,
+   "ts": "2026-11-30T11:20:55.161+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " on open-domain question answering, reasoning, and fact verification tasks [6][7].\n\n## Core Architecture and Mechanism"
+   }
+  },
+  {
+   "seq": 113,
+   "ts": "2026-11-30T11:20:55.244+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of Self-RAG\nSelf-RAG relies on a framework that trains a single arbitrary language model to adaptively retrieve passages"
+   }
+  },
+  {
+   "seq": 114,
+   "ts": "2026-11-30T11:20:55.304+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " on demand [1]. The model both generates text and reflects on the retrieved passages and its own outputs using special reflection tokens [1"
+   }
+  },
+  {
+   "seq": 115,
+   "ts": "2026-11-30T11:20:55.393+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "]. This architecture is trained through a two-step process that involves a generator and a critic model using these reflection tokens ["
+   }
+  },
+  {
+   "seq": 116,
+   "ts": "2026-11-30T11:20:55.445+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "2].\n\n## Comparison of Retrieval Timing and Generation Control\nStandard RAG systems operate through a straightforward, linear, and"
+   }
+  },
+  {
+   "seq": 117,
+   "ts": "2026-11-30T11:20:55.529+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " single-pass pipeline where a fixed set of passages is retrieved once, and an answer is generated based entirely on that single retrieval"
+   }
+  },
+  {
+   "seq": 118,
+   "ts": "2026-11-30T11:20:55.587+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " step [3]. Unlike this traditional approach which always uses a fixed top-k retrieval step, Self-RAG is designed to retrieve passages"
+   }
+  },
+  {
+   "seq": 119,
+   "ts": "2026-11-30T11:20:55.663+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " and critiques on demand [3]. \n\n## Critique and Generation Tokens\nSelf-RAG categorizes reflection tokens into retrieval"
+   }
+  },
+  {
+   "seq": 120,
+   "ts": "2026-11-30T11:20:55.759+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " and critique tokens to indicate retrieval needs and generation quality [4]. The retrieval signal determines whether retrieval is needed at a given point, offering"
+   }
+  },
+  {
+   "seq": 121,
+   "ts": "2026-11-30T11:20:55.815+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " options such as yes, no, or continuing to use earlier evidence [5]. Critique quality tokens include relevance signals that mark whether a passage"
+   }
+  },
+  {
+   "seq": 122,
+   "ts": "2026-11-30T11:20:55.871+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " is relevant to the question, support signals that indicate whether generated text is fully supported, partly supported, or unsupported by the passage, and usefulness"
+   }
+  },
+  {
+   "seq": 123,
+   "ts": "2026-11-30T11:20:55.961+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " signals that rate the overall utility of the response [2][5].\n\n## Performance Benchmarks and Advantages\nIn performance"
+   }
+  },
+  {
+   "seq": 124,
+   "ts": "2026-11-30T11:20:56.046+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " evaluations, Self-RAG models with 7B and 13B parameters significantly outperform ChatGPT and retrieval-augmented Llama"
+   }
+  },
+  {
+   "seq": 125,
+   "ts": "2026-11-30T11:20:56.108+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "2-chat across open-domain question answering, reasoning, and fact verification tasks [6][7]. Additionally, it"
+   }
+  },
+  {
+   "seq": 126,
+   "ts": "2026-11-30T11:20:56.187+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " achieves substantial gains in improving factuality and citation accuracy for long-form generations, outperforming state-of-the-art models using standard retrieval"
+   }
+  },
+  {
+   "seq": 127,
+   "ts": "2026-11-30T11:20:56.265+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "-augmentation methods by a large margin across most tasks [6][7].\n\n## Gaps and caveats\nThe provided"
+   }
+  },
+  {
+   "seq": 128,
+   "ts": "2026-11-30T11:20:56.356+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " evidence does not detail the exact mathematical training loss functions or specific algorithmic implementations of the generator and critic models beyond stating they are part"
+   }
+  },
+  {
+   "seq": 129,
+   "ts": "2026-11-30T11:20:56.417+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of a two-step training process [2]."
+   }
+  },
+  {
+   "seq": 130,
+   "ts": "2026-11-30T11:20:56.430+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1514,
+    "completion_tokens": 689,
+    "llm_calls": 1,
+    "cost_usd": 0.002177
+   }
+  },
+  {
+   "seq": 131,
+   "ts": "2026-11-30T11:20:56.430+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.889,
+    "dropped_citations": 0,
+    "sources": 7
+   }
+  }
+ ]
+}

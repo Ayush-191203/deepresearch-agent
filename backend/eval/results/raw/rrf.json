@@ -1,0 +1,1504 @@
+{
+ "question": "What is Reciprocal Rank Fusion and why is it used in hybrid search?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is the mathematical formula and definition of Reciprocal Rank Fusion (RRF)?",
+   "rationale": "To clearly define RRF and explain how it calculates scores across multiple ranked lists."
+  },
+  {
+   "id": "q2",
+   "question": "Why is Reciprocal Rank Fusion used in hybrid search systems?",
+   "rationale": "To understand the core advantages of RRF in combining lexical (keyword) and semantic (vector) search results."
+  },
+  {
+   "id": "q3",
+   "question": "What are the advantages of Reciprocal Rank Fusion over score normalization techniques like min-max scaling in hybrid search?",
+   "rationale": "To explain why RRF is preferred over score-based fusion methods due to score distribution differences."
+  }
+ ],
+ "sources": {
+  "s_924540c7fb": {
+   "id": "s_924540c7fb",
+   "url": "https://medium.com/@devalshah1619/mathematical-intuition-behind-reciprocal-rank-fusion-rrf-explained-in-2-mins-002df0cc5e2a",
+   "title": "Reciprocal Rank Fusion (RRF) explained in 4 mins.",
+   "domain": "medium.com",
+   "snippet": "Jul 4, 2024 \u00b7 Unlock the power of Reciprocal Rank Fusion (RRF) to supercharge your search algorithms. Learn the math behind RRF and why it outperforms traditional ranking methods.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_30ee401c56": {
+   "id": "s_30ee401c56",
+   "url": "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion",
+   "title": "Reciprocal rank fusion",
+   "domain": "elastic.co",
+   "snippet": "Reciprocal rank fusion (RRF) is a method for combining multiple result sets with different relevance indicators into a single result set. RRF requires no tuning, and the different relevance indicators do not have to be related to each other to achieve high-quality results.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_420559f5fc": {
+   "id": "s_420559f5fc",
+   "url": "https://redis.io/blog/reciprocal-rank-fusion/",
+   "title": "Reciprocal Rank Fusion: How Hybrid Search Really Works",
+   "domain": "redis.io",
+   "snippet": "Aug 10, 2026 \u00b7 This guide covers what reciprocal rank fusion is, why raw scores from different retrievers usually shouldn't be added directly, where rank fusion shows up in production systems, and why retrieval speed matters more than the fusion step itself.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_83a9b7bbe5": {
+   "id": "s_83a9b7bbe5",
+   "url": "https://www.bing.com/aclick?ld=e8Xue7dL7Ra3_4nM5Jj3BBMjVUCUwill7OJFds1LPQk4TciyZOYBHHiR8kPA39E1yn_b4S7_XpPiYCOkXDwM3sBx7fTW0nM2Ud0ZVxUUnpPGazJT3HqyA6WSaY-SSKXiVDch-v51V7HNQOnBr-ip12bRrJv9vJTOEz2PMKbjL_eAw-ApZ5CPgjWqIP4wus-6dQc8KhLg&u=aHR0cHMlM2ElMmYlMmZ3d3cubW9uZ29kYi5jb20lMmZwcm9kdWN0cyUyZnBsYXRmb3JtJTJmYXRsYXMtdmVjdG9yLXNlYXJjaCUzZnNvbHV0aW9uX2ludGVyZXN0JTNkdi1zZWFyY2glMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9jYW1wYWlnbiUzZHNlYXJjaF9ic19wbF9ldmVyZ3JlZW5fdmVjdG9yLXNlYXJjaF9wcm9kdWN0X3Byb3NwLWJyYW5kX2dpYy1udWxsX2FwYWMtaW5fcHMtYWxsX2Rlc2t0b3BfZW5nX2xlYWQlMjZ1dG1fdGVybSUzZG1vbmdvZGIlMjUyMGh5YnJpZCUyNTIwc2VhcmNoJTI2dXRtX21lZGl1bSUzZGNwY19wYWlkX3NlYXJjaCUyNnV0bV9hZCUzZHAlMjZ1dG1fYWRfY2FtcGFpZ25faWQlM2Q2NjM1NDYwMzclMjZhZGdyb3VwJTNkMTMxOTQxNjYzMzQ0MTA3OCUyNmNxX2NtcCUzZDY2MzU0NjAzNyUyNm1zY2xraWQlM2QzZWYzNzJkMDg2NWQxMmVlYjA4MjE5ZGRkZGQ1MmIwNw&rlid=3ef372d0865d12eeb08219ddddd52b07",
+   "title": "MongoDB Vector Search",
+   "domain": "bing.com",
+   "snippet": "Deliver better search results for your search and gen AI apps with hybrid search. MongoDB Atlas \u2014 full-text and semantic search in one modern database. Types: Vercel, Slack, Spring, Cohere, LangChain, Confluent Cloud, LlamaIndex, Mongoose",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_84e3f4284d": {
+   "id": "s_84e3f4284d",
+   "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+   "title": "Hybrid Search Scoring (RRF) - Foundry IQ (Azure AI Search)",
+   "domain": "learn.microsoft.com",
+   "snippet": "Nov 17, 2026 \u00b7 RRF is based on the concept of reciprocal rank, which is the inverse of the rank of the first relevant document in a list of search results. The goal of the technique is to take into account the position of the items in the original rankings and give higher importance to items that ar",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_c08a4ab681": {
+   "id": "s_c08a4ab681",
+   "url": "https://opensearch.org/blog/introducing-reciprocal-rank-fusion-hybrid-search/",
+   "title": "Introducing reciprocal rank fusion for hybrid search",
+   "domain": "opensearch.org",
+   "snippet": "Feb 12, 2025 \u00b7 Learn how OpenSearch 2.19's new Reciprocal Rank Fusion (RRF) enhances hybrid search by intelligently merging results from diverse query sources, improving relevance, stability, and performance for high-throughput applications.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_b16a469fdb": {
+   "id": "s_b16a469fdb",
+   "url": "https://bigdataboutique.com/blog/hybrid-search-fusion-methods-compared",
+   "title": "Hybrid Search Fusion Methods Compared: RRF vs. Score Normalization vs. Re-ranking",
+   "domain": "bigdataboutique.com",
+   "snippet": "Oct 19, 2026 \u00b7 Engines offer two families of fusion - rank-based, like Reciprocal Rank Fusion (RRF), and score-based, like min-max or z-score normalization followed by a weighted sum - and most also let you add a re-ranking stage on top.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "The formula for Reciprocal Rank Fusion is RRF(d) = \u03a3(r \u2208 R) 1 / (k + r(d)), where d is a document, R is the set of rankers, k is a constant, and r(d) is the rank of document d in ranker r.",
+   "quote": "The RRF Formula\nThe core of RRF is captured in its formula:\nRRF(d) = \u03a3(r \u2208 R) 1 / (k + r(d))\nWhere:\n- d is a document\n- R is the set of rankers (retrievers)\n- k is a constant (typically 60)\n- r(d) is the rank of document d in ranker r",
+   "source_id": "s_924540c7fb",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly provides the formula and definitions for RRF, matching the claim precisely."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "Reciprocal Rank Fusion is defined as a rank aggregation method that combines multiple ranked lists from different sources into a single, unified ranking using only each document's position in each list while ignoring raw scores entirely.",
+   "quote": "Reciprocal Rank Fusion is a rank aggregation method that combines rankings from multiple sources into a single, unified ranking. In the context of RAG, these sources typically use different retrieval models or approaches.",
+   "source_id": "s_924540c7fb",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote defines RRF as a rank aggregation method, but does not explicitly state that it uses 'only each document's position in each list while ignoring raw scores entirely', though the claim follows from the method."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "The constant k in the RRF formula is typically set to 60.",
+   "quote": "The constant k is usually set to 60, a value the original researchers found worked well without being especially sensitive.",
+   "source_id": "s_420559f5fc",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states the constant k is usually set to 60, matching the claim."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "Reciprocal Rank Fusion is used in hybrid search when multiple queries, such as full-text and vector queries, execute in parallel to merge and homogenize their separate ranked lists into a single result set.",
+   "quote": "In Foundry IQ (Azure AI Search), RRF is used when two or more queries execute in parallel, such as hybrid queries and multiple vector queries. Each individual query produces a ranked result set, and RRF merges and homogenizes those rankings into a single result set for the query response.",
+   "source_id": "s_84e3f4284d",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote describes RRF being used when multiple queries execute in parallel to merge and homogenize rankings, matching the claim."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "RRF is used in hybrid search because it avoids the need to combine incompatible raw scores from different retrieval methods, such as BM25 and cosine similarity, which use different scales.",
+   "quote": "The reason RRF avoids raw scores is that those scores usually can't be mixed. BM25 scores don't have a fixed universal range and vary with the implementation, query, and corpus. Their scale isn't directly comparable with cosine similarity, which lives in a fixed range between \u22121 and 1.",
+   "source_id": "s_420559f5fc",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explains that RRF avoids raw scores because they cannot be mixed, explicitly referencing BM25 and cosine similarity scales."
+  },
+  {
+   "id": "q2.r0.3",
+   "subquestion_id": "q2",
+   "claim": "Reciprocal Rank Fusion is utilized in hybrid search systems because it operates on document positions rather than raw scores, eliminating the need for score normalization and bypassing issues with score-distribution drift.",
+   "quote": "Because RRF uses positions rather than scores, it avoids the scale problem entirely. Position #3 means #3 whether it came from an inverted index, an embedding model, or a hand-tuned heuristic. That common scale removes the need for raw-score normalization and reduces sensitivity to score-distribution drift, though changes that alter the underlying rankings can still affect results.",
+   "source_id": "s_420559f5fc",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states RRF uses positions rather than scores, eliminates the need for normalization, and reduces sensitivity to score-distribution drift."
+  },
+  {
+   "id": "q2.r0.4",
+   "subquestion_id": "q2",
+   "claim": "RRF is chosen for hybrid search because it is unsupervised, requiring no labeled queries or training data to effectively combine results from different retrieval systems.",
+   "quote": "Two properties explain RRF's popularity. It's unsupervised, so you don't need labeled queries or training data. And it accepts ranked lists no matter which retriever produced them.",
+   "source_id": "s_420559f5fc",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states RRF is unsupervised, requiring no labeled queries or training data, matching the claim."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "Traditional normalization techniques like min-max scale scores from different query methods, but variations in score distributions can cause unbalanced rankings and allow one method's scoring pattern to dominate.",
+   "quote": "Traditional normalization techniques like min-max adjust scores from different query methods so that they fit within a standardized scale. However, when merging results from different query methods, variations in score distributions can lead to unbalanced rankings. One method\u2019s scoring pattern may dominate, reducing search quality.",
+   "source_id": "s_c08a4ab681",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states traditional normalization techniques adjust scores, but variations in score distributions can cause unbalanced rankings and dominance by one method."
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "Min-max normalization is sensitive to outliers, meaning extreme scores can disproportionately impact final rankings, whereas RRF avoids this by aggregating rankings instead of scores.",
+   "quote": "Min-max and L2 normalization are sensitive to outliers, meaning extreme scores can disproportionately impact final rankings. Because RRF aggregates rankings rather than scores, it prevents anomalous values from distorting relevance.",
+   "source_id": "s_c08a4ab681",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states min-max normalization is sensitive to outliers and that RRF avoids this by aggregating rankings instead of scores."
+  },
+  {
+   "id": "q3.r0.3",
+   "subquestion_id": "q3",
+   "claim": "Unlike min-max normalization, which can struggle with sparse signals, RRF successfully highlights relevant products or niche documents when engagement or metadata signals are sparse.",
+   "quote": "Example: When merging behavioral data with metadata, RRF ensures that niche products with high semantic or metadata relevance remain visible, whereas min-max and L2 normalization may struggle with sparse signals.",
+   "source_id": "s_c08a4ab681",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explains that RRF ensures niche products remain visible whereas min-max and L2 normalization may struggle with sparse signals."
+  },
+  {
+   "id": "q3.r0.4",
+   "subquestion_id": "q3",
+   "claim": "Min-max normalization can become unstable when top scores cluster or when the search list is short, because tiny differences become stretched across the entire score range.",
+   "quote": "Min-max gets unstable when top scores cluster or the list is short, because tiny differences stretch across the whole range.",
+   "source_id": "s_b16a469fdb",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states min-max gets unstable when top scores cluster or the list is short because tiny differences stretch across the range, matching the claim."
+  }
+ ],
+ "report": {
+  "markdown": "# Reciprocal Rank Fusion in Hybrid Search\nReciprocal Rank Fusion is a rank aggregation method that combines multiple ranked lists from different sources into a single, unified ranking using only each document's position while ignoring raw scores. It is widely used in hybrid search systems to merge results from diverse retrievers without requiring score normalization or training data.\n\n## Key findings\n- RRF calculates a document's score using the formula RRF(d) = \u03a3(r \u2208 R) 1 / (k + r(d)), where k is typically set to 60 [1][2].\n- It avoids the need to combine incompatible raw scores from different retrieval methods, such as BM25 and cosine similarity [2].\n- The method is unsupervised and does not require labeled queries or training data to combine results [2].\n- Unlike min-max normalization, RRF is not sensitive to outliers that can disproportionately impact final rankings [4].\n- RRF successfully highlights niche documents and handles sparse engagement or metadata signals better than traditional normalization techniques [4].\n\n## Definition and Mathematical Formula of Reciprocal Rank Fusion\nReciprocal Rank Fusion is defined as a rank aggregation method that combines multiple ranked lists from different sources into a single, unified ranking [1]. It relies entirely on each document's position within each list while ignoring raw scores completely [1]. The mathematical core of RRF is expressed by the formula RRF(d) = \u03a3(r \u2208 R) 1 / (k + r(d)), where $d$ represents a document, $R$ is the set of rankers or retrievers, $r(d)$ is the rank of document $d$ within ranker $r$, and $k$ is a constant [1]. The constant $k$ is typically set to 60, a value found by original researchers to work well without being especially sensitive [1][2].\n\n## Role of Reciprocal Rank Fusion in Hybrid Search Systems\nIn hybrid search systems, RRF is utilized when multiple queries\u2014such as full-text, vector queries, or multiple vector queries\u2014execute in parallel to merge and homogenize their separate ranked lists into a single query response [3]. RRF is chosen because it avoids the challenge of combining incompatible raw scores from different retrieval methods, such as BM25 and cosine similarity, which utilize different scales [2]. Because BM25 scores vary with the implementation, query, and corpus while cosine similarity lives in a fixed range between -1 and 1, their scales are not directly comparable [2]. By utilizing positions instead of scores, RRF eliminates the need for raw-score normalization and reduces sensitivity to score-distribution drift [2]. Furthermore, RRF is popular because it is entirely unsupervised and accepts ranked lists regardless of the retriever that produced them, needing no labeled queries or training data [2].\n\n## Advantages Over Score Normalization Techniques\nTraditional normalization techniques like min-max scaling adjust scores from different query methods to fit a standardized scale, but variations in score distributions can cause unbalanced rankings where one method's scoring pattern dominates [4]. Additionally, min-max and L2 normalization are sensitive to outliers, meaning extreme scores can disproportionately distort final relevance, whereas RRF avoids this by aggregating rankings rather than scores [4]. Min-max normalization can also become unstable when top scores cluster or when search lists are short, because tiny differences become stretched across the entire score range [5]. Finally, unlike min-max normalization which can struggle with sparse signals, RRF ensures that niche documents or products with high semantic or metadata relevance remain visible when engagement signals are sparse [4].\n\n## Gaps and caveats\nThe provided evidence does not detail potential performance drawbacks or computational overhead costs associated with using RRF compared to score normalization techniques. Additionally, while the evidence states that changes altering underlying rankings can still affect RRF results, it does not explore the precise boundary conditions where RRF might fail to produce optimal rankings [2].",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_924540c7fb",
+    "url": "https://medium.com/@devalshah1619/mathematical-intuition-behind-reciprocal-rank-fusion-rrf-explained-in-2-mins-002df0cc5e2a",
+    "title": "Reciprocal Rank Fusion (RRF) explained in 4 mins.",
+    "domain": "medium.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "The RRF Formula\nThe core of RRF is captured in its formula:\nRRF(d) = \u03a3(r \u2208 R) 1 / (k + r(d))\nWhere:\n- d is a document\n- R is the set of rankers (retrievers)\n- k is a constant (typically 60)\n- r(d) is the rank of document d in ranker r",
+     "Reciprocal Rank Fusion is a rank aggregation method that combines rankings from multiple sources into a single, unified ranking. In the context of RAG, these sources typically use different retrieval models or approaches."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_420559f5fc",
+    "url": "https://redis.io/blog/reciprocal-rank-fusion/",
+    "title": "Reciprocal Rank Fusion: How Hybrid Search Really Works",
+    "domain": "redis.io",
+    "credibility_label": "medium",
+    "quotes": [
+     "The constant k is usually set to 60, a value the original researchers found worked well without being especially sensitive.",
+     "The reason RRF avoids raw scores is that those scores usually can't be mixed. BM25 scores don't have a fixed universal range and vary with the implementation, query, and corpus. Their scale isn't directly comparable with cosine similarity, which lives in a fixed range between \u22121 and 1.",
+     "Because RRF uses positions rather than scores, it avoids the scale problem entirely. Position #3 means #3 whether it came from an inverted index, an embedding model, or a hand-tuned heuristic. That common scale removes the need for raw-score normalization and reduces sensitivity to score-distribution drift, though changes that alter the underlying rankings can still affect results.",
+     "Two properties explain RRF's popularity. It's unsupervised, so you don't need labeled queries or training data. And it accepts ranked lists no matter which retriever produced them."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_84e3f4284d",
+    "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+    "title": "Hybrid Search Scoring (RRF) - Foundry IQ (Azure AI Search)",
+    "domain": "learn.microsoft.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "In Foundry IQ (Azure AI Search), RRF is used when two or more queries execute in parallel, such as hybrid queries and multiple vector queries. Each individual query produces a ranked result set, and RRF merges and homogenizes those rankings into a single result set for the query response."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_c08a4ab681",
+    "url": "https://opensearch.org/blog/introducing-reciprocal-rank-fusion-hybrid-search/",
+    "title": "Introducing reciprocal rank fusion for hybrid search",
+    "domain": "opensearch.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "Traditional normalization techniques like min-max adjust scores from different query methods so that they fit within a standardized scale. However, when merging results from different query methods, variations in score distributions can lead to unbalanced rankings. One method\u2019s scoring pattern may dominate, reducing search quality.",
+     "Min-max and L2 normalization are sensitive to outliers, meaning extreme scores can disproportionately impact final rankings. Because RRF aggregates rankings rather than scores, it prevents anomalous values from distorting relevance.",
+     "Example: When merging behavioral data with metadata, RRF ensures that niche products with high semantic or metadata relevance remain visible, whereas min-max and L2 normalization may struggle with sparse signals."
+    ]
+   },
+   {
+    "n": 5,
+    "source_id": "s_b16a469fdb",
+    "url": "https://bigdataboutique.com/blog/hybrid-search-fusion-methods-compared",
+    "title": "Hybrid Search Fusion Methods Compared: RRF vs. Score Normalization vs. Re-ranking",
+    "domain": "bigdataboutique.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Min-max gets unstable when top scores cluster or the list is short, because tiny differences stretch across the whole range."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.864,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 16601,
+  "completion_tokens": 3096,
+  "llm_calls": 6,
+  "cost_usd": 0.012721
+ },
+ "tool_calls": 12,
+ "notes": [],
+ "latency_s": 32.81,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:17:48.637+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:17:50.081+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 281,
+    "completion_tokens": 205,
+    "llm_calls": 1,
+    "cost_usd": 0.000597
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:17:50.081+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 3
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:17:50.086+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is the mathematical formula and definition of Reciprocal Rank Fusion (RRF)?",
+      "rationale": "To clearly define RRF and explain how it calculates scores across multiple ranked lists."
+     },
+     {
+      "id": "q2",
+      "question": "Why is Reciprocal Rank Fusion used in hybrid search systems?",
+      "rationale": "To understand the core advantages of RRF in combining lexical (keyword) and semantic (vector) search results."
+     },
+     {
+      "id": "q3",
+      "question": "What are the advantages of Reciprocal Rank Fusion over score normalization techniques like min-max scaling in hybrid search?",
+      "rationale": "To explain why RRF is preferred over score-based fusion methods due to score distribution differences."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:17:50.091+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is the mathematical formula and definition of Reciprocal Rank Fusion (RRF)?",
+     "rationale": "To clearly define RRF and explain how it calculates scores across multiple ranked lists."
+    },
+    "query": "What is the mathematical formula and definition of Reciprocal Rank Fusion (RRF)?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:17:50.091+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "Why is Reciprocal Rank Fusion used in hybrid search systems?",
+     "rationale": "To understand the core advantages of RRF in combining lexical (keyword) and semantic (vector) search results."
+    },
+    "query": "Why is Reciprocal Rank Fusion used in hybrid search systems?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:17:50.091+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What are the advantages of Reciprocal Rank Fusion over score normalization techniques like min-max scaling in hybrid search?",
+     "rationale": "To explain why RRF is preferred over score-based fusion methods due to score distribution differences."
+    },
+    "query": "What are the advantages of Reciprocal Rank Fusion over score normalization techniques like min-max scaling in hybrid search?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:17:58.908+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "Why is Reciprocal Rank Fusion used in hybrid search systems?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:18:01.579+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.bing.com/aclick?ld=e8Xue7dL7Ra3_4nM5Jj3BBMjVUCUwill7OJFds1LPQk4TciyZOYBHHiR8kPA39E1yn_b4S7_XpPiYCOkXDwM3sBx7fTW0nM2Ud0ZVxUUnpPGazJT3HqyA6WSaY-SSKXiVDch-v51V7HNQOnBr-ip12bRrJv9vJTOEz2PMKbjL_eAw-ApZ5CPgjWqIP4wus-6dQc8KhLg&u=aHR0cHMlM2ElMmYlMmZ3d3cubW9uZ29kYi5jb20lMmZwcm9kdWN0cyUyZnBsYXRmb3JtJTJmYXRsYXMtdmVjdG9yLXNlYXJjaCUzZnNvbHV0aW9uX2ludGVyZXN0JTNkdi1zZWFyY2glMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9jYW1wYWlnbiUzZHNlYXJjaF9ic19wbF9ldmVyZ3JlZW5fdmVjdG9yLXNlYXJjaF9wcm9kdWN0X3Byb3NwLWJyYW5kX2dpYy1udWxsX2FwYWMtaW5fcHMtYWxsX2Rlc2t0b3BfZW5nX2xlYWQlMjZ1dG1fdGVybSUzZG1vbmdvZGIlMjUyMGh5YnJpZCUyNTIwc2VhcmNoJTI2dXRtX21lZGl1bSUzZGNwY19wYWlkX3NlYXJjaCUyNnV0bV9hZCUzZHAlMjZ1dG1fYWRfY2FtcGFpZ25faWQlM2Q2NjM1NDYwMzclMjZhZGdyb3VwJTNkMTMxOTQxNjYzMzQ0MTA3OCUyNmNxX2NtcCUzZDY2MzU0NjAzNyUyNm1zY2xraWQlM2QzZWYzNzJkMDg2NWQxMmVlYjA4MjE5ZGRkZGQ1MmIwNw&rlid=3ef372d0865d12eeb08219ddddd52b07",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:18:01.579+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_83a9b7bbe5",
+     "url": "https://www.bing.com/aclick?ld=e8Xue7dL7Ra3_4nM5Jj3BBMjVUCUwill7OJFds1LPQk4TciyZOYBHHiR8kPA39E1yn_b4S7_XpPiYCOkXDwM3sBx7fTW0nM2Ud0ZVxUUnpPGazJT3HqyA6WSaY-SSKXiVDch-v51V7HNQOnBr-ip12bRrJv9vJTOEz2PMKbjL_eAw-ApZ5CPgjWqIP4wus-6dQc8KhLg&u=aHR0cHMlM2ElMmYlMmZ3d3cubW9uZ29kYi5jb20lMmZwcm9kdWN0cyUyZnBsYXRmb3JtJTJmYXRsYXMtdmVjdG9yLXNlYXJjaCUzZnNvbHV0aW9uX2ludGVyZXN0JTNkdi1zZWFyY2glMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9jYW1wYWlnbiUzZHNlYXJjaF9ic19wbF9ldmVyZ3JlZW5fdmVjdG9yLXNlYXJjaF9wcm9kdWN0X3Byb3NwLWJyYW5kX2dpYy1udWxsX2FwYWMtaW5fcHMtYWxsX2Rlc2t0b3BfZW5nX2xlYWQlMjZ1dG1fdGVybSUzZG1vbmdvZGIlMjUyMGh5YnJpZCUyNTIwc2VhcmNoJTI2dXRtX21lZGl1bSUzZGNwY19wYWlkX3NlYXJjaCUyNnV0bV9hZCUzZHAlMjZ1dG1fYWRfY2FtcGFpZ25faWQlM2Q2NjM1NDYwMzclMjZhZGdyb3VwJTNkMTMxOTQxNjYzMzQ0MTA3OCUyNmNxX2NtcCUzZDY2MzU0NjAzNyUyNm1zY2xraWQlM2QzZWYzNzJkMDg2NWQxMmVlYjA4MjE5ZGRkZGQ1MmIwNw&rlid=3ef372d0865d12eeb08219ddddd52b07",
+     "title": "MongoDB Vector Search",
+     "domain": "bing.com",
+     "snippet": "Deliver better search results for your search and gen AI apps with hybrid search. MongoDB Atlas \u2014 full-text and semantic search in one modern database. Types: Vercel, Slack, Spring, Cohere, LangChain, Confluent Cloud, LlamaIndex, Mongoose",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:18:01.579+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:18:01.579+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_84e3f4284d",
+     "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+     "title": "Hybrid Search Scoring (RRF) - Foundry IQ (Azure AI Search)",
+     "domain": "learn.microsoft.com",
+     "snippet": "Nov 17, 2026 \u00b7 Reciprocal Rank Fusion (RRF) is an algorithm that evaluates search scores from multiple previously ranked results to produce a single, unified result set. In Foundry IQ (Azure AI Search), RRF is used when two or more queries execute in parallel, such as hybrid queries and multiple vec",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:18:01.579+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://redis.io/blog/reciprocal-rank-fusion/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:18:01.579+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_420559f5fc",
+     "url": "https://redis.io/blog/reciprocal-rank-fusion/",
+     "title": "Reciprocal Rank Fusion: How Hybrid Search Really Works",
+     "domain": "redis.io",
+     "snippet": "Aug 10, 2026 \u00b7 This guide covers what reciprocal rank fusion is, why raw scores from different retrievers usually shouldn't be added directly, where rank fusion shows up in production systems, and why retrieval speed matters more than the fusion step itself.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:18:03.773+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "Reciprocal Rank Fusion is used in hybrid search when multiple queries, such as full-text and vector queries, execute in parallel to merge and homogenize their separate ranked lists into a single result set.",
+     "quote": "In Foundry IQ (Azure AI Search), RRF is used when two or more queries execute in parallel, such as hybrid queries and multiple vector queries. Each individual query produces a ranked result set, and RRF merges and homogenizes those rankings into a single result set for the query response.",
+     "source_id": "s_84e3f4284d",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:18:03.773+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "RRF is used in hybrid search because it avoids the need to combine incompatible raw scores from different retrieval methods, such as BM25 and cosine similarity, which use different scales.",
+     "quote": "The reason RRF avoids raw scores is that those scores usually can't be mixed. BM25 scores don't have a fixed universal range and vary with the implementation, query, and corpus. Their scale isn't directly comparable with cosine similarity, which lives in a fixed range between \u22121 and 1.",
+     "source_id": "s_420559f5fc",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:18:03.773+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.3",
+     "subquestion_id": "q2",
+     "claim": "Reciprocal Rank Fusion is utilized in hybrid search systems because it operates on document positions rather than raw scores, eliminating the need for score normalization and bypassing issues with score-distribution drift.",
+     "quote": "Because RRF uses positions rather than scores, it avoids the scale problem entirely. Position #3 means #3 whether it came from an inverted index, an embedding model, or a hand-tuned heuristic. That common scale removes the need for raw-score normalization and reduces sensitivity to score-distribution drift, though changes that alter the underlying rankings can still affect results.",
+     "source_id": "s_420559f5fc",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:18:03.773+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.4",
+     "subquestion_id": "q2",
+     "claim": "RRF is chosen for hybrid search because it is unsupervised, requiring no labeled queries or training data to effectively combine results from different retrieval systems.",
+     "quote": "Two properties explain RRF's popularity. It's unsupervised, so you don't need labeled queries or training data. And it accepts ranked lists no matter which retriever produced them.",
+     "source_id": "s_420559f5fc",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:18:03.773+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 4144,
+    "completion_tokens": 539,
+    "llm_calls": 1,
+    "cost_usd": 0.002591
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:18:03.773+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 4,
+    "sources": 3,
+    "seconds": 13.68
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:18:04.595+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is the mathematical formula and definition of Reciprocal Rank Fusion (RRF)?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:18:07.442+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://medium.com/@devalshah1619/mathematical-intuition-behind-reciprocal-rank-fusion-rrf-explained-in-2-mins-002df0cc5e2a",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:18:07.442+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_924540c7fb",
+     "url": "https://medium.com/@devalshah1619/mathematical-intuition-behind-reciprocal-rank-fusion-rrf-explained-in-2-mins-002df0cc5e2a",
+     "title": "Reciprocal Rank Fusion (RRF) explained in 4 mins.",
+     "domain": "medium.com",
+     "snippet": "Jul 4, 2024 \u00b7 Unlock the power of Reciprocal Rank Fusion (RRF) to supercharge your search algorithms. Learn the math behind RRF and why it outperforms traditional ranking methods.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:18:07.442+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:18:07.442+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_30ee401c56",
+     "url": "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion",
+     "title": "Reciprocal rank fusion",
+     "domain": "elastic.co",
+     "snippet": "Reciprocal rank fusion (RRF) is a method for combining multiple result sets with different relevance indicators into a single result set. RRF requires no tuning, and the different relevance indicators do not have to be related to each other to achieve high-quality results.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:18:07.442+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://redis.io/blog/reciprocal-rank-fusion/",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:18:07.443+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_420559f5fc",
+     "url": "https://redis.io/blog/reciprocal-rank-fusion/",
+     "title": "Reciprocal Rank Fusion: How Hybrid Search Really Works",
+     "domain": "redis.io",
+     "snippet": "Aug 10, 2026 \u00b7 Adding the two scores together seems like the obvious way to get there, but it can break your ranking in ways that are easy to miss. The approach many search systems settled on instead is a formula from 2009 that fits on a napkin: reciprocal rank fusion (RRF).",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:18:09.396+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "The formula for Reciprocal Rank Fusion is RRF(d) = \u03a3(r \u2208 R) 1 / (k + r(d)), where d is a document, R is the set of rankers, k is a constant, and r(d) is the rank of document d in ranker r.",
+     "quote": "The RRF Formula\nThe core of RRF is captured in its formula:\nRRF(d) = \u03a3(r \u2208 R) 1 / (k + r(d))\nWhere:\n- d is a document\n- R is the set of rankers (retrievers)\n- k is a constant (typically 60)\n- r(d) is the rank of document d in ranker r",
+     "source_id": "s_924540c7fb",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:18:09.396+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "Reciprocal Rank Fusion is defined as a rank aggregation method that combines multiple ranked lists from different sources into a single, unified ranking using only each document's position in each list while ignoring raw scores entirely.",
+     "quote": "Reciprocal Rank Fusion is a rank aggregation method that combines rankings from multiple sources into a single, unified ranking. In the context of RAG, these sources typically use different retrieval models or approaches.",
+     "source_id": "s_924540c7fb",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:18:09.396+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "The constant k in the RRF formula is typically set to 60.",
+     "quote": "The constant k is usually set to 60, a value the original researchers found worked well without being especially sensitive.",
+     "source_id": "s_420559f5fc",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:18:09.396+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 4632,
+    "completion_tokens": 402,
+    "llm_calls": 1,
+    "cost_usd": 0.002395
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:18:09.396+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 19.31
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:18:13.084+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What are the advantages of Reciprocal Rank Fusion over score normalization techniques like min-max scaling in hybrid search?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:18:13.707+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:18:13.707+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_84e3f4284d",
+     "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+     "title": "Hybrid Search Scoring (RRF) - Foundry IQ (Azure AI Search)",
+     "domain": "learn.microsoft.com",
+     "snippet": "Nov 17, 2026 \u00b7 RRF is based on the concept of reciprocal rank, which is the inverse of the rank of the first relevant document in a list of search results. The goal of the technique is to take into account the position of the items in the original rankings and give higher importance to items that ar",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:18:13.707+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://opensearch.org/blog/introducing-reciprocal-rank-fusion-hybrid-search/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:18:13.707+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_c08a4ab681",
+     "url": "https://opensearch.org/blog/introducing-reciprocal-rank-fusion-hybrid-search/",
+     "title": "Introducing reciprocal rank fusion for hybrid search",
+     "domain": "opensearch.org",
+     "snippet": "Feb 12, 2025 \u00b7 Learn how OpenSearch 2.19's new Reciprocal Rank Fusion (RRF) enhances hybrid search by intelligently merging results from diverse query sources, improving relevance, stability, and performance for high-throughput applications.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:18:13.707+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://bigdataboutique.com/blog/hybrid-search-fusion-methods-compared",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:18:13.707+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_b16a469fdb",
+     "url": "https://bigdataboutique.com/blog/hybrid-search-fusion-methods-compared",
+     "title": "Hybrid Search Fusion Methods Compared: RRF vs. Score Normalization vs. Re-ranking",
+     "domain": "bigdataboutique.com",
+     "snippet": "Oct 19, 2026 \u00b7 Engines offer two families of fusion - rank-based, like Reciprocal Rank Fusion (RRF), and score-based, like min-max or z-score normalization followed by a weighted sum - and most also let you add a re-ranking stage on top.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:18:16.233+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "Traditional normalization techniques like min-max scale scores from different query methods, but variations in score distributions can cause unbalanced rankings and allow one method's scoring pattern to dominate.",
+     "quote": "Traditional normalization techniques like min-max adjust scores from different query methods so that they fit within a standardized scale. However, when merging results from different query methods, variations in score distributions can lead to unbalanced rankings. One method\u2019s scoring pattern may dominate, reducing search quality.",
+     "source_id": "s_c08a4ab681",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:18:16.233+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "Min-max normalization is sensitive to outliers, meaning extreme scores can disproportionately impact final rankings, whereas RRF avoids this by aggregating rankings instead of scores.",
+     "quote": "Min-max and L2 normalization are sensitive to outliers, meaning extreme scores can disproportionately impact final rankings. Because RRF aggregates rankings rather than scores, it prevents anomalous values from distorting relevance.",
+     "source_id": "s_c08a4ab681",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:18:16.233+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.3",
+     "subquestion_id": "q3",
+     "claim": "Unlike min-max normalization, which can struggle with sparse signals, RRF successfully highlights relevant products or niche documents when engagement or metadata signals are sparse.",
+     "quote": "Example: When merging behavioral data with metadata, RRF ensures that niche products with high semantic or metadata relevance remain visible, whereas min-max and L2 normalization may struggle with sparse signals.",
+     "source_id": "s_c08a4ab681",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:18:16.233+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.4",
+     "subquestion_id": "q3",
+     "claim": "Min-max normalization can become unstable when top scores cluster or when the search list is short, because tiny differences become stretched across the entire score range.",
+     "quote": "Min-max gets unstable when top scores cluster or the list is short, because tiny differences stretch across the whole range.",
+     "source_id": "s_b16a469fdb",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:18:16.233+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 4453,
+    "completion_tokens": 446,
+    "llm_calls": 1,
+    "cost_usd": 0.002451
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:18:16.233+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 4,
+    "sources": 3,
+    "seconds": 26.14
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:18:16.236+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly provides the formula and definitions for RRF, matching the claim precisely."
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "partial",
+    "verdict_reason": "The quote defines RRF as a rank aggregation method, but does not explicitly state that it uses 'only each document's position in each list while ignoring raw scores entirely', though the claim follows from the method."
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote states the constant k is usually set to 60, matching the claim."
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote describes RRF being used when multiple queries execute in parallel to merge and homogenize rankings, matching the claim."
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote explains that RRF avoids raw scores because they cannot be mixed, explicitly referencing BM25 and cosine similarity scales."
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote states RRF uses positions rather than scores, eliminates the need for normalization, and reduces sensitivity to score-distribution drift."
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote states RRF is unsupervised, requiring no labeled queries or training data, matching the claim."
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote states traditional normalization techniques adjust scores, but variations in score distributions can cause unbalanced rankings and dominance by one method."
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote states min-max normalization is sensitive to outliers and that RRF avoids this by aggregating rankings instead of scores."
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote explains that RRF ensures niche products remain visible whereas min-max and L2 normalization may struggle with sparse signals."
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote states min-max gets unstable when top scores cluster or the list is short because tiny differences stretch across the range, matching the claim."
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1593,
+    "completion_tokens": 694,
+    "llm_calls": 1,
+    "cost_usd": 0.002213
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:18:18.362+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 10,
+    "partial": 1,
+    "unsupported": 0,
+    "requeries": [],
+    "notes": []
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:18:18.366+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:18:19.413+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# Rec"
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:18:19.413+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "iprocal Rank Fusion in Hybrid Search\nReciprocal Rank Fusion is a rank aggregation method"
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:18:19.421+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " that combines multiple ranked lists from different sources into a single, unified ranking using only each document's position while ignoring raw scores"
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:18:19.488+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ". It is widely used in hybrid search systems to merge results from diverse retrievers without requiring score normalization or training data.\n\n## Key findings"
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:18:19.540+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "\n- RRF calculates a document's score using the formula RRF(d) = \u03a3(r \u2208 R) 1 / ("
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:18:19.594+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "k + r(d)), where k is typically set to 60 [1][2].\n- It avoids"
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:18:19.646+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the need to combine incompatible raw scores from different retrieval methods, such as BM25 and cosine similarity [2].\n"
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:18:19.704+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "- The method is unsupervised and does not require labeled queries or training data to combine results [2].\n- Unlike min"
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:18:19.755+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "-max normalization, RRF is not sensitive to outliers that can disproportionately impact final rankings [4].\n- RRF successfully highlights niche"
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:18:19.810+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " documents and handles sparse engagement or metadata signals better than traditional normalization techniques [4].\n\n## Definition and Mathematical Formula of Reciprocal Rank Fusion\n"
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:18:19.881+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "Reciprocal Rank Fusion is defined as a rank aggregation method that combines multiple ranked lists from different sources into a single, unified"
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:18:19.927+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " ranking [1]. It relies entirely on each document's position within each list while ignoring raw scores completely [1]. The mathematical core"
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:18:20.028+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of RRF is expressed by the formula RRF(d) = \u03a3(r \u2208 R) 1 / (k + r(d"
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:18:20.116+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ")), where $d$ represents a document, $R$ is the set of rankers or retrievers, $r("
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:18:20.159+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "d)$ is the rank of document $d$ within ranker $r$, and $k$ is a constant [1]. The constant $"
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:18:20.244+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "k$ is typically set to 60, a value found by original researchers to work well without being especially sensitive [1]["
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:18:20.304+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "2].\n\n## Role of Reciprocal Rank Fusion in Hybrid Search Systems\nIn hybrid search systems, RRF is utilized when multiple"
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:18:20.359+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " queries\u2014such as full-text, vector queries, or multiple vector queries\u2014execute in parallel to merge and homogenize their"
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:18:20.412+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " separate ranked lists into a single query response [3]. RRF is chosen because it avoids the challenge of combining incompatible raw scores from different"
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:18:20.467+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " retrieval methods, such as BM25 and cosine similarity, which utilize different scales [2]. Because BM25 scores vary"
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:18:20.529+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " with the implementation, query, and corpus while cosine similarity lives in a fixed range between -1 and 1, their scales"
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:18:20.630+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " are not directly comparable [2]. By utilizing positions instead of scores, RRF eliminates the need for raw-score normalization and reduces sensitivity"
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:18:20.692+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " to score-distribution drift [2]. Furthermore, RRF is popular because it is entirely unsupervised and accepts ranked lists regardless"
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:18:20.783+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of the retriever that produced them, needing no labeled queries or training data [2].\n\n## Advantages Over Score Normalization Techniques\nTraditional"
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:18:20.879+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " normalization techniques like min-max scaling adjust scores from different query methods to fit a standardized scale, but variations in score distributions can"
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:18:20.953+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " cause unbalanced rankings where one method's scoring pattern dominates [4]. Additionally, min-max and L2 normalization are sensitive to outliers"
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:18:21.041+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", meaning extreme scores can disproportionately distort final relevance, whereas RRF avoids this by aggregating rankings rather than scores [4]. Min-max"
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:18:21.106+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " normalization can also become unstable when top scores cluster or when search lists are short, because tiny differences become stretched across the entire score"
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:18:21.161+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " range [5]. Finally, unlike min-max normalization which can struggle with sparse signals, RRF ensures that niche documents"
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:18:21.233+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " or products with high semantic or metadata relevance remain visible when engagement signals are sparse [4].\n\n## Gaps and caveats\n"
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:18:21.304+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "The provided evidence does not detail potential performance drawbacks or computational overhead costs associated with using RRF compared to score normalization techniques. Additionally"
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:18:21.359+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", while the evidence states that changes altering underlying rankings can still affect RRF results, it does not explore the precise boundary conditions"
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:18:21.424+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " where RRF might fail to produce optimal rankings [2]."
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:18:21.440+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1498,
+    "completion_tokens": 810,
+    "llm_calls": 1,
+    "cost_usd": 0.002474
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:18:21.440+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.864,
+    "dropped_citations": 0,
+    "sources": 5
+   }
+  }
+ ]
+}

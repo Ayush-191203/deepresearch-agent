@@ -1,0 +1,1502 @@
+{
+ "question": "What is the EU Digital Operational Resilience Act (DORA) and when does it apply?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is the EU Digital Operational Resilience Act (DORA) and what are its core objectives?",
+   "rationale": "Necessary to understand the fundamental definition, scope, and primary goals of the DORA regulation."
+  },
+  {
+   "id": "q2",
+   "question": "When does the EU Digital Operational Resilience Act (DORA) officially apply and become enforceable?",
+   "rationale": "Crucial for determining the timeline and exact effective date of compliance for financial entities."
+  },
+  {
+   "id": "q3",
+   "question": "Which financial entities and ICT third-party service providers are subject to the EU DORA regulation?",
+   "rationale": "Needed to identify the specific organizations and sectors that fall within the regulatory scope of DORA."
+  }
+ ],
+ "sources": {
+  "s_cd90dd2b9f": {
+   "id": "s_cd90dd2b9f",
+   "url": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
+   "title": "Digital Operational Resilience Act (DORA)",
+   "domain": "eiopa.europa.eu",
+   "snippet": "It entered into application on 17 Jan 2025 and ensures that banks, insurance companies, investment firms and other financial entities can withstand, respond to, and recover from ICT (Information and Communication Technology) disruptions, such as cyberattacks or system failures.",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_7550a30568": {
+   "id": "s_7550a30568",
+   "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+   "title": "Digital Operational Resilience Act (DORA)",
+   "domain": "esma.europa.eu",
+   "snippet": "The Digital Operational Resilience Act (DORA) is an EU regulation that entered into force on 16 January 2023 and will apply as of 17 January 2025.",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_f6acb038d8": {
+   "id": "s_f6acb038d8",
+   "url": "https://en.wikipedia.org/wiki/Digital_Operational_Resilience_Act",
+   "title": "Digital Operational Resilience Act",
+   "domain": "en.wikipedia.org",
+   "snippet": "DORA aims to improve the digital operational resilience of financial entities in the EU and their ICT suppliers and create a uniform regulatory framework across the EU, in order to reduce the susceptibility to cyber threats across the entire value chain of the financial sector.",
+   "credibility": 0.6,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "established reference site"
+   ],
+   "fetched": true
+  },
+  "s_5ea29325be": {
+   "id": "s_5ea29325be",
+   "url": "https://www.infosecurityeurope.com/en-gb/blog/regulation-and-policy/eu-digital-operational-resilience-act-enforced.html",
+   "title": "EU\u2019s Digital Operational Resilience Act Officially Enforced",
+   "domain": "infosecurityeurope.com",
+   "snippet": "The EU\u2019s Digital Operational Resilience Act (DORA) is officially here and financial entities are expected to be compliant with DORA as of 17th January 2025. This follows a two-year transition period after the legislation was passed in January 2023.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_da31c1de41": {
+   "id": "s_da31c1de41",
+   "url": "https://www.esma.europa.eu/press-news/esma-news/european-supervisory-authorities-designate-critical-ict-third-party-providers",
+   "title": "The European Supervisory Authorities designate critical ICT third-party providers under the Digital Operational Resilience Act",
+   "domain": "esma.europa.eu",
+   "snippet": "Nov 18, 2025 \u00b7 The European Supervisory Authorities (EBA, EIOPA, and ESMA \u2013 the ESAs) publish today the list of designated critical ICT third-party providers (CTPPs) under the Digital Operational Resilience Act (DORA). This designation marks a crucial step in the implementation of the DORA oversight",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_84253c1a7b": {
+   "id": "s_84253c1a7b",
+   "url": "https://www.regulation-dora.eu/blog/dora-third-party-ict-providers-guide-for-suppliers",
+   "title": "DORA for ICT Providers: What Third-Party Service Providers Must Do",
+   "domain": "regulation-dora.eu",
+   "snippet": "May 25, 2026 \u00b7 DORA (Regulation (EU) 2022/2554), applicable since 17 January 2025 (Article 64), places its obligations on banks and other financial entities, not directly on most ICT providers.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "The Digital Operational Resilience Act (DORA) is a regulation introduced by the European Union to strengthen the digital resilience of financial entities.",
+   "quote": "The Digital Operational Resilience Act (DORA) is a regulation introduced by the European Union to strengthen the digital resilience of financial entities.",
+   "source_id": "s_cd90dd2b9f",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim word-for-word."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "DORA aims to improve the digital operational resilience of financial entities in the EU and their ICT suppliers and create a uniform regulatory framework across the EU, in order to reduce the susceptibility to cyber threats across the entire value chain of the financial sector.",
+   "quote": "DORA aims to improve the digital operational resilience of financial entities in the EU and their ICT suppliers and create a uniform regulatory framework across the EU, in order to reduce the susceptibility to cyber threats across the entire value chain of the financial sector.",
+   "source_id": "s_f6acb038d8",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly and fully supports the claim."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "DORA ensures that banks, insurance companies, investment firms and other financial entities can withstand, respond to, and recover from ICT disruptions such as cyberattacks or system failures.",
+   "quote": "It entered into application on 17 Jan 2025 and ensures that banks, insurance companies, investment firms and other financial entities can withstand, respond to, and recover from ICT (Information and Communication Technology) disruptions, such as cyberattacks or system failures.",
+   "source_id": "s_cd90dd2b9f",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states that it ensures banks, insurance companies, investment firms, etc., can withstand, respond to, and recover from ICT disruptions."
+  },
+  {
+   "id": "q1.r0.4",
+   "subquestion_id": "q1",
+   "claim": "DORA brings harmonisation of the rules relating to digital operational resilience for the financial sector applying to more than 20 different types of financial entities.",
+   "quote": "DORA brings harmonisation of the rules relating to digital operational resilience for the financial sector applying to more than 20 different types of financial entities, of which 12 are in the remit of ESMA.",
+   "source_id": "s_7550a30568",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the claim regarding harmonisation and applying to more than 20 types of financial entities."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "DORA entered into force on 16 January 2023 and applies as of 17 January 2025.",
+   "quote": "The Digital Operational Resilience Act (DORA) is an EU regulation that entered into force on 16 January 2023 and will apply as of 17 January 2025.",
+   "source_id": "s_7550a30568",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the dates provided in the claim."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "The Digital Operational Resilience Act entered into application on January 17, 2025.",
+   "quote": "It entered into application on 17 Jan 2025 and ensures that banks, insurance companies, investment firms and other financial entities can withstand, respond to, and recover from ICT (Information and Communication Technology) disruptions, such as cyberattacks or system failures.",
+   "source_id": "s_cd90dd2b9f",
+   "quote_found": true,
+   "verdict": "unsupported",
+   "verdict_reason": "duplicate of q1.r0.3",
+   "duplicate": true
+  },
+  {
+   "id": "q2.r0.3",
+   "subquestion_id": "q2",
+   "claim": "Financial entities were expected to be compliant with DORA as of January 17, 2025, following a two-year transition period.",
+   "quote": "The EU\u2019s Digital Operational Resilience Act (DORA) is officially here and financial entities are expected to be compliant with DORA as of 17th January 2025. This follows a two-year transition period after the legislation was passed in January 2023.",
+   "source_id": "s_5ea29325be",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms compliance as of 17th January 2025 following a two-year transition period."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "DORA is applicable to 20 different types of financial entities and ICT third-party service providers.",
+   "quote": "DORA brings harmonisation to rules relating to operational resilience for the financial sector, applicable to 20 different types of financial entities and ICT third-party service providers.",
+   "source_id": "s_cd90dd2b9f",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim about 20 different types of financial entities and ICT third-party service providers."
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "Financial entities subject to DORA include credit institutions, insurers, investment firms, and payment institutions.",
+   "quote": "DORA\u2019s obligations are addressed to financial entities: credit institutions, insurers, investment firms, payment institutions and the other categories listed in Article 2.",
+   "source_id": "s_84253c1a7b",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote lists credit institutions, insurers, investment firms, and payment institutions as addresses of DORA's obligations."
+  },
+  {
+   "id": "q3.r0.3",
+   "subquestion_id": "q3",
+   "claim": "ICT third-party service providers designated as critical by the European Supervisory Authorities fall under direct EU oversight.",
+   "quote": "Only providers designated as critical by the European Supervisory Authorities (ESAs) fall under direct EU oversight (Articles 31 to 44).",
+   "source_id": "s_84253c1a7b",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim that critical providers designated by the ESAs fall under direct EU oversight."
+  },
+  {
+   "id": "q3.r0.4",
+   "subquestion_id": "q3",
+   "claim": "An ICT third-party service provider is defined under DORA Article 3(19) as an undertaking providing ICT services.",
+   "quote": "In DORA\u2019s terms, an ICT third-party service provider is an undertaking providing ICT services (Article 3(19)), and ICT services are digital and data services provided through ICT systems to one or more internal or external users on an ongoing basis (Article 3(21)).",
+   "source_id": "s_84253c1a7b",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the definition of an ICT third-party service provider under Article 3(19)."
+  },
+  {
+   "id": "q3.r0.5",
+   "subquestion_id": "q3",
+   "claim": "Intra-group IT service providers are also covered and treated like any other ICT third-party service provider under DORA.",
+   "quote": "An IT company inside the bank\u2019s own group is an ICT intra-group service provider (Article 3(20)). Delegated Regulation (EU) 2024/1773 treats it like any other ICT third-party service provider: the risks may differ, the requirements are the same (recital 5).",
+   "source_id": "s_84253c1a7b",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the claim that intra-group IT service providers are treated like any other ICT third-party service provider."
+  }
+ ],
+ "report": {
+  "markdown": "# EU Digital Operational Resilience Act (DORA): Overview and Application\n\nThe Digital Operational Resilience Act (DORA) is an European Union regulation designed to strengthen and harmonize digital operational resilience across the financial sector and its information and communication technology (ICT) suppliers. It entered into application on January 17, 2025, following a two-year transition period after entering into force on January 16, 2023.\n\n## Key findings\n- DORA is an EU regulation introduced to strengthen the digital resilience and reduce cyber threat susceptibility of financial entities and their ICT suppliers [1][2].\n- The regulation ensures that banks, insurance companies, investment firms, and other financial entities can withstand, respond to, and recover from ICT disruptions such as cyberattacks or system failures [1].\n- DORA officially entered into force on January 16, 2023, and began applying as of January 17, 2025, after a two-year transition period for compliance [3][4].\n- The regulation harmonizes digital operational resilience rules for more than 20 different types of financial entities [3].\n- Specific financial entities covered include credit institutions, insurers, investment firms, and payment institutions [5].\n- ICT third-party service providers are covered by DORA, with providers designated as critical by the European Supervisory Authorities falling under direct EU oversight [5].\n\n## Core Objectives and Scope of DORA\nThe Digital Operational Resilience Act is a regulation introduced by the European Union to strengthen the digital resilience of financial entities [1]. Its objectives are to improve digital operational resilience for EU financial entities and their ICT suppliers, create a uniform regulatory framework across the EU, and reduce cyber threat susceptibility across the entire financial sector value chain [2]. DORA ensures that banks, insurance companies, investment firms, and other financial entities are able to withstand, respond to, and recover from information and communication technology (ICT) disruptions, including system failures and cyberattacks [1]. Furthermore, DORA brings harmonization to the rules regarding digital operational resilience for the financial sector, applying to more than 20 different types of financial entities [3].\n\n## Timeline and Application Dates\nDORA officially entered into force on January 16, 2023 [3][4]. Following a two-year transition period, the regulation officially began to apply and financial entities were expected to be compliant as of January 17, 2025 [3][4].\n\n## Entities Subject to DORA\nDORA's obligations are addressed to 20 different types of financial entities and ICT third-party service providers [1][3]. Specific financial entities subject to the regulation include credit institutions, insurers, investment firms, and payment institutions [5]. \n\nRegarding ICT providers, an ICT third-party service provider is defined as an undertaking providing digital and data services through ICT systems to internal or external users on an ongoing basis [5]. Intra-group IT service providers\u2014such as an IT company inside a bank's own group\u2014are also covered and are treated like any other ICT third-party service provider under DORA [5]. Additionally, only ICT third-party service providers that are designated as critical by the European Supervisory Authorities fall under direct EU oversight [5].\n\n## Gaps and caveats\nThe provided evidence does not detail the specific names or requirements of all 20 financial entity categories beyond a few listed examples, nor does it outline the exact penalties for non-compliance during the transition period.",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_cd90dd2b9f",
+    "url": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
+    "title": "Digital Operational Resilience Act (DORA)",
+    "domain": "eiopa.europa.eu",
+    "credibility_label": "high",
+    "quotes": [
+     "The Digital Operational Resilience Act (DORA) is a regulation introduced by the European Union to strengthen the digital resilience of financial entities.",
+     "It entered into application on 17 Jan 2025 and ensures that banks, insurance companies, investment firms and other financial entities can withstand, respond to, and recover from ICT (Information and Communication Technology) disruptions, such as cyberattacks or system failures.",
+     "DORA brings harmonisation to rules relating to operational resilience for the financial sector, applicable to 20 different types of financial entities and ICT third-party service providers."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_f6acb038d8",
+    "url": "https://en.wikipedia.org/wiki/Digital_Operational_Resilience_Act",
+    "title": "Digital Operational Resilience Act",
+    "domain": "en.wikipedia.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "DORA aims to improve the digital operational resilience of financial entities in the EU and their ICT suppliers and create a uniform regulatory framework across the EU, in order to reduce the susceptibility to cyber threats across the entire value chain of the financial sector."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_7550a30568",
+    "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+    "title": "Digital Operational Resilience Act (DORA)",
+    "domain": "esma.europa.eu",
+    "credibility_label": "high",
+    "quotes": [
+     "DORA brings harmonisation of the rules relating to digital operational resilience for the financial sector applying to more than 20 different types of financial entities, of which 12 are in the remit of ESMA.",
+     "The Digital Operational Resilience Act (DORA) is an EU regulation that entered into force on 16 January 2023 and will apply as of 17 January 2025."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_5ea29325be",
+    "url": "https://www.infosecurityeurope.com/en-gb/blog/regulation-and-policy/eu-digital-operational-resilience-act-enforced.html",
+    "title": "EU\u2019s Digital Operational Resilience Act Officially Enforced",
+    "domain": "infosecurityeurope.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "The EU\u2019s Digital Operational Resilience Act (DORA) is officially here and financial entities are expected to be compliant with DORA as of 17th January 2025. This follows a two-year transition period after the legislation was passed in January 2023."
+    ]
+   },
+   {
+    "n": 5,
+    "source_id": "s_84253c1a7b",
+    "url": "https://www.regulation-dora.eu/blog/dora-third-party-ict-providers-guide-for-suppliers",
+    "title": "DORA for ICT Providers: What Third-Party Service Providers Must Do",
+    "domain": "regulation-dora.eu",
+    "credibility_label": "medium",
+    "quotes": [
+     "DORA\u2019s obligations are addressed to financial entities: credit institutions, insurers, investment firms, payment institutions and the other categories listed in Article 2.",
+     "Only providers designated as critical by the European Supervisory Authorities (ESAs) fall under direct EU oversight (Articles 31 to 44).",
+     "In DORA\u2019s terms, an ICT third-party service provider is an undertaking providing ICT services (Article 3(19)), and ICT services are digital and data services provided through ICT systems to one or more internal or external users on an ongoing basis (Article 3(21)).",
+     "An IT company inside the bank\u2019s own group is an ICT intra-group service provider (Article 3(20)). Delegated Regulation (EU) 2024/1773 treats it like any other ICT third-party service provider: the risks may differ, the requirements are the same (recital 5)."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.85,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 10081,
+  "completion_tokens": 2798,
+  "llm_calls": 6,
+  "cost_usd": 0.010019
+ },
+ "tool_calls": 12,
+ "notes": [],
+ "latency_s": 19.23,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:18:55.735+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:18:57.039+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 284,
+    "completion_tokens": 205,
+    "llm_calls": 1,
+    "cost_usd": 0.000598
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:18:57.039+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 3
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:18:57.045+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is the EU Digital Operational Resilience Act (DORA) and what are its core objectives?",
+      "rationale": "Necessary to understand the fundamental definition, scope, and primary goals of the DORA regulation."
+     },
+     {
+      "id": "q2",
+      "question": "When does the EU Digital Operational Resilience Act (DORA) officially apply and become enforceable?",
+      "rationale": "Crucial for determining the timeline and exact effective date of compliance for financial entities."
+     },
+     {
+      "id": "q3",
+      "question": "Which financial entities and ICT third-party service providers are subject to the EU DORA regulation?",
+      "rationale": "Needed to identify the specific organizations and sectors that fall within the regulatory scope of DORA."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:18:57.049+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is the EU Digital Operational Resilience Act (DORA) and what are its core objectives?",
+     "rationale": "Necessary to understand the fundamental definition, scope, and primary goals of the DORA regulation."
+    },
+    "query": "What is the EU Digital Operational Resilience Act (DORA) and what are its core objectives?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:18:57.049+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "When does the EU Digital Operational Resilience Act (DORA) officially apply and become enforceable?",
+     "rationale": "Crucial for determining the timeline and exact effective date of compliance for financial entities."
+    },
+    "query": "When does the EU Digital Operational Resilience Act (DORA) officially apply and become enforceable?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:18:57.049+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "Which financial entities and ICT third-party service providers are subject to the EU DORA regulation?",
+     "rationale": "Needed to identify the specific organizations and sectors that fall within the regulatory scope of DORA."
+    },
+    "query": "Which financial entities and ICT third-party service providers are subject to the EU DORA regulation?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:18:59.380+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "When does the EU Digital Operational Resilience Act (DORA) officially apply and become enforceable?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:19:00.470+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is the EU Digital Operational Resilience Act (DORA) and what are its core objectives?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:19:00.742+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:19:00.742+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_7550a30568",
+     "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+     "title": "Digital Operational Resilience Act (DORA)",
+     "domain": "esma.europa.eu",
+     "snippet": "The Digital Operational Resilience Act (DORA) is an EU regulation that entered into force on 16 January 2023 and will apply as of 17 January 2025.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:19:00.742+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:19:00.742+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_cd90dd2b9f",
+     "url": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
+     "title": "Digital Operational Resilience Act (DORA)",
+     "domain": "eiopa.europa.eu",
+     "snippet": "It entered into application on 17 Jan 2025 and ensures that banks, insurance companies, investment firms and other financial entities can withstand, respond to, and recover from ICT (Information and Communication Technology) disruptions, such as cyberattacks or system failures.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:19:00.742+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.infosecurityeurope.com/en-gb/blog/regulation-and-policy/eu-digital-operational-resilience-act-enforced.html",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:19:00.742+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_5ea29325be",
+     "url": "https://www.infosecurityeurope.com/en-gb/blog/regulation-and-policy/eu-digital-operational-resilience-act-enforced.html",
+     "title": "EU\u2019s Digital Operational Resilience Act Officially Enforced",
+     "domain": "infosecurityeurope.com",
+     "snippet": "The EU\u2019s Digital Operational Resilience Act (DORA) is officially here and financial entities are expected to be compliant with DORA as of 17th January 2025. This follows a two-year transition period after the legislation was passed in January 2023.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:19:01.188+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:19:01.188+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_cd90dd2b9f",
+     "url": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
+     "title": "Digital Operational Resilience Act (DORA)",
+     "domain": "eiopa.europa.eu",
+     "snippet": "It entered into application on 17 Jan 2025 and ensures that banks, insurance companies, investment firms and other financial entities can withstand, respond to, and recover from ICT (Information and Communication Technology) disruptions, such as cyberattacks or system failures.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:19:01.188+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:19:01.188+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_7550a30568",
+     "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+     "title": "Digital Operational Resilience Act (DORA)",
+     "domain": "esma.europa.eu",
+     "snippet": "It aims at strengthening the information and communication technology (ICT) security of financial entities in the remit of the 3 ESAs and making sure that the financial sector in Europe is able to stay resilient in the event of a severe operational digital disruption.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:19:01.188+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://en.wikipedia.org/wiki/Digital_Operational_Resilience_Act",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:19:01.188+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_f6acb038d8",
+     "url": "https://en.wikipedia.org/wiki/Digital_Operational_Resilience_Act",
+     "title": "Digital Operational Resilience Act",
+     "domain": "en.wikipedia.org",
+     "snippet": "DORA aims to improve the digital operational resilience of financial entities in the EU and their ICT suppliers and create a uniform regulatory framework across the EU, in order to reduce the susceptibility to cyber threats across the entire value chain of the financial sector.",
+     "credibility": 0.6,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "established reference site"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:19:02.806+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "The Digital Operational Resilience Act (DORA) is a regulation introduced by the European Union to strengthen the digital resilience of financial entities.",
+     "quote": "The Digital Operational Resilience Act (DORA) is a regulation introduced by the European Union to strengthen the digital resilience of financial entities.",
+     "source_id": "s_cd90dd2b9f",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:19:02.806+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "DORA aims to improve the digital operational resilience of financial entities in the EU and their ICT suppliers and create a uniform regulatory framework across the EU, in order to reduce the susceptibility to cyber threats across the entire value chain of the financial sector.",
+     "quote": "DORA aims to improve the digital operational resilience of financial entities in the EU and their ICT suppliers and create a uniform regulatory framework across the EU, in order to reduce the susceptibility to cyber threats across the entire value chain of the financial sector.",
+     "source_id": "s_f6acb038d8",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:19:02.806+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "DORA ensures that banks, insurance companies, investment firms and other financial entities can withstand, respond to, and recover from ICT disruptions such as cyberattacks or system failures.",
+     "quote": "It entered into application on 17 Jan 2025 and ensures that banks, insurance companies, investment firms and other financial entities can withstand, respond to, and recover from ICT (Information and Communication Technology) disruptions, such as cyberattacks or system failures.",
+     "source_id": "s_cd90dd2b9f",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:19:02.806+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.4",
+     "subquestion_id": "q1",
+     "claim": "DORA brings harmonisation of the rules relating to digital operational resilience for the financial sector applying to more than 20 different types of financial entities.",
+     "quote": "DORA brings harmonisation of the rules relating to digital operational resilience for the financial sector applying to more than 20 different types of financial entities, of which 12 are in the remit of ESMA.",
+     "source_id": "s_7550a30568",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:19:02.806+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 2510,
+    "completion_tokens": 473,
+    "llm_calls": 1,
+    "cost_usd": 0.001935
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:19:02.806+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 4,
+    "sources": 3,
+    "seconds": 5.76
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:19:03.202+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "DORA entered into force on 16 January 2023 and applies as of 17 January 2025.",
+     "quote": "The Digital Operational Resilience Act (DORA) is an EU regulation that entered into force on 16 January 2023 and will apply as of 17 January 2025.",
+     "source_id": "s_7550a30568",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:19:03.202+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "The Digital Operational Resilience Act entered into application on January 17, 2025.",
+     "quote": "It entered into application on 17 Jan 2025 and ensures that banks, insurance companies, investment firms and other financial entities can withstand, respond to, and recover from ICT (Information and Communication Technology) disruptions, such as cyberattacks or system failures.",
+     "source_id": "s_cd90dd2b9f",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:19:03.202+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.3",
+     "subquestion_id": "q2",
+     "claim": "Financial entities were expected to be compliant with DORA as of January 17, 2025, following a two-year transition period.",
+     "quote": "The EU\u2019s Digital Operational Resilience Act (DORA) is officially here and financial entities are expected to be compliant with DORA as of 17th January 2025. This follows a two-year transition period after the legislation was passed in January 2023.",
+     "source_id": "s_5ea29325be",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:19:03.202+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 2027,
+    "completion_tokens": 361,
+    "llm_calls": 1,
+    "cost_usd": 0.001511
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:19:03.202+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 6.15
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:19:06.829+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "Which financial entities and ICT third-party service providers are subject to the EU DORA regulation?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:19:08.258+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:19:08.258+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_cd90dd2b9f",
+     "url": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
+     "title": "Digital Operational Resilience Act (DORA)",
+     "domain": "eiopa.europa.eu",
+     "snippet": "It entered into application on 17 Jan 2025 and ensures that banks, insurance companies, investment firms and other financial entities can withstand, respond to, and recover from ICT (Information and Communication Technology) disruptions, such as cyberattacks or system failures.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:19:08.258+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/european-supervisory-authorities-designate-critical-ict-third-party-providers",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:19:08.258+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_da31c1de41",
+     "url": "https://www.esma.europa.eu/press-news/esma-news/european-supervisory-authorities-designate-critical-ict-third-party-providers",
+     "title": "The European Supervisory Authorities designate critical ICT third-party providers under the Digital Operational Resilience Act",
+     "domain": "esma.europa.eu",
+     "snippet": "Nov 18, 2025 \u00b7 The European Supervisory Authorities (EBA, EIOPA, and ESMA \u2013 the ESAs) publish today the list of designated critical ICT third-party providers (CTPPs) under the Digital Operational Resilience Act (DORA). This designation marks a crucial step in the implementation of the DORA oversight",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:19:08.258+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.regulation-dora.eu/blog/dora-third-party-ict-providers-guide-for-suppliers",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:19:08.258+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_84253c1a7b",
+     "url": "https://www.regulation-dora.eu/blog/dora-third-party-ict-providers-guide-for-suppliers",
+     "title": "DORA for ICT Providers: What Third-Party Service Providers Must Do",
+     "domain": "regulation-dora.eu",
+     "snippet": "May 25, 2026 \u00b7 DORA (Regulation (EU) 2022/2554), applicable since 17 January 2025 (Article 64), places its obligations on banks and other financial entities, not directly on most ICT providers.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:19:10.092+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "DORA is applicable to 20 different types of financial entities and ICT third-party service providers.",
+     "quote": "DORA brings harmonisation to rules relating to operational resilience for the financial sector, applicable to 20 different types of financial entities and ICT third-party service providers.",
+     "source_id": "s_cd90dd2b9f",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:19:10.092+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "Financial entities subject to DORA include credit institutions, insurers, investment firms, and payment institutions.",
+     "quote": "DORA\u2019s obligations are addressed to financial entities: credit institutions, insurers, investment firms, payment institutions and the other categories listed in Article 2.",
+     "source_id": "s_84253c1a7b",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:19:10.092+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.3",
+     "subquestion_id": "q3",
+     "claim": "ICT third-party service providers designated as critical by the European Supervisory Authorities fall under direct EU oversight.",
+     "quote": "Only providers designated as critical by the European Supervisory Authorities (ESAs) fall under direct EU oversight (Articles 31 to 44).",
+     "source_id": "s_84253c1a7b",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:19:10.092+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.4",
+     "subquestion_id": "q3",
+     "claim": "An ICT third-party service provider is defined under DORA Article 3(19) as an undertaking providing ICT services.",
+     "quote": "In DORA\u2019s terms, an ICT third-party service provider is an undertaking providing ICT services (Article 3(19)), and ICT services are digital and data services provided through ICT systems to one or more internal or external users on an ongoing basis (Article 3(21)).",
+     "source_id": "s_84253c1a7b",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:19:10.092+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.5",
+     "subquestion_id": "q3",
+     "claim": "Intra-group IT service providers are also covered and treated like any other ICT third-party service provider under DORA.",
+     "quote": "An IT company inside the bank\u2019s own group is an ICT intra-group service provider (Article 3(20)). Delegated Regulation (EU) 2024/1773 treats it like any other ICT third-party service provider: the risks may differ, the requirements are the same (recital 5).",
+     "source_id": "s_84253c1a7b",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:19:10.092+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 2396,
+    "completion_tokens": 543,
+    "llm_calls": 1,
+    "cost_usd": 0.002076
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:19:10.092+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 5,
+    "sources": 3,
+    "seconds": 13.04
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:19:10.096+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim word-for-word."
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly and fully supports the claim."
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote states that it ensures banks, insurance companies, investment firms, etc., can withstand, respond to, and recover from ICT disruptions."
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the claim regarding harmonisation and applying to more than 20 types of financial entities."
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the dates provided in the claim."
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms compliance as of 17th January 2025 following a two-year transition period."
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim about 20 different types of financial entities and ICT third-party service providers."
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote lists credit institutions, insurers, investment firms, and payment institutions as addresses of DORA's obligations."
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim that critical providers designated by the ESAs fall under direct EU oversight."
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the definition of an ICT third-party service provider under Article 3(19)."
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the claim that intra-group IT service providers are treated like any other ICT third-party service provider."
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1467,
+    "completion_tokens": 492,
+    "llm_calls": 1,
+    "cost_usd": 0.00167
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:19:12.210+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 11,
+    "partial": 0,
+    "unsupported": 1,
+    "requeries": [],
+    "notes": []
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:19:12.215+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:19:12.981+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# EU"
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:19:12.981+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Digital Operational Resilience Act (DORA): Overview and Application\n\nThe Digital Operational Resilience Act (DORA"
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:19:13.018+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ") is an European Union regulation designed to strengthen and harmonize digital operational resilience across the financial sector and its information and communication technology (ICT)"
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:19:13.073+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " suppliers. It entered into application on January 17, 2025, following a two-year transition period"
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:19:13.137+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " after entering into force on January 16, 2023.\n\n## Key findings\n- DORA is an"
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:19:13.225+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " EU regulation introduced to strengthen the digital resilience and reduce cyber threat susceptibility of financial entities and their ICT suppliers [1][2"
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:19:13.310+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "].\n- The regulation ensures that banks, insurance companies, investment firms, and other financial entities can withstand, respond to"
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:19:13.368+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", and recover from ICT disruptions such as cyberattacks or system failures [1].\n- DORA officially entered into force"
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:19:13.438+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " on January 16, 2023, and began applying as of January 17, 202"
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:19:13.487+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "5, after a two-year transition period for compliance [3][4].\n- The regulation harmonizes digital operational resilience rules for"
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:19:13.549+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " more than 20 different types of financial entities [3].\n- Specific financial entities covered include credit institutions, insurers, investment"
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:19:13.612+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " firms, and payment institutions [5].\n- ICT third-party service providers are covered by DORA, with providers"
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:19:13.702+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " designated as critical by the European Supervisory Authorities falling under direct EU oversight [5].\n\n## Core Objectives and Scope of DORA\nThe"
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:19:13.779+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Digital Operational Resilience Act is a regulation introduced by the European Union to strengthen the digital resilience of financial entities [1]. Its"
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:19:13.841+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " objectives are to improve digital operational resilience for EU financial entities and their ICT suppliers, create a uniform regulatory framework across the EU"
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:19:13.923+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", and reduce cyber threat susceptibility across the entire financial sector value chain [2]. DORA ensures that banks, insurance companies, investment firms"
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:19:14.009+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", and other financial entities are able to withstand, respond to, and recover from information and communication technology (ICT) disruptions, including"
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:19:14.071+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " system failures and cyberattacks [1]. Furthermore, DORA brings harmonization to the rules regarding digital operational resilience for the financial sector,"
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:19:14.127+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " applying to more than 20 different types of financial entities [3].\n\n## Timeline and Application Dates\nDORA officially"
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:19:14.188+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " entered into force on January 16, 2023 [3][4]. Following a two-year transition period,"
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:19:14.252+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the regulation officially began to apply and financial entities were expected to be compliant as of January 17, 2025"
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:19:14.316+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " [3][4].\n\n## Entities Subject to DORA\nDORA's obligations are addressed to 20 different types of financial"
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:19:14.377+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " entities and ICT third-party service providers [1][3]. Specific financial entities subject to the regulation include credit institutions, insurers, investment"
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:19:14.484+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " firms, and payment institutions [5]. \n\nRegarding ICT providers, an ICT third-party service provider is defined as an"
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:19:14.561+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " undertaking providing digital and data services through ICT systems to internal or external users on an ongoing basis [5]. Intra-group IT service providers\u2014"
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:19:14.646+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "such as an IT company inside a bank's own group\u2014are also covered and are treated like any other ICT third"
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:19:14.738+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "-party service provider under DORA [5]. Additionally, only ICT third-party service providers that are designated as critical"
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:19:14.804+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " by the European Supervisory Authorities fall under direct EU oversight [5].\n\n## Gaps and caveats\nThe provided evidence does"
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:19:14.888+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " not detail the specific names or requirements of all 20 financial entity categories beyond a few listed examples, nor does it"
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:19:14.948+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " outline the exact penalties for non-compliance during the transition period."
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:19:14.959+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1397,
+    "completion_tokens": 724,
+    "llm_calls": 1,
+    "cost_usd": 0.002229
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:19:14.960+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.85,
+    "dropped_citations": 0,
+    "sources": 5
+   }
+  }
+ ]
+}

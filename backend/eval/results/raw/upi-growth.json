@@ -1,0 +1,1612 @@
+{
+ "question": "What is India's UPI, who operates it, and how large has it grown?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is India's Unified Payments Interface (UPI) and how does it work?",
+   "rationale": "To understand the core definition, architecture, and basic functionality of UPI."
+  },
+  {
+   "id": "q2",
+   "question": "Who operates and manages the Unified Payments Interface (UPI) in India?",
+   "rationale": "To identify the institutional bodies, such as NPCI and the Reserve Bank of India, responsible for running and regulating UPI."
+  },
+  {
+   "id": "q3",
+   "question": "What are the latest transaction volume and value statistics for India's UPI as of 2026?",
+   "rationale": "To measure the scale and growth metrics of UPI in terms of transaction counts and monetary value."
+  }
+ ],
+ "sources": {
+  "s_827ee72008": {
+   "id": "s_827ee72008",
+   "url": "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+   "title": "Unified Payments Interface",
+   "domain": "en.wikipedia.org",
+   "snippet": "Unified Payments Interface (UPI) is an Indian instant payment system and protocol developed by the National Payments Corporation of India (NPCI) in April 11th 2016.",
+   "credibility": 0.6,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "established reference site"
+   ],
+   "fetched": true
+  },
+  "s_e88f2cd0bf": {
+   "id": "s_e88f2cd0bf",
+   "url": "https://www.investopedia.com/terms/u/unified-payment-interface-upi.asp",
+   "title": "Unified Payments Interface (UPI): How It Works and Its Benefits",
+   "domain": "investopedia.com",
+   "snippet": "May 4, 2026 \u00b7 UPI is used on mobile devices in India to facilitate instant peer-to-peer (P2P) and person-to-merchant (P2M) transactions. The Unified Payments Interface (UPI) is a real-time payment system by...",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_2cecc6881b": {
+   "id": "s_2cecc6881b",
+   "url": "https://razorpay.com/blog/what-is-upi-and-how-it-works/",
+   "title": "What is UPI?: Unified Payments Interface Features and How UPI Works?",
+   "domain": "razorpay.com",
+   "snippet": "Jan 8, 2026 \u00b7 Discover what is an UPI (Unified Payments Interface), a digital payment system in India. Learn about its key features, payment method and transaction processes!",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_4c4b01d312": {
+   "id": "s_4c4b01d312",
+   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+   "title": "National Payments Corporation of India",
+   "domain": "en.wikipedia.org",
+   "snippet": "National Payments Corporation of India (NPCI) is an Indian public sector company that operates retail payments and settlement systems in India.",
+   "credibility": 0.6,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "established reference site"
+   ],
+   "fetched": true
+  },
+  "s_683671bebd": {
+   "id": "s_683671bebd",
+   "url": "https://www.npci.org.in/product/upi",
+   "title": "National Payments Corporation of India (NPCI) - Enabling digital payments in India",
+   "domain": "npci.org.in",
+   "snippet": "Unified Payments Interface (UPI) is an instant payment system developed by the National Payments Corporation of India (NPCI), an RBI regulated entity. UPI is built over the IMPS infrastructure and allows you to instantly transfer money between any two parties bank accounts.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_8fa5643741": {
+   "id": "s_8fa5643741",
+   "url": "https://www.rbi.org.in/Scripts/EntityWiseRetailStatistics.aspx",
+   "title": "Entity-wise UPI/IMPS/NETC/NFS/AePS/CTS/BBPS Statistics",
+   "domain": "rbi.org.in",
+   "snippet": "2 days ago \u00b7 Home Statistics Data Releases Entity-wise UPI/IMPS/NETC/NFS/AePS/CTS/BBPS Statistics",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_113d5a2f16": {
+   "id": "s_113d5a2f16",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2257087&reg=3&lang=2",
+   "title": "Press Release Page | Press Information Bureau",
+   "domain": "pib.gov.in",
+   "snippet": "Parallelly, transaction value rose sharply from \u20b90.07 lakh crore in FY 2016-17 to approximately \u20b9314 lakh crore in FY 2025-26, translating into a more than 4,000\u2011fold increase in transaction value. This simultaneous expansion in both volume and value highlights UPI\u2019s deepening role in supporting hig",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain"
+   ],
+   "fetched": false
+  },
+  "s_e3e0fc9b65": {
+   "id": "s_e3e0fc9b65",
+   "url": "https://www.npci.org.in/product/upi/product-statistics",
+   "title": "National Payments Corporation of India (NPCI) - Enabling digital payments in India",
+   "domain": "npci.org.in",
+   "snippet": "Know more about the data and statistics of Unified Payments Interface (UPI) product statistics of NPCI National Payments Corporation of India official website.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_76b16e2393": {
+   "id": "s_76b16e2393",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2286608&reg=3&lang=1",
+   "title": "Press Release Page | Press Information Bureau",
+   "domain": "pib.gov.in",
+   "snippet": "The NPCI has informed that there were 55.49 crore users onboarded on UPI platform as in June 2026. The details of UPI transactions volume and value is given below: UPI transactions during the last five financial years.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain"
+   ],
+   "fetched": false
+  },
+  "s_933ac7b4ea": {
+   "id": "s_933ac7b4ea",
+   "url": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+   "title": "National Payments Corporation of India (NPCI) - Enabling digital payments in India",
+   "domain": "npci.org.in",
+   "snippet": "Know more about the Unified Payments Interface (UPI) ecosystem statistics & top 50 bank performance of NPCI National Payments Corporation of India.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_f36b0e65e6": {
+   "id": "s_f36b0e65e6",
+   "url": "https://indiagraphs.com/data/india-upi-monthly-transactions",
+   "title": "India UPI Monthly Transactions (2016\u20132026) | National Payments Corporation of India",
+   "domain": "indiagraphs.com",
+   "snippet": "Oct 31, 2026 \u00b7 / Datasets / digital-payments / UPI Volume India UPI Monthly Transactions Monthly UPI transaction volume (million), value (\u20b9 crore), and their average daily trends since April 2016 - based on NPCI\u2019s UPI \u2192 Product Statistics (official monthly data). As of Oct 2026, India UPI Monthly Tr",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "The Unified Payments Interface (UPI) is an Indian instant payment system and protocol developed by the National Payments Corporation of India (NPCI) that facilitates inter-bank peer-to-peer and person-to-merchant transactions.",
+   "quote": "Unified Payments Interface (UPI) is an Indian instant payment system and protocol developed by the National Payments Corporation of India (NPCI) in April 11th 2016. The interface facilitates inter-bank peer-to-peer (P2P) and person-to-merchant (P2M) transactions.",
+   "source_id": "s_827ee72008",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that UPI is an Indian instant payment system and protocol developed by the NPCI that facilitates inter-bank P2P and P2M transactions."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "UPI runs as an open source application programming interface (API) on top of the Immediate Payment Service (IMPS) and is regulated by the Reserve Bank of India.",
+   "quote": "It runs as an open source application programming interface (API) on top of the Immediate Payment Service (IMPS),[3][4][5][6] and is regulated by the Reserve Bank of India (RBI).",
+   "source_id": "s_827ee72008",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that it runs as an open source API on top of IMPS and is regulated by the RBI."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "UPI works by allowing users to securely transfer funds between bank accounts on mobile devices using a unique virtual payment address (VPA) or UPI ID, eliminating the need to enter detailed bank information for each transaction.",
+   "quote": "It is used on mobile devices to instantly transfer funds between two bank accounts using only a unique UPI ID.",
+   "source_id": "s_827ee72008",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote supports that UPI is used on mobile devices to instantly transfer funds between bank accounts using a unique UPI ID, but does not mention the elimination of detailed bank information or virtual payment address details."
+  },
+  {
+   "id": "q1.r0.4",
+   "subquestion_id": "q1",
+   "claim": "UPI supports both push (pay) and pull (receive) transactions, allowing users to initiate payments or request money via messages, QR codes, or mobile numbers.",
+   "quote": "It facilitates push (pay) and pull (receive) transactions and even works for over-the-counter or barcode payments, as well as for multiple recurring payments such as utility bills, school fees, and other subscriptions.",
+   "source_id": "s_e88f2cd0bf",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote states it facilitates push and pull transactions and works for barcode payments, but does not explicitly mention messages, QR codes, or mobile numbers as stated in the claim."
+  },
+  {
+   "id": "q1.r0.5",
+   "subquestion_id": "q1",
+   "claim": "To complete a UPI transaction, users authorize the payment by entering a secure UPI PIN, after which the UPI server verifies and processes the transfer between the sender and recipient banks.",
+   "quote": "To authorize the transaction, users must enter their UPI PIN\u2014a secure six-digit code created during registration. This step ensures that only the account holder can approve transactions.",
+   "source_id": "s_2cecc6881b",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote mentions entering a UPI PIN to authorize the transaction, but does not mention the UPI server verifying and processing the transfer between sender and recipient banks."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "The Unified Payments Interface (UPI) was developed and is owned by the National Payments Corporation of India (NPCI).",
+   "quote": "Unified Payments Interface (UPI) is an Indian instant payment system and protocol developed by the National Payments Corporation of India (NPCI) in April 11th 2016.",
+   "source_id": "s_827ee72008",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states that UPI was developed by the NPCI."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "UPI is regulated by the Reserve Bank of India (RBI).",
+   "quote": "It runs as an open source application programming interface (API) on top of the Immediate Payment Service (IMPS),[3][4][5][6] and is regulated by the Reserve Bank of India (RBI).",
+   "source_id": "s_827ee72008",
+   "quote_found": true,
+   "verdict": "unsupported",
+   "verdict_reason": "duplicate of q1.r0.2",
+   "duplicate": true
+  },
+  {
+   "id": "q2.r0.3",
+   "subquestion_id": "q2",
+   "claim": "National Payments Corporation of India (NPCI) operates retail payments and settlement systems in India and was initiated by the RBI and Indian Banks' Association.",
+   "quote": "National Payments Corporation of India (NPCI) is an Indian public sector company that operates retail payments and settlement systems in India. The organization is an initiative of the Reserve Bank of India (RBI) and the Indian Banks' Association (IBA) under the provisions of the Payment and Settlement Systems Act, 2007, for creating a robust payment and settlement infrastructure in India.",
+   "source_id": "s_4c4b01d312",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states that NPCI operates retail payments and settlement systems in India and is an initiative of the RBI and IBA."
+  }
+ ],
+ "report": {
+  "markdown": "# Research Report: India's Unified Payments Interface (UPI)\n\nIndia's Unified Payments Interface (UPI) is an instant payment system and protocol developed by the National Payments Corporation of India (NPCI) that facilitates inter-bank peer-to-peer and person-to-merchant transactions [1]. It is operated by the NPCI [1], an initiative of the Reserve Bank of India (RBI) and the Indian Banks' Association [4], while being regulated by the Reserve Bank of India [1]. Regarding its growth and transaction statistics, the provided evidence contains no verified data.\n\n## Key findings\n- UPI is an instant payment system and protocol developed by the National Payments Corporation of India (NPCI) [1].\n- The system runs as an open source application programming interface (API) on top of the Immediate Payment Service and is regulated by the Reserve Bank of India [1].\n- Users can instantly transfer funds between bank accounts on mobile devices using a unique virtual payment address or UPI ID, authorizing payments with a secure UPI PIN [1][3].\n- The interface supports both push (pay) and pull (receive) transactions for QR codes, mobile numbers, over-the-counter payments, and recurring bills [2].\n- The NPCI operates retail payments and settlement systems in India as an initiative of the RBI and the Indian Banks' Association [4].\n\n## What is India's UPI and how does it work?\nThe Unified Payments Interface is an Indian instant payment protocol launched on April 11, 2016 [1]. It operates as an open source application programming interface built on top of the Immediate Payment Service and is regulated by the Reserve Bank of India [1]. UPI allows mobile device users to securely transfer money between two bank accounts by using a unique virtual payment address or UPI ID, which removes the need to enter detailed bank account information for every transaction [1]. The platform supports both push (pay) and pull (receive) transactions, enabling users to request or send money via mobile numbers, messages, barcodes or QR codes, as well as handle recurring payments like utility bills, school fees, and subscriptions [2]. To finalize a transaction, the account holder must authorize it by entering a secure six-digit UPI PIN, which allows the UPI server to verify and process the transfer [3].\n\n## Who operates and manages UPI?\nThe Unified Payments Interface was developed and is owned by the National Payments Corporation of India (NPCI) [1]. The NPCI functions as an Indian public sector company that operates retail payments and settlement systems across the country [4]. The organization itself was established as an initiative by the Reserve Bank of India and the Indian Banks' Association under the provisions of the Payment and Settlement Systems Act, 2007, to build a robust payment and settlement infrastructure [4].\n\n## Gaps and caveats\nThe provided evidence contains no verified data or statistics regarding the latest transaction volume and value statistics for India's UPI as of 2026, meaning the growth scale of the system cannot be established from the sources.",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_827ee72008",
+    "url": "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+    "title": "Unified Payments Interface",
+    "domain": "en.wikipedia.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "Unified Payments Interface (UPI) is an Indian instant payment system and protocol developed by the National Payments Corporation of India (NPCI) in April 11th 2016. The interface facilitates inter-bank peer-to-peer (P2P) and person-to-merchant (P2M) transactions.",
+     "It runs as an open source application programming interface (API) on top of the Immediate Payment Service (IMPS),[3][4][5][6] and is regulated by the Reserve Bank of India (RBI).",
+     "It is used on mobile devices to instantly transfer funds between two bank accounts using only a unique UPI ID.",
+     "Unified Payments Interface (UPI) is an Indian instant payment system and protocol developed by the National Payments Corporation of India (NPCI) in April 11th 2016."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_e88f2cd0bf",
+    "url": "https://www.investopedia.com/terms/u/unified-payment-interface-upi.asp",
+    "title": "Unified Payments Interface (UPI): How It Works and Its Benefits",
+    "domain": "investopedia.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "It facilitates push (pay) and pull (receive) transactions and even works for over-the-counter or barcode payments, as well as for multiple recurring payments such as utility bills, school fees, and other subscriptions."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_2cecc6881b",
+    "url": "https://razorpay.com/blog/what-is-upi-and-how-it-works/",
+    "title": "What is UPI?: Unified Payments Interface Features and How UPI Works?",
+    "domain": "razorpay.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "To authorize the transaction, users must enter their UPI PIN\u2014a secure six-digit code created during registration. This step ensures that only the account holder can approve transactions."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_4c4b01d312",
+    "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+    "title": "National Payments Corporation of India",
+    "domain": "en.wikipedia.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "National Payments Corporation of India (NPCI) is an Indian public sector company that operates retail payments and settlement systems in India. The organization is an initiative of the Reserve Bank of India (RBI) and the Indian Banks' Association (IBA) under the provisions of the Payment and Settlement Systems Act, 2007, for creating a robust payment and settlement infrastructure in India."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.882,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 13634,
+  "completion_tokens": 2358,
+  "llm_calls": 9,
+  "cost_usd": 0.009985
+ },
+ "tool_calls": 17,
+ "notes": [
+  "q3: no readable pages for query 'What are the latest transaction volume and value statistics for India's UPI as of 2026?'",
+  "re-research loop limit (2) reached"
+ ],
+ "latency_s": 51.64,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:15:29.283+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:15:30.330+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 284,
+    "completion_tokens": 206,
+    "llm_calls": 1,
+    "cost_usd": 0.0006
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:15:30.330+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 3
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:15:30.334+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is India's Unified Payments Interface (UPI) and how does it work?",
+      "rationale": "To understand the core definition, architecture, and basic functionality of UPI."
+     },
+     {
+      "id": "q2",
+      "question": "Who operates and manages the Unified Payments Interface (UPI) in India?",
+      "rationale": "To identify the institutional bodies, such as NPCI and the Reserve Bank of India, responsible for running and regulating UPI."
+     },
+     {
+      "id": "q3",
+      "question": "What are the latest transaction volume and value statistics for India's UPI as of 2026?",
+      "rationale": "To measure the scale and growth metrics of UPI in terms of transaction counts and monetary value."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:15:30.341+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is India's Unified Payments Interface (UPI) and how does it work?",
+     "rationale": "To understand the core definition, architecture, and basic functionality of UPI."
+    },
+    "query": "What is India's Unified Payments Interface (UPI) and how does it work?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:15:30.341+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "Who operates and manages the Unified Payments Interface (UPI) in India?",
+     "rationale": "To identify the institutional bodies, such as NPCI and the Reserve Bank of India, responsible for running and regulating UPI."
+    },
+    "query": "Who operates and manages the Unified Payments Interface (UPI) in India?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:15:30.341+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What are the latest transaction volume and value statistics for India's UPI as of 2026?",
+     "rationale": "To measure the scale and growth metrics of UPI in terms of transaction counts and monetary value."
+    },
+    "query": "What are the latest transaction volume and value statistics for India's UPI as of 2026?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:15:39.215+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "Who operates and manages the Unified Payments Interface (UPI) in India?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:15:39.522+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is India's Unified Payments Interface (UPI) and how does it work?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:15:42.411+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:15:42.411+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_827ee72008",
+     "url": "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+     "title": "Unified Payments Interface",
+     "domain": "en.wikipedia.org",
+     "snippet": "Unified Payments Interface (UPI) is an Indian instant payment system and protocol developed by the National Payments Corporation of India (NPCI) in April 11th 2016.",
+     "credibility": 0.6,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "established reference site"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:15:42.411+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:15:42.411+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_4c4b01d312",
+     "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+     "title": "National Payments Corporation of India",
+     "domain": "en.wikipedia.org",
+     "snippet": "National Payments Corporation of India (NPCI) is an Indian public sector company that operates retail payments and settlement systems in India.",
+     "credibility": 0.6,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "established reference site"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:15:42.411+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.npci.org.in/product/upi",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:15:42.411+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_683671bebd",
+     "url": "https://www.npci.org.in/product/upi",
+     "title": "National Payments Corporation of India (NPCI) - Enabling digital payments in India",
+     "domain": "npci.org.in",
+     "snippet": "Unified Payments Interface (UPI) is an instant payment system developed by the National Payments Corporation of India (NPCI), an RBI regulated entity. UPI is built over the IMPS infrastructure and allows you to instantly transfer money between any two parties bank accounts.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:15:42.784+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:15:42.784+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_827ee72008",
+     "url": "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+     "title": "Unified Payments Interface",
+     "domain": "en.wikipedia.org",
+     "snippet": "Unified Payments Interface (UPI) is an Indian instant payment system and protocol developed by the National Payments Corporation of India (NPCI) in April 11th 2016.",
+     "credibility": 0.6,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "established reference site"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:15:42.784+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.investopedia.com/terms/u/unified-payment-interface-upi.asp",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:15:42.784+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_e88f2cd0bf",
+     "url": "https://www.investopedia.com/terms/u/unified-payment-interface-upi.asp",
+     "title": "Unified Payments Interface (UPI): How It Works and Its Benefits",
+     "domain": "investopedia.com",
+     "snippet": "May 4, 2026 \u00b7 UPI is used on mobile devices in India to facilitate instant peer-to-peer (P2P) and person-to-merchant (P2M) transactions. The Unified Payments Interface (UPI) is a real-time payment system by...",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:15:42.784+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://razorpay.com/blog/what-is-upi-and-how-it-works/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:15:42.784+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_2cecc6881b",
+     "url": "https://razorpay.com/blog/what-is-upi-and-how-it-works/",
+     "title": "What is UPI?: Unified Payments Interface Features and How UPI Works?",
+     "domain": "razorpay.com",
+     "snippet": "Jan 8, 2026 \u00b7 Discover what is an UPI (Unified Payments Interface), a digital payment system in India. Learn about its key features, payment method and transaction processes!",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:15:43.787+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "The Unified Payments Interface (UPI) was developed and is owned by the National Payments Corporation of India (NPCI).",
+     "quote": "Unified Payments Interface (UPI) is an Indian instant payment system and protocol developed by the National Payments Corporation of India (NPCI) in April 11th 2016.",
+     "source_id": "s_827ee72008",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:15:43.787+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "UPI is regulated by the Reserve Bank of India (RBI).",
+     "quote": "It runs as an open source application programming interface (API) on top of the Immediate Payment Service (IMPS),[3][4][5][6] and is regulated by the Reserve Bank of India (RBI).",
+     "source_id": "s_827ee72008",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:15:43.787+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.3",
+     "subquestion_id": "q2",
+     "claim": "National Payments Corporation of India (NPCI) operates retail payments and settlement systems in India and was initiated by the RBI and Indian Banks' Association.",
+     "quote": "National Payments Corporation of India (NPCI) is an Indian public sector company that operates retail payments and settlement systems in India. The organization is an initiative of the Reserve Bank of India (RBI) and the Indian Banks' Association (IBA) under the provisions of the Payment and Settlement Systems Act, 2007, for creating a robust payment and settlement infrastructure in India.",
+     "source_id": "s_4c4b01d312",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:15:43.787+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 3323,
+    "completion_tokens": 352,
+    "llm_calls": 1,
+    "cost_usd": 0.001877
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:15:43.787+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 13.45
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:15:45.487+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "The Unified Payments Interface (UPI) is an Indian instant payment system and protocol developed by the National Payments Corporation of India (NPCI) that facilitates inter-bank peer-to-peer and person-to-merchant transactions.",
+     "quote": "Unified Payments Interface (UPI) is an Indian instant payment system and protocol developed by the National Payments Corporation of India (NPCI) in April 11th 2016. The interface facilitates inter-bank peer-to-peer (P2P) and person-to-merchant (P2M) transactions.",
+     "source_id": "s_827ee72008",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:15:45.487+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "UPI runs as an open source application programming interface (API) on top of the Immediate Payment Service (IMPS) and is regulated by the Reserve Bank of India.",
+     "quote": "It runs as an open source application programming interface (API) on top of the Immediate Payment Service (IMPS),[3][4][5][6] and is regulated by the Reserve Bank of India (RBI).",
+     "source_id": "s_827ee72008",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:15:45.487+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "UPI works by allowing users to securely transfer funds between bank accounts on mobile devices using a unique virtual payment address (VPA) or UPI ID, eliminating the need to enter detailed bank information for each transaction.",
+     "quote": "It is used on mobile devices to instantly transfer funds between two bank accounts using only a unique UPI ID.",
+     "source_id": "s_827ee72008",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:15:45.487+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.4",
+     "subquestion_id": "q1",
+     "claim": "UPI supports both push (pay) and pull (receive) transactions, allowing users to initiate payments or request money via messages, QR codes, or mobile numbers.",
+     "quote": "It facilitates push (pay) and pull (receive) transactions and even works for over-the-counter or barcode payments, as well as for multiple recurring payments such as utility bills, school fees, and other subscriptions.",
+     "source_id": "s_e88f2cd0bf",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:15:45.487+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.5",
+     "subquestion_id": "q1",
+     "claim": "To complete a UPI transaction, users authorize the payment by entering a secure UPI PIN, after which the UPI server verifies and processes the transfer between the sender and recipient banks.",
+     "quote": "To authorize the transaction, users must enter their UPI PIN\u2014a secure six-digit code created during registration. This step ensures that only the account holder can approve transactions.",
+     "source_id": "s_2cecc6881b",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:15:45.487+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 4353,
+    "completion_tokens": 595,
+    "llm_calls": 1,
+    "cost_usd": 0.002793
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:15:45.487+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 5,
+    "sources": 3,
+    "seconds": 15.15
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:15:59.018+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What are the latest transaction volume and value statistics for India's UPI as of 2026?",
+    "results": 0,
+    "cached": false
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:15:59.018+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 0,
+    "sources": 0,
+    "seconds": 28.68
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:15:59.023+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:16:00.667+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that UPI is an Indian instant payment system and protocol developed by the NPCI that facilitates inter-bank P2P and P2M transactions."
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:16:00.667+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that it runs as an open source API on top of IMPS and is regulated by the RBI."
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:16:00.667+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "partial",
+    "verdict_reason": "The quote supports that UPI is used on mobile devices to instantly transfer funds between bank accounts using a unique UPI ID, but does not mention the elimination of detailed bank information or virtual payment address details."
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:16:00.667+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.4",
+    "verdict": "partial",
+    "verdict_reason": "The quote states it facilitates push and pull transactions and works for barcode payments, but does not explicitly mention messages, QR codes, or mobile numbers as stated in the claim."
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:16:00.667+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.5",
+    "verdict": "partial",
+    "verdict_reason": "The quote mentions entering a UPI PIN to authorize the transaction, but does not mention the UPI server verifying and processing the transfer between sender and recipient banks."
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:16:00.667+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote states that UPI was developed by the NPCI."
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:16:00.667+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote states that NPCI operates retail payments and settlement systems in India and is an initiative of the RBI and IBA."
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:16:01.702+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1276,
+    "completion_tokens": 526,
+    "llm_calls": 2,
+    "cost_usd": 0.001698
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:16:01.702+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 4,
+    "partial": 3,
+    "unsupported": 1,
+    "requeries": [
+     "NPCI official UPI transaction volume and value statistics 2025 2026"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:16:01.706+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What are the latest transaction volume and value statistics for India's UPI as of 2026?",
+     "rationale": "To measure the scale and growth metrics of UPI in terms of transaction counts and monetary value."
+    },
+    "query": "NPCI official UPI transaction volume and value statistics 2025 2026",
+    "round": 1
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:16:11.072+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "NPCI official UPI transaction volume and value statistics 2025 2026",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:16:11.685+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.rbi.org.in/Scripts/EntityWiseRetailStatistics.aspx",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:16:11.685+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_8fa5643741",
+     "url": "https://www.rbi.org.in/Scripts/EntityWiseRetailStatistics.aspx",
+     "title": "Entity-wise UPI/IMPS/NETC/NFS/AePS/CTS/BBPS Statistics",
+     "domain": "rbi.org.in",
+     "snippet": "2 days ago \u00b7 Home Statistics Data Releases Entity-wise UPI/IMPS/NETC/NFS/AePS/CTS/BBPS Statistics",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:16:11.685+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2257087&reg=3&lang=2",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:16:11.685+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_113d5a2f16",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2257087&reg=3&lang=2",
+     "title": "Press Release Page | Press Information Bureau",
+     "domain": "pib.gov.in",
+     "snippet": "Parallelly, transaction value rose sharply from \u20b90.07 lakh crore in FY 2016-17 to approximately \u20b9314 lakh crore in FY 2025-26, translating into a more than 4,000\u2011fold increase in transaction value. This simultaneous expansion in both volume and value highlights UPI\u2019s deepening role in supporting hig",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:16:11.685+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.npci.org.in/product/upi/product-statistics",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:16:11.685+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_e3e0fc9b65",
+     "url": "https://www.npci.org.in/product/upi/product-statistics",
+     "title": "National Payments Corporation of India (NPCI) - Enabling digital payments in India",
+     "domain": "npci.org.in",
+     "snippet": "Know more about the data and statistics of Unified Payments Interface (UPI) product statistics of NPCI National Payments Corporation of India official website.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:16:12.608+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 869,
+    "completion_tokens": 5,
+    "llm_calls": 1,
+    "cost_usd": 0.000273
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:16:12.608+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 10.9
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:16:12.611+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 1
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:16:13.524+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 198,
+    "completion_tokens": 35,
+    "llm_calls": 1,
+    "cost_usd": 0.000147
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:16:13.524+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 2,
+    "supported": 4,
+    "partial": 3,
+    "unsupported": 1,
+    "requeries": [
+     "National Payments Corporation of India UPI transaction volume value statistics 2026 official report"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:16:13.527+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What are the latest transaction volume and value statistics for India's UPI as of 2026?",
+     "rationale": "To measure the scale and growth metrics of UPI in terms of transaction counts and monetary value."
+    },
+    "query": "National Payments Corporation of India UPI transaction volume value statistics 2026 official report",
+    "round": 2
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:16:16.408+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "National Payments Corporation of India UPI transaction volume value statistics 2026 official report",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:16:17.389+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2286608&reg=3&lang=1",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:16:17.389+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_76b16e2393",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2286608&reg=3&lang=1",
+     "title": "Press Release Page | Press Information Bureau",
+     "domain": "pib.gov.in",
+     "snippet": "The NPCI has informed that there were 55.49 crore users onboarded on UPI platform as in June 2026. The details of UPI transactions volume and value is given below: UPI transactions during the last five financial years.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:16:17.389+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:16:17.389+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_933ac7b4ea",
+     "url": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+     "title": "National Payments Corporation of India (NPCI) - Enabling digital payments in India",
+     "domain": "npci.org.in",
+     "snippet": "Know more about the Unified Payments Interface (UPI) ecosystem statistics & top 50 bank performance of NPCI National Payments Corporation of India.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:16:17.389+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://indiagraphs.com/data/india-upi-monthly-transactions",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:16:17.389+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_f36b0e65e6",
+     "url": "https://indiagraphs.com/data/india-upi-monthly-transactions",
+     "title": "India UPI Monthly Transactions (2016\u20132026) | National Payments Corporation of India",
+     "domain": "indiagraphs.com",
+     "snippet": "Oct 31, 2026 \u00b7 / Datasets / digital-payments / UPI Volume India UPI Monthly Transactions Monthly UPI transaction volume (million), value (\u20b9 crore), and their average daily trends since April 2016 - based on NPCI\u2019s UPI \u2192 Product Statistics (official monthly data). As of Oct 2026, India UPI Monthly Tr",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:16:18.485+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 2248,
+    "completion_tokens": 9,
+    "llm_calls": 1,
+    "cost_usd": 0.000697
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:16:18.485+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 4.96
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:16:18.487+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 2
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:16:18.487+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 3,
+    "supported": 4,
+    "partial": 3,
+    "unsupported": 1,
+    "requeries": [],
+    "notes": [
+     "re-research loop limit (2) reached"
+    ]
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:16:18.493+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:16:19.395+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# Research"
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:16:19.395+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Report: India's Unified Payments Interface (UPI)\n\nIndia's Unified"
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:16:19.462+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Payments Interface (UPI) is an instant payment system and protocol developed by the National Payments Corporation of India (NPCI)"
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:16:19.543+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " that facilitates inter-bank peer-to-peer and person-to-merchant transactions [1]. It is operated by the NPC"
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:16:19.600+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "I [1], an initiative of the Reserve Bank of India (RBI) and the Indian Banks' Association [4],"
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:16:19.651+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " while being regulated by the Reserve Bank of India [1]. Regarding its growth and transaction statistics, the provided evidence contains no verified data."
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:16:19.720+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "\n\n## Key findings\n- UPI is an instant payment system and protocol developed by the National Payments Corporation of India (NPC"
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:16:19.802+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "I) [1].\n- The system runs as an open source application programming interface (API) on top of the Immediate"
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:16:19.866+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Payment Service and is regulated by the Reserve Bank of India [1].\n- Users can instantly transfer funds between bank accounts on"
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:16:19.908+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " mobile devices using a unique virtual payment address or UPI ID, authorizing payments with a secure UPI PIN [1][3].\n- The"
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:16:19.966+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " interface supports both push (pay) and pull (receive) transactions for QR codes, mobile numbers, over-the-counter payments,"
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:16:20.022+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " and recurring bills [2].\n- The NPCI operates retail payments and settlement systems in India as an initiative of the RBI and the"
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:16:20.091+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Indian Banks' Association [4].\n\n## What is India's UPI and how does it work?\nThe Unified Payments Interface is"
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:16:20.145+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " an Indian instant payment protocol launched on April 11, 2016 [1]. It operates as an open source"
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:16:20.200+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " application programming interface built on top of the Immediate Payment Service and is regulated by the Reserve Bank of India [1]. UPI allows mobile"
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:16:20.284+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " device users to securely transfer money between two bank accounts by using a unique virtual payment address or UPI ID, which removes the need to enter detailed bank"
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:16:20.339+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " account information for every transaction [1]. The platform supports both push (pay) and pull (receive) transactions, enabling"
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:16:20.400+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " users to request or send money via mobile numbers, messages, barcodes or QR codes, as well as handle recurring payments like"
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:16:20.463+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " utility bills, school fees, and subscriptions [2]. To finalize a transaction, the account holder must authorize it by entering a secure six-"
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:16:20.520+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "digit UPI PIN, which allows the UPI server to verify and process the transfer [3].\n\n## Who operates and manages UPI?\nThe"
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:16:20.577+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Unified Payments Interface was developed and is owned by the National Payments Corporation of India (NPCI) [1]. The NPCI functions"
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:16:20.646+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " as an Indian public sector company that operates retail payments and settlement systems across the country [4]. The organization itself was established as"
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:16:20.702+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " an initiative by the Reserve Bank of India and the Indian Banks' Association under the provisions of the Payment and Settlement Systems Act, 2"
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:16:20.758+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "007, to build a robust payment and settlement infrastructure [4].\n\n## Gaps and caveats\nThe provided evidence contains"
+   }
+  },
+  {
+   "seq": 95,
+   "ts": "2026-11-30T11:16:20.818+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " no verified data or statistics regarding the latest transaction volume and value statistics for India's UPI as of 2026"
+   }
+  },
+  {
+   "seq": 96,
+   "ts": "2026-11-30T11:16:20.904+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", meaning the growth scale of the system cannot be established from the sources."
+   }
+  },
+  {
+   "seq": 97,
+   "ts": "2026-11-30T11:16:20.916+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1083,
+    "completion_tokens": 630,
+    "llm_calls": 1,
+    "cost_usd": 0.0019
+   }
+  },
+  {
+   "seq": 98,
+   "ts": "2026-11-30T11:16:20.916+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.882,
+    "dropped_citations": 0,
+    "sources": 4
+   }
+  }
+ ]
+}

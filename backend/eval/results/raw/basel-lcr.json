@@ -1,0 +1,2242 @@
+{
+ "question": "What is the Basel III Liquidity Coverage Ratio and how is it calculated?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is the definition and core objective of the Basel III Liquidity Coverage Ratio (LCR)?",
+   "rationale": "To understand the fundamental purpose of the LCR and its role in banking regulation."
+  },
+  {
+   "id": "q2",
+   "question": "How is the Basel III Liquidity Coverage Ratio mathematically calculated, including the numerator and denominator?",
+   "rationale": "To provide the exact formula and components used to determine the LCR."
+  },
+  {
+   "id": "q3",
+   "question": "What constitutes High-Quality Liquid Assets (HQLA) in the numerator of the Basel III LCR calculation?",
+   "rationale": "To detail the specific categories and haircuts applied to liquid assets held by banks."
+  },
+  {
+   "id": "q4",
+   "question": "How are total net cash outflows calculated over the 30-day stress period in the Basel III LCR denominator?",
+   "rationale": "To explain how expected cash outflows and inflows are measured under stressed conditions."
+  }
+ ],
+ "sources": {
+  "s_55cc3024b0": {
+   "id": "s_55cc3024b0",
+   "url": "https://data.ecb.europa.eu/methodology/what-liquidity-coverage-ratio",
+   "title": "What is the liquidity coverage ratio?",
+   "domain": "data.ecb.europa.eu",
+   "snippet": "The liquidity coverage ratio (LCR) is a regulatory liquidity requirement that measures a bank\u2019s short-term liquidity position in terms of its stock of high-quality liquid assets (HQLA).",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_9756c38e86": {
+   "id": "s_9756c38e86",
+   "url": "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/focus/2023/html/ecb.mpbu202312_focus02.en.html",
+   "title": "Objectives and limitations of the liquidity coverage ratio",
+   "domain": "ecb.europa.eu",
+   "snippet": "The BCBS established the LCR standard in 2013. The LCR aims to ensure that banks maintain a liquidity buffer on their balance sheets which can be liquidated quickly during a period of liquidity stress. [1]",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_810ebcd002": {
+   "id": "s_810ebcd002",
+   "url": "https://www.investopedia.com/terms/l/liquidity-coverage-ratio.asp",
+   "title": "Liquidity Coverage Ratio: Definition and How To Calculate",
+   "domain": "investopedia.com",
+   "snippet": "Sep 7, 2026 \u00b7 Mandated by the Basel Accords, the liquidity coverage ratio is the amount of liquid assets that financial institutions must have on hand to ensure they can meet their short-term obligations...",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_0d05b3d498": {
+   "id": "s_0d05b3d498",
+   "url": "https://www.occ.gov/topics/supervision-and-examination/capital-markets/balance-sheet-management/liquidity/Basel-III-LCR-Formulas.pdf",
+   "title": "Liquidity Coverage Ratio (LCR) HQLA Amount (Numerator)",
+   "domain": "occ.gov",
+   "snippet": "Level 2A liquid asset amount = .85 * Level 2A liquid assets that are eligible HQLA; Level 2B liquid asset amount = .50 * Level 2B liquid assets that are eligible HQLA;",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain"
+   ],
+   "fetched": false
+  },
+  "s_83b3b9701e": {
+   "id": "s_83b3b9701e",
+   "url": "https://www.bis.org/committees/bcbs/basel-framework/LCR/standard.pdf",
+   "title": "Basel Framework - Bank for International Settlements",
+   "domain": "bis.org",
+   "snippet": "This chapter explains how to calculate the Liquidity Coverage Ratio, the minimum requirement and banks' reporting obligations. Updated to include the FAQs on climate-related financial risks published on 8 December 2022.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_aec12ca79b": {
+   "id": "s_aec12ca79b",
+   "url": "https://www.bis.org/publications/201301-standards-basel-iii-liquidity-coverage-ratio-and-liquidity-risk-monitoring-tools.pdf",
+   "title": "Basel III: The Liquidity Coverage Ratio and liquidity risk ...",
+   "domain": "bis.org",
+   "snippet": "The LCR builds on traditional liquidity \u201ccoverage ratio\u201d methodologies used internally by banks to assess exposure to contingent liquidity events. The total net cash outflows for the scenario are to be calculated for 30 calendar days into the future.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_eb7dadf323": {
+   "id": "s_eb7dadf323",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-249/subpart-C",
+   "title": "12 CFR Part 249 Subpart C -- High-Quality Liquid Assets",
+   "domain": "ecfr.gov",
+   "snippet": "\u00a7 249.20 High-quality liquid asset criteria. (a) Level 1 liquid assets. An asset is a level 1 liquid asset if it is one of the following types of assets: (1) Reserve Bank balances; (2) Foreign withdrawable reserves;",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain"
+   ],
+   "fetched": true
+  },
+  "s_300d90e0c8": {
+   "id": "s_300d90e0c8",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-249/subpart-C/section-249.22",
+   "title": "12 CFR 249.22 -- Requirements for eligible high-quality liquid assets.",
+   "domain": "ecfr.gov",
+   "snippet": "With respect to each asset that is eligible for inclusion in a Board-regulated institution's HQLA amount, a Board-regulated institution must meet all of the following operational requirements: (1) The Board-regulated institution must demonstrate the operational capability to monetize the HQLA by:",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain"
+   ],
+   "fetched": true
+  },
+  "s_da171e0513": {
+   "id": "s_da171e0513",
+   "url": "https://www.bis.org/committees/bcbs/basel-framework/81471/chapter.pdf",
+   "title": "Basel Framework - Bank for International Settlements",
+   "domain": "bis.org",
+   "snippet": "The term total net cash outflows1 is defined as the total expected cash outflows minus total expected cash inflows in the specified stress scenario for the subsequent 30 calendar days.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_480487a853": {
+   "id": "s_480487a853",
+   "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/lcr",
+   "title": "Basel Committee on Banking Supervision",
+   "domain": "bis.org",
+   "snippet": "This chapter explains how to calculate the Liquidity Coverage Ratio, the minimum requirement and banks' reporting obligations. This chapter defines the qualifying criteria for high-quality liquid assets.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_2ace9b760b": {
+   "id": "s_2ace9b760b",
+   "url": "https://www.sif.admin.ch/dam/en/sd-web/FU6Qg9JBftzv/lcr40.pdf",
+   "title": "LCR40 Cash inflows and outflows - sif.admin.ch",
+   "domain": "sif.admin.ch",
+   "snippet": "Definition of total net cash outflows 40.1 The term total net cash outflows1 is defined as the total expected cash outflows minus total expected cash inflows in the specified stress scenario for the subsequent 30 calendar days. Total expected cash outflows are calculated by multiplying the outstandi",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_298fc65681": {
+   "id": "s_298fc65681",
+   "url": "https://www.bis.org/publications/201301-standards-basel-iii-liquidity-coverage-ratio-and-liquidity-risk-monitoring-tools",
+   "title": "Basel III: The Liquidity Coverage Ratio and liquidity risk monitoring tools",
+   "domain": "bis.org",
+   "snippet": "Jan 7, 2013 \u00b7 The Basel Committee issued the full text of the revised Liquidity Coverage Ratio (LCR) following endorsement on 6 January 2013 by its governing body - the Group of Central Bank Governors and Heads of Supervision (GHOS).",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_bc73cbe557": {
+   "id": "s_bc73cbe557",
+   "url": "https://www.bis.org/publications/fsi-summary-liquidity-coverage-ratio-lcr-executive-summary.pdf",
+   "title": "Liquidity Coverage Ratio - Executive Summary",
+   "domain": "bis.org",
+   "snippet": "Liquidity Coverage Ratio (LCR) \u2013 Executive Summary A failure to adequately monitor and control liquidity risk led a number of financial firms into difficulty in 2007, and the years that followed, and was a major cause of the Great Financial Crisis. To improve internationally active banks' short-term",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_cabb3ee6c7": {
+   "id": "s_cabb3ee6c7",
+   "url": "https://www.bis.org/committees/bcbs/basel-framework/81476/chapter.pdf",
+   "title": "Basel Framework - Bank for International Settlements",
+   "domain": "bis.org",
+   "snippet": "In order to qualify as HQLA, assets should be liquid in markets during a time of stress and, ideally, be central bank eligible. The following paragraphs set out the characteristics that such assets should generally possess and the operational requirements that they should satisfy.1",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_94375988db": {
+   "id": "s_94375988db",
+   "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/lcr/30/inforce/2019-12-15/published/2019-12-15",
+   "title": "High-quality liquid assets",
+   "domain": "bis.org",
+   "snippet": "Dec 15, 2019 \u00b7 The numerator of the Liquidity Coverage Ratio (LCR) is the \u201cstock of high-quality liquid assets (HQLA)\u201d. Under the standard, banks must hold a stock of unencumbered HQLA to cover the total net cash outflows (as defined in LCR40) over a 30-day period under the stress scenario prescribe",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_3e4c4cf558": {
+   "id": "s_3e4c4cf558",
+   "url": "https://data.bloomberglp.com/professional/sites/10/High-Quality-Liquid-Assets-Fact-Sheet.pdf",
+   "title": "The HQLA solution helps monitor bank liquidity requirements ...",
+   "domain": "data.bloomberglp.com",
+   "snippet": "Under Basel III, banks are required to demonstrate daily that their LCR ratio \u2013 HQLA divided by total net cash outflows over a specified 30-day stress period \u2013 is always greater than 100%.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_dd92d2797e": {
+   "id": "s_dd92d2797e",
+   "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/lcr/40/inforce/2019-12-15/published/2023-03-30",
+   "title": "Cash inflows and outflows",
+   "domain": "bis.org",
+   "snippet": "Dec 15, 2019 \u00b7 This chapter defines the denominator of the Liquidity Coverage Ratio: net cash outflows in the specified stress scenario for the subsequent 30 calendar days.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_2af87378cc": {
+   "id": "s_2af87378cc",
+   "url": "https://www.bis.org/committees/bcbs/basel-framework/81478/chapter.pdf",
+   "title": "Basel Framework - Bank for International Settlements",
+   "domain": "bis.org",
+   "snippet": "The term total net cash outflows1 is defined as the total expected cash outflows minus total expected cash inflows in the specified stress scenario for the subsequent 30 calendar days.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_8ae4a09b20": {
+   "id": "s_8ae4a09b20",
+   "url": "https://docs.oracle.com/en/industries/financial-services/ofs-analytical-applications/liquidity-risk-application-pack/8.0.8.0.0/lrsug_eu/calculation-net-cash-outflows.html",
+   "title": "Liquidity Risk Regulatory Calculations for European Banking Authority User Guide",
+   "domain": "docs.oracle.com",
+   "snippet": "The total net cash outflows are defined as the total expected cash outflows minus total expected cash inflows for the LCR horizon, that is, subsequent 30 calendar days.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "The liquidity coverage ratio (LCR) is a regulatory requirement that measures a bank's short-term liquidity position using its stock of high-quality liquid assets (HQLA).",
+   "quote": "The liquidity coverage ratio (LCR) is a regulatory liquidity requirement that measures a bank\u2019s short-term liquidity position in terms of its stock of high-quality liquid assets (HQLA).",
+   "source_id": "s_55cc3024b0",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote is virtually identical to the claim, stating the LCR is a regulatory requirement measuring short-term liquidity using HQLA."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "The core objective of the LCR is to ensure that banks maintain a sufficient liquidity buffer of easily convertible assets to survive a 30-calendar-day period of significant stress.",
+   "quote": "The LCR aims to ensure that banks maintain a liquidity buffer on their balance sheets which can be liquidated quickly during a period of liquidity stress.[1] In particular, the LCR is a forward-looking measure which requires banks to hold a sufficient stock of high-quality liquid assets (HQLA) that can be converted into cash easily and immediately to survive a period of significant liquidity stress lasting 30 calendar days:",
+   "source_id": "s_9756c38e86",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly supports that the LCR ensures banks hold a liquidity buffer to survive a 30-calendar-day period of significant stress using easily convertible assets."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "The LCR acts as a financial safety net and regulatory requirement ensuring banks have enough easily sellable assets to cover 30 days of withdrawals and obligations during market turmoil.",
+   "quote": "Mandated by the Basel Accords, the liquidity coverage ratio is the amount of liquid assets that financial institutions must have on hand to ensure they can meet their short-term obligations in the event of market turmoil.",
+   "source_id": "s_810ebcd002",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "While the quote supports that LCR is a regulatory requirement to meet short-term obligations during market turmoil, it does not specifically mention covering '30 days of withdrawals'."
+  },
+  {
+   "id": "q3.r1.1",
+   "subquestion_id": "q3",
+   "claim": "All assets included in the High-Quality Liquid Assets (HQLA) stock must be unencumbered, meaning they are free of legal, regulatory, contractual, or other restrictions preventing the bank from liquidating, selling, transferring, or assigning them.",
+   "quote": "All assets in the stock must be unencumbered. \u201cUnencumbered\u201d means free of legal, regulatory, contractual or other restrictions on the ability of the bank to liquidate, sell, transfer or assign the asset.",
+   "source_id": "s_94375988db",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that all assets must be unencumbered and defines unencumbered using the exact restrictions mentioned."
+  },
+  {
+   "id": "q3.r1.2",
+   "subquestion_id": "q3",
+   "claim": "Assets in the HQLA stock cannot be pledged to secure, collateralize, or credit-enhance transactions, nor can they be designated to cover operational costs like rents and salaries.",
+   "quote": "An asset in the stock must not be pledged (either explicitly or implicitly) to secure, collateralise or credit-enhance any transaction, nor be designated to cover operational costs (such as rents and salaries).",
+   "source_id": "s_94375988db",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the claim regarding assets not being pledged or designated to cover operational costs."
+  },
+  {
+   "id": "q3.r1.3",
+   "subquestion_id": "q3",
+   "claim": "Assets received in reverse repo and securities financing transactions that are held at the bank, not rehypothecated, and legally available can be part of HQLA.",
+   "quote": "Assets received in reverse repo and securities financing transactions that are held at the bank, have not been rehypothecated, and are legally and contractually available for the bank's use, can be considered as part of the stock of HQLA.",
+   "source_id": "s_94375988db",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches all the conditions specified in the claim for assets received in reverse repo and securities financing transactions."
+  },
+  {
+   "id": "q3.r1.4",
+   "subquestion_id": "q3",
+   "claim": "Qualifying HQLA assets pre-positioned, deposited, or pledged to a central bank or public sector entity without being used to generate liquidity may also be included in the stock.",
+   "quote": "In addition, assets which qualify for the stock of HQLA that have been pre-positioned or deposited with, or pledged to, the central bank or a public sector entity (PSE) but have not been used to generate liquidity may be included in the stock.",
+   "source_id": "s_94375988db",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote accurately reflects the claim regarding pre-positioned, deposited, or pledged qualifying HQLA assets."
+  },
+  {
+   "id": "q4.r1.1",
+   "subquestion_id": "q4",
+   "claim": "Total net cash outflows are calculated as total expected cash outflows minus total expected cash inflows for the 30-day horizon.",
+   "quote": "The total net cash outflows are defined as the total expected cash outflows minus total expected cash inflows for the LCR horizon, that is, subsequent 30 calendar days.",
+   "source_id": "s_8ae4a09b20",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote clearly defines total net cash outflows as expected outflows minus inflows for the 30 calendar day horizon."
+  },
+  {
+   "id": "q4.r1.2",
+   "subquestion_id": "q4",
+   "claim": "Total expected cash outflows are calculated by multiplying outstanding balances of liabilities and off-balance sheet commitments by their expected run-off or draw-down rates.",
+   "quote": "Total expected cash outflows are calculated by multiplying the outstanding balances of various categories or types of liabilities and off-balance sheet commitments by the rates at which they are expected to run off or be drawn down.",
+   "source_id": "s_8ae4a09b20",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the claim by explaining the calculation method using outstanding balances multiplied by run-off or draw-down rates."
+  },
+  {
+   "id": "q4.r1.3",
+   "subquestion_id": "q4",
+   "claim": "Total expected cash inflows are calculated by multiplying outstanding balances of contractual receivables by their expected inflow rates, subject to an aggregate cap of 75% of total expected cash outflows.",
+   "quote": "Total expected cash inflows are calculated by multiplying the outstanding balances of various categories of contractual receivables by the rates at which they are expected to flow in up to an aggregate cap of 75% of total expected cash outflows.",
+   "source_id": "s_8ae4a09b20",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim regarding the calculation of inflows and the 75% aggregate cap."
+  }
+ ],
+ "report": {
+  "markdown": "# Basel III Liquidity Coverage Ratio\n\nThe Basel III Liquidity Coverage Ratio (LCR) is a regulatory requirement that measures a bank's short-term liquidity position by ensuring it maintains a sufficient buffer of easily convertible assets to survive a 30-day period of significant stress [1][2]. The LCR acts as a financial safety net designed to cover short-term obligations, withdrawals, and market turmoil [3]. \n\n## Key findings\n- The LCR measures a bank's short-term liquidity position using a stock of high-quality liquid assets (HQLA) [1].\n- Its core objective is to ensure banks can survive a 30-calendar-day period of significant liquidity stress [2].\n- Assets included in the HQLA stock must be completely unencumbered and free from legal, regulatory, or contractual restrictions [4].\n- Total net cash outflows are calculated by subtracting total expected cash inflows from total expected cash outflows over a 30-day horizon [5].\n- Total expected cash inflows are subject to an aggregate cap of 75 percent of total expected cash outflows [5].\n\n## Definition and Core Objective of the LCR\nThe liquidity coverage ratio (LCR) is a regulatory requirement that measures a bank's short-term liquidity position through its stock of high-quality liquid assets (HQLA) [1]. Mandated by the Basel Accords, the core objective of the LCR is to ensure that financial institutions maintain a sufficient liquidity buffer of easily sellable assets on their balance sheets [2][3]. This allows them to quickly liquidate assets during a period of market turmoil or liquidity stress and meet their short-term obligations, withdrawals, and other commitments over a 30-calendar-day period [2][3].\n\n## Mathematical Calculation of the LCR\nThe provided evidence does not contain the specific mathematical formula or equation for calculating the final LCR ratio, though it provides details regarding its numerator (HQLA) and denominator components (net cash outflows) [4][5].\n\n## High-Quality Liquid Assets (HQLA) in the Numerator\nTo be included in the High-Quality Liquid Assets (HQLA) stock, all assets must be unencumbered, meaning they are free of any legal, regulatory, contractual, or other restrictions that prevent the bank from selling, transferring, assigning, or liquidating them [4]. Assets cannot be designated to cover operational costs like salaries and rents, nor can they be pledged to secure, collateralize, or credit-enhance any transaction [4]. However, qualifying assets that have been pre-positioned, deposited, or pledged to a central bank or public sector entity without being used to generate liquidity may be included [4]. Additionally, assets received through reverse repo and securities financing transactions can be considered part of HQLA if they are held at the bank, have not been rehypothecated, and are legally and contractually available for the bank's use [4].\n\n## Total Net Cash Outflows in the Denominator\nTotal net cash outflows are defined as total expected cash outflows minus total expected cash inflows for a subsequent 30-calendar-day horizon [5]. Total expected cash outflows are calculated by multiplying the outstanding balances of various liabilities and off-balance sheet commitments by the rates at which they are expected to run off or be drawn down [5]. Total expected cash inflows are calculated by multiplying the outstanding balances of contractual receivables by their expected inflow rates, which are subject to an aggregate cap of 75 percent of total expected cash outflows [5].\n\n## Gaps and caveats\nThe provided evidence lacks the explicit mathematical formula or ratio showing how the numerator and denominator are combined to produce the final LCR percentage. Furthermore, the evidence does not provide specific numerical run-off rates, inflow rates, or detailed asset categorization thresholds for HQLA.",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_55cc3024b0",
+    "url": "https://data.ecb.europa.eu/methodology/what-liquidity-coverage-ratio",
+    "title": "What is the liquidity coverage ratio?",
+    "domain": "data.ecb.europa.eu",
+    "credibility_label": "high",
+    "quotes": [
+     "The liquidity coverage ratio (LCR) is a regulatory liquidity requirement that measures a bank\u2019s short-term liquidity position in terms of its stock of high-quality liquid assets (HQLA)."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_9756c38e86",
+    "url": "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/focus/2023/html/ecb.mpbu202312_focus02.en.html",
+    "title": "Objectives and limitations of the liquidity coverage ratio",
+    "domain": "ecb.europa.eu",
+    "credibility_label": "high",
+    "quotes": [
+     "The LCR aims to ensure that banks maintain a liquidity buffer on their balance sheets which can be liquidated quickly during a period of liquidity stress.[1] In particular, the LCR is a forward-looking measure which requires banks to hold a sufficient stock of high-quality liquid assets (HQLA) that can be converted into cash easily and immediately to survive a period of significant liquidity stress lasting 30 calendar days:"
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_810ebcd002",
+    "url": "https://www.investopedia.com/terms/l/liquidity-coverage-ratio.asp",
+    "title": "Liquidity Coverage Ratio: Definition and How To Calculate",
+    "domain": "investopedia.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Mandated by the Basel Accords, the liquidity coverage ratio is the amount of liquid assets that financial institutions must have on hand to ensure they can meet their short-term obligations in the event of market turmoil."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_94375988db",
+    "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/lcr/30/inforce/2019-12-15/published/2019-12-15",
+    "title": "High-quality liquid assets",
+    "domain": "bis.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "All assets in the stock must be unencumbered. \u201cUnencumbered\u201d means free of legal, regulatory, contractual or other restrictions on the ability of the bank to liquidate, sell, transfer or assign the asset.",
+     "An asset in the stock must not be pledged (either explicitly or implicitly) to secure, collateralise or credit-enhance any transaction, nor be designated to cover operational costs (such as rents and salaries).",
+     "Assets received in reverse repo and securities financing transactions that are held at the bank, have not been rehypothecated, and are legally and contractually available for the bank's use, can be considered as part of the stock of HQLA.",
+     "In addition, assets which qualify for the stock of HQLA that have been pre-positioned or deposited with, or pledged to, the central bank or a public sector entity (PSE) but have not been used to generate liquidity may be included in the stock."
+    ]
+   },
+   {
+    "n": 5,
+    "source_id": "s_8ae4a09b20",
+    "url": "https://docs.oracle.com/en/industries/financial-services/ofs-analytical-applications/liquidity-risk-application-pack/8.0.8.0.0/lrsug_eu/calculation-net-cash-outflows.html",
+    "title": "Liquidity Risk Regulatory Calculations for European Banking Authority User Guide",
+    "domain": "docs.oracle.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "The total net cash outflows are defined as the total expected cash outflows minus total expected cash inflows for the LCR horizon, that is, subsequent 30 calendar days.",
+     "Total expected cash outflows are calculated by multiplying the outstanding balances of various categories or types of liabilities and off-balance sheet commitments by the rates at which they are expected to run off or be drawn down.",
+     "Total expected cash inflows are calculated by multiplying the outstanding balances of various categories of contractual receivables by the rates at which they are expected to flow in up to an aggregate cap of 75% of total expected cash outflows."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.9,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 10816,
+  "completion_tokens": 2951,
+  "llm_calls": 11,
+  "cost_usd": 0.010622
+ },
+ "tool_calls": 27,
+ "notes": [
+  "q2: no readable pages for query 'How is the Basel III Liquidity Coverage Ratio mathematically calculated, including the numerator and denominator?'",
+  "re-research skipped: token/tool budget reached"
+ ],
+ "latency_s": 74.28,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:21:38.598+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:21:39.793+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 281,
+    "completion_tokens": 269,
+    "llm_calls": 1,
+    "cost_usd": 0.000757
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:21:39.793+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 4
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:21:39.798+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is the definition and core objective of the Basel III Liquidity Coverage Ratio (LCR)?",
+      "rationale": "To understand the fundamental purpose of the LCR and its role in banking regulation."
+     },
+     {
+      "id": "q2",
+      "question": "How is the Basel III Liquidity Coverage Ratio mathematically calculated, including the numerator and denominator?",
+      "rationale": "To provide the exact formula and components used to determine the LCR."
+     },
+     {
+      "id": "q3",
+      "question": "What constitutes High-Quality Liquid Assets (HQLA) in the numerator of the Basel III LCR calculation?",
+      "rationale": "To detail the specific categories and haircuts applied to liquid assets held by banks."
+     },
+     {
+      "id": "q4",
+      "question": "How are total net cash outflows calculated over the 30-day stress period in the Basel III LCR denominator?",
+      "rationale": "To explain how expected cash outflows and inflows are measured under stressed conditions."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:21:39.802+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is the definition and core objective of the Basel III Liquidity Coverage Ratio (LCR)?",
+     "rationale": "To understand the fundamental purpose of the LCR and its role in banking regulation."
+    },
+    "query": "What is the definition and core objective of the Basel III Liquidity Coverage Ratio (LCR)?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:21:39.802+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "How is the Basel III Liquidity Coverage Ratio mathematically calculated, including the numerator and denominator?",
+     "rationale": "To provide the exact formula and components used to determine the LCR."
+    },
+    "query": "How is the Basel III Liquidity Coverage Ratio mathematically calculated, including the numerator and denominator?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:21:39.802+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What constitutes High-Quality Liquid Assets (HQLA) in the numerator of the Basel III LCR calculation?",
+     "rationale": "To detail the specific categories and haircuts applied to liquid assets held by banks."
+    },
+    "query": "What constitutes High-Quality Liquid Assets (HQLA) in the numerator of the Basel III LCR calculation?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:21:39.802+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "How are total net cash outflows calculated over the 30-day stress period in the Basel III LCR denominator?",
+     "rationale": "To explain how expected cash outflows and inflows are measured under stressed conditions."
+    },
+    "query": "How are total net cash outflows calculated over the 30-day stress period in the Basel III LCR denominator?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:21:50.101+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is the definition and core objective of the Basel III Liquidity Coverage Ratio (LCR)?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:21:51.776+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://data.ecb.europa.eu/methodology/what-liquidity-coverage-ratio",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:21:51.776+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_55cc3024b0",
+     "url": "https://data.ecb.europa.eu/methodology/what-liquidity-coverage-ratio",
+     "title": "What is the liquidity coverage ratio?",
+     "domain": "data.ecb.europa.eu",
+     "snippet": "The liquidity coverage ratio (LCR) is a regulatory liquidity requirement that measures a bank\u2019s short-term liquidity position in terms of its stock of high-quality liquid assets (HQLA).",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:21:51.776+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/focus/2023/html/ecb.mpbu202312_focus02.en.html",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:21:51.776+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_9756c38e86",
+     "url": "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/focus/2023/html/ecb.mpbu202312_focus02.en.html",
+     "title": "Objectives and limitations of the liquidity coverage ratio",
+     "domain": "ecb.europa.eu",
+     "snippet": "The BCBS established the LCR standard in 2013. The LCR aims to ensure that banks maintain a liquidity buffer on their balance sheets which can be liquidated quickly during a period of liquidity stress. [1]",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:21:51.776+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.investopedia.com/terms/l/liquidity-coverage-ratio.asp",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:21:51.776+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_810ebcd002",
+     "url": "https://www.investopedia.com/terms/l/liquidity-coverage-ratio.asp",
+     "title": "Liquidity Coverage Ratio: Definition and How To Calculate",
+     "domain": "investopedia.com",
+     "snippet": "Sep 7, 2026 \u00b7 Mandated by the Basel Accords, the liquidity coverage ratio is the amount of liquid assets that financial institutions must have on hand to ensure they can meet their short-term obligations...",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:21:52.839+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "How is the Basel III Liquidity Coverage Ratio mathematically calculated, including the numerator and denominator?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:21:53.663+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What constitutes High-Quality Liquid Assets (HQLA) in the numerator of the Basel III LCR calculation?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:21:53.845+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "The liquidity coverage ratio (LCR) is a regulatory requirement that measures a bank's short-term liquidity position using its stock of high-quality liquid assets (HQLA).",
+     "quote": "The liquidity coverage ratio (LCR) is a regulatory liquidity requirement that measures a bank\u2019s short-term liquidity position in terms of its stock of high-quality liquid assets (HQLA).",
+     "source_id": "s_55cc3024b0",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:21:53.845+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "The core objective of the LCR is to ensure that banks maintain a sufficient liquidity buffer of easily convertible assets to survive a 30-calendar-day period of significant stress.",
+     "quote": "The LCR aims to ensure that banks maintain a liquidity buffer on their balance sheets which can be liquidated quickly during a period of liquidity stress.[1] In particular, the LCR is a forward-looking measure which requires banks to hold a sufficient stock of high-quality liquid assets (HQLA) that can be converted into cash easily and immediately to survive a period of significant liquidity stress lasting 30 calendar days:",
+     "source_id": "s_9756c38e86",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:21:53.845+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "The LCR acts as a financial safety net and regulatory requirement ensuring banks have enough easily sellable assets to cover 30 days of withdrawals and obligations during market turmoil.",
+     "quote": "Mandated by the Basel Accords, the liquidity coverage ratio is the amount of liquid assets that financial institutions must have on hand to ensure they can meet their short-term obligations in the event of market turmoil.",
+     "source_id": "s_810ebcd002",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:21:53.845+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 3516,
+    "completion_tokens": 402,
+    "llm_calls": 1,
+    "cost_usd": 0.00206
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:21:53.845+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 14.04
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:21:55.420+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "How are total net cash outflows calculated over the 30-day stress period in the Basel III LCR denominator?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:21:55.811+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.occ.gov/topics/supervision-and-examination/capital-markets/balance-sheet-management/liquidity/Basel-III-LCR-Formulas.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:21:55.811+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_0d05b3d498",
+     "url": "https://www.occ.gov/topics/supervision-and-examination/capital-markets/balance-sheet-management/liquidity/Basel-III-LCR-Formulas.pdf",
+     "title": "Liquidity Coverage Ratio (LCR) HQLA Amount (Numerator)",
+     "domain": "occ.gov",
+     "snippet": "HQLA Amount (Numerator) HQLA amount = Level 1 liquid asset amount + Level 2A liquid asset amount + Level 2B liquid asset amount \u2013 max (Unadjusted excess HQLA amount ; Adjusted excess HQLA amount),",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:21:55.811+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.bis.org/committees/bcbs/basel-framework/LCR/standard.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:21:55.811+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_83b3b9701e",
+     "url": "https://www.bis.org/committees/bcbs/basel-framework/LCR/standard.pdf",
+     "title": "Basel Framework - Bank for International Settlements",
+     "domain": "bis.org",
+     "snippet": "This chapter explains how to calculate the Liquidity Coverage Ratio, the minimum requirement and banks' reporting obligations. Updated to include the FAQs on climate-related financial risks published on 8 December 2022.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:21:55.811+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.bis.org/publications/201301-standards-basel-iii-liquidity-coverage-ratio-and-liquidity-risk-monitoring-tools.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:21:55.811+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_aec12ca79b",
+     "url": "https://www.bis.org/publications/201301-standards-basel-iii-liquidity-coverage-ratio-and-liquidity-risk-monitoring-tools.pdf",
+     "title": "Basel III: The Liquidity Coverage Ratio and liquidity risk ...",
+     "domain": "bis.org",
+     "snippet": "The LCR builds on traditional liquidity \u201ccoverage ratio\u201d methodologies used internally by banks to assess exposure to contingent liquidity events. The total net cash outflows for the scenario are to be calculated for 30 calendar days into the future.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:21:55.811+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 16.01
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:21:55.904+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.occ.gov/topics/supervision-and-examination/capital-markets/balance-sheet-management/liquidity/Basel-III-LCR-Formulas.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:21:55.904+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_0d05b3d498",
+     "url": "https://www.occ.gov/topics/supervision-and-examination/capital-markets/balance-sheet-management/liquidity/Basel-III-LCR-Formulas.pdf",
+     "title": "Liquidity Coverage Ratio (LCR) HQLA Amount (Numerator)",
+     "domain": "occ.gov",
+     "snippet": "Level 2A liquid asset amount = .85 * Level 2A liquid assets that are eligible HQLA; Level 2B liquid asset amount = .50 * Level 2B liquid assets that are eligible HQLA;",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:21:55.904+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-249/subpart-C",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:21:55.904+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_eb7dadf323",
+     "url": "https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-249/subpart-C",
+     "title": "12 CFR Part 249 Subpart C -- High-Quality Liquid Assets",
+     "domain": "ecfr.gov",
+     "snippet": "\u00a7 249.20 High-quality liquid asset criteria. (a) Level 1 liquid assets. An asset is a level 1 liquid asset if it is one of the following types of assets: (1) Reserve Bank balances; (2) Foreign withdrawable reserves;",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:21:55.904+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-249/subpart-C/section-249.22",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:21:55.904+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_300d90e0c8",
+     "url": "https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-249/subpart-C/section-249.22",
+     "title": "12 CFR 249.22 -- Requirements for eligible high-quality liquid assets.",
+     "domain": "ecfr.gov",
+     "snippet": "With respect to each asset that is eligible for inclusion in a Board-regulated institution's HQLA amount, a Board-regulated institution must meet all of the following operational requirements: (1) The Board-regulated institution must demonstrate the operational capability to monetize the HQLA by:",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:21:59.303+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 669,
+    "completion_tokens": 4,
+    "llm_calls": 1,
+    "cost_usd": 0.000211
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:21:59.303+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 19.5
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:22:00.284+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.bis.org/committees/bcbs/basel-framework/81471/chapter.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:22:00.284+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_da171e0513",
+     "url": "https://www.bis.org/committees/bcbs/basel-framework/81471/chapter.pdf",
+     "title": "Basel Framework - Bank for International Settlements",
+     "domain": "bis.org",
+     "snippet": "The term total net cash outflows1 is defined as the total expected cash outflows minus total expected cash inflows in the specified stress scenario for the subsequent 30 calendar days.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:22:00.284+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/lcr",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:22:00.284+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_480487a853",
+     "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/lcr",
+     "title": "Basel Committee on Banking Supervision",
+     "domain": "bis.org",
+     "snippet": "This chapter explains how to calculate the Liquidity Coverage Ratio, the minimum requirement and banks' reporting obligations. This chapter defines the qualifying criteria for high-quality liquid assets.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:22:00.284+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.sif.admin.ch/dam/en/sd-web/FU6Qg9JBftzv/lcr40.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:22:00.284+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_2ace9b760b",
+     "url": "https://www.sif.admin.ch/dam/en/sd-web/FU6Qg9JBftzv/lcr40.pdf",
+     "title": "LCR40 Cash inflows and outflows - sif.admin.ch",
+     "domain": "sif.admin.ch",
+     "snippet": "Definition of total net cash outflows 40.1 The term total net cash outflows1 is defined as the total expected cash outflows minus total expected cash inflows in the specified stress scenario for the subsequent 30 calendar days. Total expected cash outflows are calculated by multiplying the outstandi",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:22:07.529+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 460,
+    "completion_tokens": 9,
+    "llm_calls": 1,
+    "cost_usd": 0.00016
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:22:07.529+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 27.73
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:22:07.532+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:22:10.929+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote is virtually identical to the claim, stating the LCR is a regulatory requirement measuring short-term liquidity using HQLA."
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:22:10.929+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly supports that the LCR ensures banks hold a liquidity buffer to survive a 30-calendar-day period of significant stress using easily convertible assets."
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:22:10.929+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "partial",
+    "verdict_reason": "While the quote supports that LCR is a regulatory requirement to meet short-term obligations during market turmoil, it does not specifically mention covering '30 days of withdrawals'."
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:22:18.367+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 896,
+    "completion_tokens": 293,
+    "llm_calls": 2,
+    "cost_usd": 0.001002
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:22:18.367+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 2,
+    "partial": 1,
+    "unsupported": 0,
+    "requeries": [
+     "Basel III Liquidity Coverage Ratio formula numerator denominator BIS official document",
+     "Basel III framework High-Quality Liquid Assets HQLA classification criteria",
+     "Basel III LCR total net cash outflows calculation methodology 30-day stress scenario"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:22:18.371+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "How is the Basel III Liquidity Coverage Ratio mathematically calculated, including the numerator and denominator?",
+     "rationale": "To provide the exact formula and components used to determine the LCR."
+    },
+    "query": "Basel III Liquidity Coverage Ratio formula numerator denominator BIS official document",
+    "round": 1
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:22:18.371+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What constitutes High-Quality Liquid Assets (HQLA) in the numerator of the Basel III LCR calculation?",
+     "rationale": "To detail the specific categories and haircuts applied to liquid assets held by banks."
+    },
+    "query": "Basel III framework High-Quality Liquid Assets HQLA classification criteria",
+    "round": 1
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:22:18.371+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "How are total net cash outflows calculated over the 30-day stress period in the Basel III LCR denominator?",
+     "rationale": "To explain how expected cash outflows and inflows are measured under stressed conditions."
+    },
+    "query": "Basel III LCR total net cash outflows calculation methodology 30-day stress scenario",
+    "round": 1
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:22:21.246+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "Basel III framework High-Quality Liquid Assets HQLA classification criteria",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:22:21.928+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "Basel III Liquidity Coverage Ratio formula numerator denominator BIS official document",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:22:22.847+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.bis.org/publications/201301-standards-basel-iii-liquidity-coverage-ratio-and-liquidity-risk-monitoring-tools",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:22:22.848+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_298fc65681",
+     "url": "https://www.bis.org/publications/201301-standards-basel-iii-liquidity-coverage-ratio-and-liquidity-risk-monitoring-tools",
+     "title": "Basel III: The Liquidity Coverage Ratio and liquidity risk monitoring tools",
+     "domain": "bis.org",
+     "snippet": "Jan 7, 2013 \u00b7 The Basel Committee issued the full text of the revised Liquidity Coverage Ratio (LCR) following endorsement on 6 January 2013 by its governing body - the Group of Central Bank Governors and Heads of Supervision (GHOS).",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:22:22.848+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.bis.org/publications/fsi-summary-liquidity-coverage-ratio-lcr-executive-summary.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:22:22.848+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_bc73cbe557",
+     "url": "https://www.bis.org/publications/fsi-summary-liquidity-coverage-ratio-lcr-executive-summary.pdf",
+     "title": "Liquidity Coverage Ratio - Executive Summary",
+     "domain": "bis.org",
+     "snippet": "Liquidity Coverage Ratio (LCR) \u2013 Executive Summary A failure to adequately monitor and control liquidity risk led a number of financial firms into difficulty in 2007, and the years that followed, and was a major cause of the Great Financial Crisis. To improve internationally active banks' short-term",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:22:24.120+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 830,
+    "completion_tokens": 5,
+    "llm_calls": 1,
+    "cost_usd": 0.000261
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:22:24.120+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 0,
+    "sources": 2,
+    "seconds": 5.75
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:22:24.471+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.bis.org/committees/bcbs/basel-framework/81476/chapter.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:22:24.471+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_cabb3ee6c7",
+     "url": "https://www.bis.org/committees/bcbs/basel-framework/81476/chapter.pdf",
+     "title": "Basel Framework - Bank for International Settlements",
+     "domain": "bis.org",
+     "snippet": "In order to qualify as HQLA, assets should be liquid in markets during a time of stress and, ideally, be central bank eligible. The following paragraphs set out the characteristics that such assets should generally possess and the operational requirements that they should satisfy.1",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:22:24.471+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/lcr/30/inforce/2019-12-15/published/2019-12-15",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:22:24.471+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_94375988db",
+     "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/lcr/30/inforce/2019-12-15/published/2019-12-15",
+     "title": "High-quality liquid assets",
+     "domain": "bis.org",
+     "snippet": "Dec 15, 2019 \u00b7 The numerator of the Liquidity Coverage Ratio (LCR) is the \u201cstock of high-quality liquid assets (HQLA)\u201d. Under the standard, banks must hold a stock of unencumbered HQLA to cover the total net cash outflows (as defined in LCR40) over a 30-day period under the stress scenario prescribe",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:22:24.471+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://data.bloomberglp.com/professional/sites/10/High-Quality-Liquid-Assets-Fact-Sheet.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:22:24.471+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_3e4c4cf558",
+     "url": "https://data.bloomberglp.com/professional/sites/10/High-Quality-Liquid-Assets-Fact-Sheet.pdf",
+     "title": "The HQLA solution helps monitor bank liquidity requirements ...",
+     "domain": "data.bloomberglp.com",
+     "snippet": "Under Basel III, banks are required to demonstrate daily that their LCR ratio \u2013 HQLA divided by total net cash outflows over a specified 30-day stress period \u2013 is always greater than 100%.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:22:26.587+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.1",
+     "subquestion_id": "q3",
+     "claim": "All assets included in the High-Quality Liquid Assets (HQLA) stock must be unencumbered, meaning they are free of legal, regulatory, contractual, or other restrictions preventing the bank from liquidating, selling, transferring, or assigning them.",
+     "quote": "All assets in the stock must be unencumbered. \u201cUnencumbered\u201d means free of legal, regulatory, contractual or other restrictions on the ability of the bank to liquidate, sell, transfer or assign the asset.",
+     "source_id": "s_94375988db",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:22:26.587+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.2",
+     "subquestion_id": "q3",
+     "claim": "Assets in the HQLA stock cannot be pledged to secure, collateralize, or credit-enhance transactions, nor can they be designated to cover operational costs like rents and salaries.",
+     "quote": "An asset in the stock must not be pledged (either explicitly or implicitly) to secure, collateralise or credit-enhance any transaction, nor be designated to cover operational costs (such as rents and salaries).",
+     "source_id": "s_94375988db",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:22:26.587+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.3",
+     "subquestion_id": "q3",
+     "claim": "Assets received in reverse repo and securities financing transactions that are held at the bank, not rehypothecated, and legally available can be part of HQLA.",
+     "quote": "Assets received in reverse repo and securities financing transactions that are held at the bank, have not been rehypothecated, and are legally and contractually available for the bank's use, can be considered as part of the stock of HQLA.",
+     "source_id": "s_94375988db",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:22:26.587+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.4",
+     "subquestion_id": "q3",
+     "claim": "Qualifying HQLA assets pre-positioned, deposited, or pledged to a central bank or public sector entity without being used to generate liquidity may also be included in the stock.",
+     "quote": "In addition, assets which qualify for the stock of HQLA that have been pre-positioned or deposited with, or pledged to, the central bank or a public sector entity (PSE) but have not been used to generate liquidity may be included in the stock.",
+     "source_id": "s_94375988db",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:22:26.587+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 594,
+    "completion_tokens": 510,
+    "llm_calls": 1,
+    "cost_usd": 0.001453
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:22:26.587+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 4,
+    "sources": 3,
+    "seconds": 8.22
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:22:36.590+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "Basel III LCR total net cash outflows calculation methodology 30-day stress scenario",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:22:41.524+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/lcr/40/inforce/2019-12-15/published/2023-03-30",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:22:41.524+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_dd92d2797e",
+     "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/lcr/40/inforce/2019-12-15/published/2023-03-30",
+     "title": "Cash inflows and outflows",
+     "domain": "bis.org",
+     "snippet": "Dec 15, 2019 \u00b7 This chapter defines the denominator of the Liquidity Coverage Ratio: net cash outflows in the specified stress scenario for the subsequent 30 calendar days.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:22:41.524+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.bis.org/committees/bcbs/basel-framework/81478/chapter.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:22:41.524+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_2af87378cc",
+     "url": "https://www.bis.org/committees/bcbs/basel-framework/81478/chapter.pdf",
+     "title": "Basel Framework - Bank for International Settlements",
+     "domain": "bis.org",
+     "snippet": "The term total net cash outflows1 is defined as the total expected cash outflows minus total expected cash inflows in the specified stress scenario for the subsequent 30 calendar days.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:22:41.524+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://docs.oracle.com/en/industries/financial-services/ofs-analytical-applications/liquidity-risk-application-pack/8.0.8.0.0/lrsug_eu/calculation-net-cash-outflows.html",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:22:41.524+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_8ae4a09b20",
+     "url": "https://docs.oracle.com/en/industries/financial-services/ofs-analytical-applications/liquidity-risk-application-pack/8.0.8.0.0/lrsug_eu/calculation-net-cash-outflows.html",
+     "title": "Liquidity Risk Regulatory Calculations for European Banking Authority User Guide",
+     "domain": "docs.oracle.com",
+     "snippet": "The total net cash outflows are defined as the total expected cash outflows minus total expected cash inflows for the LCR horizon, that is, subsequent 30 calendar days.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:22:43.360+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r1.1",
+     "subquestion_id": "q4",
+     "claim": "Total net cash outflows are calculated as total expected cash outflows minus total expected cash inflows for the 30-day horizon.",
+     "quote": "The total net cash outflows are defined as the total expected cash outflows minus total expected cash inflows for the LCR horizon, that is, subsequent 30 calendar days.",
+     "source_id": "s_8ae4a09b20",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:22:43.360+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r1.2",
+     "subquestion_id": "q4",
+     "claim": "Total expected cash outflows are calculated by multiplying outstanding balances of liabilities and off-balance sheet commitments by their expected run-off or draw-down rates.",
+     "quote": "Total expected cash outflows are calculated by multiplying the outstanding balances of various categories or types of liabilities and off-balance sheet commitments by the rates at which they are expected to run off or be drawn down.",
+     "source_id": "s_8ae4a09b20",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:22:43.360+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r1.3",
+     "subquestion_id": "q4",
+     "claim": "Total expected cash inflows are calculated by multiplying outstanding balances of contractual receivables by their expected inflow rates, subject to an aggregate cap of 75% of total expected cash outflows.",
+     "quote": "Total expected cash inflows are calculated by multiplying the outstanding balances of various categories of contractual receivables by the rates at which they are expected to flow in up to an aggregate cap of 75% of total expected cash outflows.",
+     "source_id": "s_8ae4a09b20",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:22:43.360+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 1074,
+    "completion_tokens": 334,
+    "llm_calls": 1,
+    "cost_usd": 0.001157
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:22:43.360+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 24.99
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:22:43.364+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 1
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:22:48.852+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that all assets must be unencumbered and defines unencumbered using the exact restrictions mentioned."
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:22:48.852+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the claim regarding assets not being pledged or designated to cover operational costs."
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:22:48.852+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches all the conditions specified in the claim for assets received in reverse repo and securities financing transactions."
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:22:48.852+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote accurately reflects the claim regarding pre-positioned, deposited, or pledged qualifying HQLA assets."
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:22:48.852+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r1.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote clearly defines total net cash outflows as expected outflows minus inflows for the 30 calendar day horizon."
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:22:48.852+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r1.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the claim by explaining the calculation method using outstanding balances multiplied by run-off or draw-down rates."
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:22:48.852+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r1.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim regarding the calculation of inflows and the 75% aggregate cap."
+   }
+  },
+  {
+   "seq": 95,
+   "ts": "2026-11-30T11:22:48.852+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1069,
+    "completion_tokens": 327,
+    "llm_calls": 1,
+    "cost_usd": 0.001138
+   }
+  },
+  {
+   "seq": 96,
+   "ts": "2026-11-30T11:22:48.852+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 2,
+    "supported": 9,
+    "partial": 1,
+    "unsupported": 0,
+    "requeries": [],
+    "notes": [
+     "re-research skipped: token/tool budget reached"
+    ]
+   }
+  },
+  {
+   "seq": 97,
+   "ts": "2026-11-30T11:22:48.857+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 98,
+   "ts": "2026-11-30T11:22:50.920+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# Basel"
+   }
+  },
+  {
+   "seq": 99,
+   "ts": "2026-11-30T11:22:50.920+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " III Liquidity Coverage Ratio\n\nThe Basel III Liquidity Coverage Ratio (LCR) is"
+   }
+  },
+  {
+   "seq": 100,
+   "ts": "2026-11-30T11:22:50.920+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " a regulatory requirement that measures a bank's short-term liquidity position by ensuring it maintains a sufficient buffer of easily convertible assets to survive"
+   }
+  },
+  {
+   "seq": 101,
+   "ts": "2026-11-30T11:22:50.933+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " a 30-day period of significant stress [1][2]. The LCR acts as a financial safety net"
+   }
+  },
+  {
+   "seq": 102,
+   "ts": "2026-11-30T11:22:51.021+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " designed to cover short-term obligations, withdrawals, and market turmoil [3]. \n\n## Key findings\n- The LCR measures"
+   }
+  },
+  {
+   "seq": 103,
+   "ts": "2026-11-30T11:22:51.099+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " a bank's short-term liquidity position using a stock of high-quality liquid assets (HQLA) ["
+   }
+  },
+  {
+   "seq": 104,
+   "ts": "2026-11-30T11:22:51.163+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "1].\n- Its core objective is to ensure banks can survive a 30-calendar-day period of significant"
+   }
+  },
+  {
+   "seq": 105,
+   "ts": "2026-11-30T11:22:51.227+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " liquidity stress [2].\n- Assets included in the HQLA stock must be completely unencumbered and free from legal, regulatory,"
+   }
+  },
+  {
+   "seq": 106,
+   "ts": "2026-11-30T11:22:51.288+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " or contractual restrictions [4].\n- Total net cash outflows are calculated by subtracting total expected cash inflows from total expected cash outflows over"
+   }
+  },
+  {
+   "seq": 107,
+   "ts": "2026-11-30T11:22:51.349+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " a 30-day horizon [5].\n- Total expected cash inflows are subject to an aggregate cap of "
+   }
+  },
+  {
+   "seq": 108,
+   "ts": "2026-11-30T11:22:51.397+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "75 percent of total expected cash outflows [5].\n\n## Definition and Core Objective of the LCR\nThe liquidity"
+   }
+  },
+  {
+   "seq": 109,
+   "ts": "2026-11-30T11:22:51.521+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " coverage ratio (LCR) is a regulatory requirement that measures a bank's short-term liquidity position through its stock of high-quality"
+   }
+  },
+  {
+   "seq": 110,
+   "ts": "2026-11-30T11:22:51.521+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " liquid assets (HQLA) [1]. Mandated by the Basel Accords, the core objective of the LCR is"
+   }
+  },
+  {
+   "seq": 111,
+   "ts": "2026-11-30T11:22:51.597+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " to ensure that financial institutions maintain a sufficient liquidity buffer of easily sellable assets on their balance sheets [2][3]. This allows them to"
+   }
+  },
+  {
+   "seq": 112,
+   "ts": "2026-11-30T11:22:51.658+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " quickly liquidate assets during a period of market turmoil or liquidity stress and meet their short-term obligations, withdrawals, and other"
+   }
+  },
+  {
+   "seq": 113,
+   "ts": "2026-11-30T11:22:51.829+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " commitments over a 30-calendar-day period [2][3].\n\n## Mathematical Calculation of the LCR\n"
+   }
+  },
+  {
+   "seq": 114,
+   "ts": "2026-11-30T11:22:51.829+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "The provided evidence does not contain the specific mathematical formula or equation for calculating the final LCR ratio, though it provides details"
+   }
+  },
+  {
+   "seq": 115,
+   "ts": "2026-11-30T11:22:51.930+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " regarding its numerator (HQLA) and denominator components (net cash outflows) [4][5].\n\n## High-"
+   }
+  },
+  {
+   "seq": 116,
+   "ts": "2026-11-30T11:22:51.930+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "Quality Liquid Assets (HQLA) in the Numerator\nTo be included in the High-Quality Liquid Assets (H"
+   }
+  },
+  {
+   "seq": 117,
+   "ts": "2026-11-30T11:22:52.031+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "QLA) stock, all assets must be unencumbered, meaning they are free of any legal, regulatory, contractual, or other"
+   }
+  },
+  {
+   "seq": 118,
+   "ts": "2026-11-30T11:22:52.036+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " restrictions that prevent the bank from selling, transferring, assigning, or liquidating them [4]. Assets cannot be designated to cover operational costs like"
+   }
+  },
+  {
+   "seq": 119,
+   "ts": "2026-11-30T11:22:52.136+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " salaries and rents, nor can they be pledged to secure, collateralize, or credit-enhance any transaction [4]. However,"
+   }
+  },
+  {
+   "seq": 120,
+   "ts": "2026-11-30T11:22:52.164+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " qualifying assets that have been pre-positioned, deposited, or pledged to a central bank or public sector entity without being used to generate liquidity may be"
+   }
+  },
+  {
+   "seq": 121,
+   "ts": "2026-11-30T11:22:52.341+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " included [4]. Additionally, assets received through reverse repo and securities financing transactions can be considered part of HQLA if they are held"
+   }
+  },
+  {
+   "seq": 122,
+   "ts": "2026-11-30T11:22:52.350+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " at the bank, have not been rehypothecated, and are legally and contractually available for the bank's use [4]."
+   }
+  },
+  {
+   "seq": 123,
+   "ts": "2026-11-30T11:22:52.442+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "\n\n## Total Net Cash Outflows in the Denominator\nTotal net cash outflows are defined as total expected cash outflows minus total"
+   }
+  },
+  {
+   "seq": 124,
+   "ts": "2026-11-30T11:22:52.500+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " expected cash inflows for a subsequent 30-calendar-day horizon [5]. Total expected cash outflows are calculated by multiplying the outstanding balances of"
+   }
+  },
+  {
+   "seq": 125,
+   "ts": "2026-11-30T11:22:52.575+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " various liabilities and off-balance sheet commitments by the rates at which they are expected to run off or be drawn down ["
+   }
+  },
+  {
+   "seq": 126,
+   "ts": "2026-11-30T11:22:52.643+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "5]. Total expected cash inflows are calculated by multiplying the outstanding balances of contractual receivables by their expected inflow rates, which are subject to an aggregate cap"
+   }
+  },
+  {
+   "seq": 127,
+   "ts": "2026-11-30T11:22:52.707+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of 75 percent of total expected cash outflows [5].\n\n## Gaps and caveats\nThe provided evidence lacks"
+   }
+  },
+  {
+   "seq": 128,
+   "ts": "2026-11-30T11:22:52.771+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the explicit mathematical formula or ratio showing how the numerator and denominator are combined to produce the final LCR percentage. Furthermore,"
+   }
+  },
+  {
+   "seq": 129,
+   "ts": "2026-11-30T11:22:52.841+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the evidence does not provide specific numerical run-off rates, inflow rates, or detailed asset categorization thresholds for HQLA."
+   }
+  },
+  {
+   "seq": 130,
+   "ts": "2026-11-30T11:22:52.867+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1427,
+    "completion_tokens": 798,
+    "llm_calls": 1,
+    "cost_usd": 0.002423
+   }
+  },
+  {
+   "seq": 131,
+   "ts": "2026-11-30T11:22:52.867+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.9,
+    "dropped_citations": 0,
+    "sources": 5
+   }
+  }
+ ]
+}

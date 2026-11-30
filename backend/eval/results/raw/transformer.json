@@ -1,0 +1,1597 @@
+{
+ "question": "What did the paper 'Attention Is All You Need' propose, and what results did it report?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is the core architecture and novel mechanism proposed in the paper 'Attention Is All You Need'?",
+   "rationale": "It identifies the fundamental architectural components and innovations introduced by the Transformer model."
+  },
+  {
+   "id": "q2",
+   "question": "What tasks and datasets were used to evaluate the Transformer model in 'Attention Is All You Need'?",
+   "rationale": "It clarifies the specific benchmarks and evaluation domains against which the model was tested."
+  },
+  {
+   "id": "q3",
+   "question": "What quantitative results and performance metrics did the authors report for the Transformer in 'Attention Is All You Need'?",
+   "rationale": "It captures the exact performance achievements, such as BLEU scores and training efficiency, reported in the paper."
+  }
+ ],
+ "sources": {
+  "s_32b9d4c781": {
+   "id": "s_32b9d4c781",
+   "url": "https://arxiv.org/abs/1706.03762",
+   "title": "Attention Is All You Need",
+   "domain": "arxiv.org",
+   "snippet": "Jun 12, 2017 \u00b7 We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data. Each attention head learns different linear projections of the Q, K, and V matrices. This allows the model to capture dif",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_dd93e90470": {
+   "id": "s_dd93e90470",
+   "url": "https://arxiv.org/pdf/1706.03762",
+   "title": "Attention Is All You Need",
+   "domain": "arxiv.org",
+   "snippet": "In this work, we presented the Transformer, the first sequence transduction model based entirely on attention, replacing the recurrent layers most commonly used in encoder-decoder architectures with multi-headed self-attention.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_8076a451f0": {
+   "id": "s_8076a451f0",
+   "url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+   "title": "Attention Is All You Need",
+   "domain": "en.wikipedia.org",
+   "snippet": "In the self-attention mechanism, queries (Q), keys (K), and values (V) are dynamically generated for each input sequence (typically limited by the size of the context window), allowing the model to focus on different parts of the input sequence at different steps.",
+   "credibility": 0.6,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "established reference site"
+   ],
+   "fetched": true
+  },
+  "s_05408dd2d0": {
+   "id": "s_05408dd2d0",
+   "url": "https://nlp.seas.harvard.edu/annotated-transformer/",
+   "title": "The Annotated Transformer",
+   "domain": "nlp.seas.harvard.edu",
+   "snippet": "Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain"
+   ],
+   "fetched": false
+  },
+  "s_ca1074faa7": {
+   "id": "s_ca1074faa7",
+   "url": "https://arxiv.org/abs/1706.03762v4",
+   "title": "Attention Is All You Need",
+   "domain": "arxiv.org",
+   "snippet": "Jun 12, 2017 \u00b7 On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.0 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. On both WMT 2014 English-to-German",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_da23e409c4": {
+   "id": "s_da23e409c4",
+   "url": "https://arxiv.org/pdf/1706.03762v2",
+   "title": "Attention Is All You Need - arXiv.org",
+   "domain": "arxiv.org",
+   "snippet": "On both WMT 2014 English-to-German and WMT 2014 English-to-French translation tasks, we achieve a new state of the art. In the former task our best model outperforms even all previously reported ensembles.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_ad94998147": {
+   "id": "s_ad94998147",
+   "url": "https://www.cse.iitm.ac.in/~miteshk/CS7016/WordEmbeddings/transformers.pdf",
+   "title": "Attention Is All You Need - Indian Institute of Technology Madras",
+   "domain": "cse.iitm.ac.in",
+   "snippet": "On both WMT 2014 English-to-German and WMT 2014 English-to-French translation tasks, we achieve a new state of the art. In the former task our best model outperforms even all previously reported ensembles.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain"
+   ],
+   "fetched": false
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "The paper proposed a new network architecture called the Transformer, which is based solely on attention mechanisms and dispenses with recurrence and convolutions entirely.",
+   "quote": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+   "source_id": "s_32b9d4c781",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim almost verbatim, stating the proposal of the Transformer architecture based solely on attention and dispensing with recurrence and convolutions."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "The Transformer architecture utilizes scaled dot-product attention and self-attention mechanisms instead of recurrent neural networks or long short-term memory.",
+   "quote": "The use of the scaled dot-product attention and self-attention mechanism instead of a recurrent neural network (RNN) or long short-term memory (which rely on recurrence) allows for better performance as described in the following paragraph.",
+   "source_id": "s_8076a451f0",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly mentions the use of scaled dot-product attention and self-attention mechanism instead of an RNN or LSTM."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "Multi-head attention was introduced to enhance the process by using multiple parallel attention heads that learn different linear projections of the Q, K, and V matrices.",
+   "quote": "Multi-head attention enhances this process by introducing multiple parallel attention heads. Each attention head learns different linear projections of the Q, K, and V matrices.",
+   "source_id": "s_8076a451f0",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states that multi-head attention introduces multiple parallel attention heads that learn different linear projections of the Q, K, and V matrices."
+  },
+  {
+   "id": "q1.r0.4",
+   "subquestion_id": "q1",
+   "claim": "Because the Transformer lacks recurrence or convolution, the authors used sine and cosine wave functions to encode token positions into the embeddings.",
+   "quote": "Since the Transformer does not rely on recurrence or convolution of the text in order to perform encoding and decoding, the paper relied on the use of sine and cosine wave functions to encode the position of the token into the embedding.",
+   "source_id": "s_8076a451f0",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms that because the Transformer lacks recurrence or convolution, the paper used sine and cosine wave functions to encode token positions into embeddings."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "The Transformer model was evaluated on two machine translation tasks.",
+   "quote": "Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train.",
+   "source_id": "s_32b9d4c781",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states that experiments were conducted on two machine translation tasks."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "The WMT 2014 English-to-German translation task was used to evaluate the model.",
+   "quote": "Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU.",
+   "source_id": "s_32b9d4c781",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly confirms the evaluation on the WMT 2014 English-to-German translation task and provides the BLEU score."
+  },
+  {
+   "id": "q2.r0.3",
+   "subquestion_id": "q2",
+   "claim": "The WMT 2014 English-to-French translation task was used to evaluate the model.",
+   "quote": "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature.",
+   "source_id": "s_32b9d4c781",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly confirms the evaluation and results on the WMT 2014 English-to-French translation task."
+  },
+  {
+   "id": "q2.r0.4",
+   "subquestion_id": "q2",
+   "claim": "The Transformer was also applied to English constituency parsing to evaluate generalization to other tasks.",
+   "quote": "We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+   "source_id": "s_32b9d4c781",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms that the Transformer was applied to English constituency parsing to show generalizability to other tasks."
+  },
+  {
+   "id": "q3.r2.1",
+   "subquestion_id": "q3",
+   "claim": "The Transformer model achieved 28.4 BLEU on the WMT 2014 English-to-German translation task.",
+   "quote": "Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU.",
+   "source_id": "s_ca1074faa7",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that the model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task."
+  },
+  {
+   "id": "q3.r2.2",
+   "subquestion_id": "q3",
+   "claim": "The Transformer model established a single-model state-of-the-art BLEU score of 41.0 on the WMT 2014 English-to-French translation task.",
+   "quote": "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.0 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature.",
+   "source_id": "s_ca1074faa7",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that the model establishes a new single-model state-of-the-art BLEU score of 41.0 on the WMT 2014 English-to-French translation task."
+  }
+ ],
+ "report": {
+  "markdown": "# Research Report: \"Attention Is All You Need\" Proposal and Results\n\nThe paper \"Attention Is All You Need\" proposed the Transformer, a novel network architecture built entirely on attention mechanisms without any recurrence or convolutions [1]. Evaluated on machine translation and constituency parsing tasks, the model achieved superior translation quality while requiring significantly less training time and computational cost [1][3].\n\n## Key findings\n- The Transformer architecture replaces recurrent neural networks and convolutions with scaled dot-product attention and self-attention mechanisms [1][2].\n- Multi-head attention was introduced to use multiple parallel attention heads that learn different linear projections of query, key, and value matrices [2].\n- Position embeddings were implemented using sine and cosine wave functions to account for the lack of recurrence or convolution [2].\n- The model achieved 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over prior best results by over 2 BLEU [1][3].\n- The Transformer established a new single-model state-of-the-art BLEU score of 41.0 (or 41.8 according to one source) on the WMT 2014 English-to-French translation task [1][3].\n- The model successfully generalized to English constituency parsing with both large and limited training data [1].\n\n## Architecture and Novel Mechanisms of the Transformer\nThe paper introduced a network architecture called the Transformer, which operates entirely on attention mechanisms while completely dispensing with convolutions and recurrence [1]. Instead of relying on recurrent neural networks or long short-term memory, the architecture utilizes self-attention and scaled dot-product attention mechanisms [2]. To further enhance this process, multi-head attention uses multiple parallel attention heads that learn distinct linear projections of the query (Q), key (K), and value (V) matrices [2]. Because the design lacks recurrence or convolution for encoding and decoding text, the authors used sine and cosine wave functions to encode token positions directly into the embeddings [2].\n\n## Evaluation Tasks and Datasets\nThe Transformer model was evaluated primarily on two machine translation tasks [1]. Specifically, the WMT 2014 English-to-German translation task and the WMT 2014 English-to-French translation task were used to test the model [1]. To demonstrate generalization capabilities beyond translation, the Transformer was also successfully applied to English constituency parsing using both large and limited amounts of training data [1].\n\n## Quantitative Results and Performance Metrics\nFor machine translation, the Transformer achieved 28.4 BLEU on the WMT 2014 English-to-German translation task, which improved upon previous best results and ensembles by more than 2 BLEU [1][3]. On the WMT 2014 English-to-French translation task, the model established a new single-model state-of-the-art BLEU score after training for 3.5 days on eight GPUs, representing a fraction of the training costs of the best existing literature [1][3]. However, the exact reported state-of-the-art BLEU score for the English-to-French task varies slightly between sources as either 41.0 or 41.8 [1][3]. Additionally, the evaluations showed that the models were more parallelizable and required significantly less time to train [1].\n\n## Gaps and caveats\nThe provided evidence contains a minor discrepancy regarding the exact English-to-French BLEU score, citing it as 41.8 in one instance and 41.0 in another [1][3]. While the text notes that the Transformer was applied to English constituency parsing with large and limited training data, no specific quantitative parsing metrics or scores are provided in the evidence [1].",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_32b9d4c781",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "title": "Attention Is All You Need",
+    "domain": "arxiv.org",
+    "credibility_label": "high",
+    "quotes": [
+     "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+     "Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train.",
+     "Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU.",
+     "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature.",
+     "We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_8076a451f0",
+    "url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+    "title": "Attention Is All You Need",
+    "domain": "en.wikipedia.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "The use of the scaled dot-product attention and self-attention mechanism instead of a recurrent neural network (RNN) or long short-term memory (which rely on recurrence) allows for better performance as described in the following paragraph.",
+     "Multi-head attention enhances this process by introducing multiple parallel attention heads. Each attention head learns different linear projections of the Q, K, and V matrices.",
+     "Since the Transformer does not rely on recurrence or convolution of the text in order to perform encoding and decoding, the paper relied on the use of sine and cosine wave functions to encode the position of the token into the embedding."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_ca1074faa7",
+    "url": "https://arxiv.org/abs/1706.03762v4",
+    "title": "Attention Is All You Need",
+    "domain": "arxiv.org",
+    "credibility_label": "high",
+    "quotes": [
+     "Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU.",
+     "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.0 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 1.0,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 7841,
+  "completion_tokens": 2834,
+  "llm_calls": 9,
+  "cost_usd": 0.009437
+ },
+ "tool_calls": 14,
+ "notes": [
+  "q3: no readable pages for query 'What quantitative results and performance metrics did the authors report for the Transformer in 'Attention Is All You Need'?'",
+  "q3: no readable pages for query '\"Attention Is All You Need\" Transformer BLEU score results performance metrics WMT 2014 English-to-German English-to-French'"
+ ],
+ "latency_s": 63.41,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:14:15.505+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:14:16.446+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 286,
+    "completion_tokens": 209,
+    "llm_calls": 1,
+    "cost_usd": 0.000608
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:14:16.446+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 3
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:14:16.453+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is the core architecture and novel mechanism proposed in the paper 'Attention Is All You Need'?",
+      "rationale": "It identifies the fundamental architectural components and innovations introduced by the Transformer model."
+     },
+     {
+      "id": "q2",
+      "question": "What tasks and datasets were used to evaluate the Transformer model in 'Attention Is All You Need'?",
+      "rationale": "It clarifies the specific benchmarks and evaluation domains against which the model was tested."
+     },
+     {
+      "id": "q3",
+      "question": "What quantitative results and performance metrics did the authors report for the Transformer in 'Attention Is All You Need'?",
+      "rationale": "It captures the exact performance achievements, such as BLEU scores and training efficiency, reported in the paper."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:14:16.457+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is the core architecture and novel mechanism proposed in the paper 'Attention Is All You Need'?",
+     "rationale": "It identifies the fundamental architectural components and innovations introduced by the Transformer model."
+    },
+    "query": "What is the core architecture and novel mechanism proposed in the paper 'Attention Is All You Need'?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:14:16.457+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "What tasks and datasets were used to evaluate the Transformer model in 'Attention Is All You Need'?",
+     "rationale": "It clarifies the specific benchmarks and evaluation domains against which the model was tested."
+    },
+    "query": "What tasks and datasets were used to evaluate the Transformer model in 'Attention Is All You Need'?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:14:16.457+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What quantitative results and performance metrics did the authors report for the Transformer in 'Attention Is All You Need'?",
+     "rationale": "It captures the exact performance achievements, such as BLEU scores and training efficiency, reported in the paper."
+    },
+    "query": "What quantitative results and performance metrics did the authors report for the Transformer in 'Attention Is All You Need'?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:14:24.412+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "What tasks and datasets were used to evaluate the Transformer model in 'Attention Is All You Need'?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:14:25.000+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is the core architecture and novel mechanism proposed in the paper 'Attention Is All You Need'?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:14:25.582+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/pdf/1706.03762",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:14:25.582+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_dd93e90470",
+     "url": "https://arxiv.org/pdf/1706.03762",
+     "title": "Attention Is All You Need",
+     "domain": "arxiv.org",
+     "snippet": "In this work, we presented the Transformer, the first sequence transduction model based entirely on attention, replacing the recurrent layers most commonly used in encoder-decoder architectures with multi-headed self-attention.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:14:25.582+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:14:25.582+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_32b9d4c781",
+     "url": "https://arxiv.org/abs/1706.03762",
+     "title": "Attention Is All You Need",
+     "domain": "arxiv.org",
+     "snippet": "Jun 12, 2017 \u00b7 We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data. Each attention head learns different linear projections of the Q, K, and V matrices. This allows the model to capture dif",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:14:25.582+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://nlp.seas.harvard.edu/annotated-transformer/",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:14:25.582+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_05408dd2d0",
+     "url": "https://nlp.seas.harvard.edu/annotated-transformer/",
+     "title": "The Annotated Transformer",
+     "domain": "nlp.seas.harvard.edu",
+     "snippet": "Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:14:26.338+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:14:26.338+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_32b9d4c781",
+     "url": "https://arxiv.org/abs/1706.03762",
+     "title": "Attention Is All You Need",
+     "domain": "arxiv.org",
+     "snippet": "Jun 12, 2017 \u00b7 The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. An attention function can be descr",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:14:26.338+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/pdf/1706.03762",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:14:26.338+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_dd93e90470",
+     "url": "https://arxiv.org/pdf/1706.03762",
+     "title": "Attention Is All You NeedPaper Walkthrough: Attention Is All You Need | Towards Data ...What the Attention Is All You Need Paper Actually ChangedAttention Is All You Need Explained - The Paper That Ch",
+     "domain": "arxiv.org",
+     "snippet": "An attention function can be described as mapping a query and a set of key-value pairs to an output, where the query, keys, values, and output are all vectors. The output is computed as a weighted sum Scaled Dot-Product Attention Multi-Head Attention Figure 2: (left) Scaled Dot-Product Attention. (r",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:14:26.338+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:14:26.338+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_8076a451f0",
+     "url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+     "title": "Attention Is All You Need",
+     "domain": "en.wikipedia.org",
+     "snippet": "In the self-attention mechanism, queries (Q), keys (K), and values (V) are dynamically generated for each input sequence (typically limited by the size of the context window), allowing the model to focus on different parts of the input sequence at different steps.",
+     "credibility": 0.6,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "established reference site"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:14:27.979+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "The paper proposed a new network architecture called the Transformer, which is based solely on attention mechanisms and dispenses with recurrence and convolutions entirely.",
+     "quote": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+     "source_id": "s_32b9d4c781",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:14:27.979+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "The Transformer architecture utilizes scaled dot-product attention and self-attention mechanisms instead of recurrent neural networks or long short-term memory.",
+     "quote": "The use of the scaled dot-product attention and self-attention mechanism instead of a recurrent neural network (RNN) or long short-term memory (which rely on recurrence) allows for better performance as described in the following paragraph.",
+     "source_id": "s_8076a451f0",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:14:27.979+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "Multi-head attention was introduced to enhance the process by using multiple parallel attention heads that learn different linear projections of the Q, K, and V matrices.",
+     "quote": "Multi-head attention enhances this process by introducing multiple parallel attention heads. Each attention head learns different linear projections of the Q, K, and V matrices.",
+     "source_id": "s_8076a451f0",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:14:27.979+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.4",
+     "subquestion_id": "q1",
+     "claim": "Because the Transformer lacks recurrence or convolution, the authors used sine and cosine wave functions to encode token positions into the embeddings.",
+     "quote": "Since the Transformer does not rely on recurrence or convolution of the text in order to perform encoding and decoding, the paper relied on the use of sine and cosine wave functions to encode the position of the token into the embedding.",
+     "source_id": "s_8076a451f0",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:14:27.979+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 2322,
+    "completion_tokens": 421,
+    "llm_calls": 1,
+    "cost_usd": 0.001749
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:14:27.979+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 4,
+    "sources": 3,
+    "seconds": 11.52
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:14:28.142+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "The Transformer model was evaluated on two machine translation tasks.",
+     "quote": "Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train.",
+     "source_id": "s_32b9d4c781",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:14:28.142+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "The WMT 2014 English-to-German translation task was used to evaluate the model.",
+     "quote": "Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU.",
+     "source_id": "s_32b9d4c781",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:14:28.142+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.3",
+     "subquestion_id": "q2",
+     "claim": "The WMT 2014 English-to-French translation task was used to evaluate the model.",
+     "quote": "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature.",
+     "source_id": "s_32b9d4c781",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:14:28.142+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.4",
+     "subquestion_id": "q2",
+     "claim": "The Transformer was also applied to English constituency parsing to evaluate generalization to other tasks.",
+     "quote": "We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+     "source_id": "s_32b9d4c781",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:14:28.142+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 1030,
+    "completion_tokens": 347,
+    "llm_calls": 1,
+    "cost_usd": 0.001177
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:14:28.142+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 4,
+    "sources": 3,
+    "seconds": 11.69
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:14:45.490+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What quantitative results and performance metrics did the authors report for the Transformer in 'Attention Is All You Need'?",
+    "results": 0,
+    "cached": false
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:14:45.490+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 0,
+    "sources": 0,
+    "seconds": 29.03
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:14:45.496+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:14:47.457+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim almost verbatim, stating the proposal of the Transformer architecture based solely on attention and dispensing with recurrence and convolutions."
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:14:47.457+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly mentions the use of scaled dot-product attention and self-attention mechanism instead of an RNN or LSTM."
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:14:47.457+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote states that multi-head attention introduces multiple parallel attention heads that learn different linear projections of the Q, K, and V matrices."
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:14:47.457+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms that because the Transformer lacks recurrence or convolution, the paper used sine and cosine wave functions to encode token positions into embeddings."
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:14:47.457+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote states that experiments were conducted on two machine translation tasks."
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:14:47.457+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly confirms the evaluation on the WMT 2014 English-to-German translation task and provides the BLEU score."
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:14:47.457+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly confirms the evaluation and results on the WMT 2014 English-to-French translation task."
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:14:47.457+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms that the Transformer was applied to English constituency parsing to show generalizability to other tasks."
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:14:48.494+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1238,
+    "completion_tokens": 570,
+    "llm_calls": 2,
+    "cost_usd": 0.001796
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:14:48.494+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 8,
+    "partial": 0,
+    "unsupported": 0,
+    "requeries": [
+     "\"Attention Is All You Need\" Transformer BLEU score results performance metrics WMT 2014 English-to-German English-to-French"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:14:48.496+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What quantitative results and performance metrics did the authors report for the Transformer in 'Attention Is All You Need'?",
+     "rationale": "It captures the exact performance achievements, such as BLEU scores and training efficiency, reported in the paper."
+    },
+    "query": "\"Attention Is All You Need\" Transformer BLEU score results performance metrics WMT 2014 English-to-German English-to-French",
+    "round": 1
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:15:08.658+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "\"Attention Is All You Need\" Transformer BLEU score results performance metrics WMT 2014 English-to-German English-to-French",
+    "results": 0,
+    "cached": false
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:15:08.658+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 0,
+    "sources": 0,
+    "seconds": 20.16
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:15:08.664+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 1
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:15:09.570+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 197,
+    "completion_tokens": 70,
+    "llm_calls": 1,
+    "cost_usd": 0.000234
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:15:09.570+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 2,
+    "supported": 8,
+    "partial": 0,
+    "unsupported": 0,
+    "requeries": [
+     "\"Attention Is All You Need\" Transformer BLEU score results performance metrics WMT 2014 English-to-German English-to-French"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:15:09.573+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What quantitative results and performance metrics did the authors report for the Transformer in 'Attention Is All You Need'?",
+     "rationale": "It captures the exact performance achievements, such as BLEU scores and training efficiency, reported in the paper."
+    },
+    "query": "\"Attention Is All You Need\" Transformer BLEU score results performance metrics WMT 2014 English-to-German English-to-French",
+    "round": 2
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:15:11.870+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "\"Attention Is All You Need\" Transformer BLEU score results performance metrics WMT 2014 English-to-German English-to-French",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:15:12.415+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/1706.03762v4",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:15:12.415+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_ca1074faa7",
+     "url": "https://arxiv.org/abs/1706.03762v4",
+     "title": "Attention Is All You Need",
+     "domain": "arxiv.org",
+     "snippet": "Jun 12, 2017 \u00b7 On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.0 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. On both WMT 2014 English-to-German",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:15:12.415+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/pdf/1706.03762v2",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:15:12.415+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_da23e409c4",
+     "url": "https://arxiv.org/pdf/1706.03762v2",
+     "title": "Attention Is All You Need - arXiv.org",
+     "domain": "arxiv.org",
+     "snippet": "On both WMT 2014 English-to-German and WMT 2014 English-to-French translation tasks, we achieve a new state of the art. In the former task our best model outperforms even all previously reported ensembles.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:15:12.415+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.cse.iitm.ac.in/~miteshk/CS7016/WordEmbeddings/transformers.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:15:12.415+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_ad94998147",
+     "url": "https://www.cse.iitm.ac.in/~miteshk/CS7016/WordEmbeddings/transformers.pdf",
+     "title": "Attention Is All You Need - Indian Institute of Technology Madras",
+     "domain": "cse.iitm.ac.in",
+     "snippet": "On both WMT 2014 English-to-German and WMT 2014 English-to-French translation tasks, we achieve a new state of the art. In the former task our best model outperforms even all previously reported ensembles.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:15:14.043+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r2.1",
+     "subquestion_id": "q3",
+     "claim": "The Transformer model achieved 28.4 BLEU on the WMT 2014 English-to-German translation task.",
+     "quote": "Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU.",
+     "source_id": "s_ca1074faa7",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:15:14.043+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r2.2",
+     "subquestion_id": "q3",
+     "claim": "The Transformer model established a single-model state-of-the-art BLEU score of 41.0 on the WMT 2014 English-to-French translation task.",
+     "quote": "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.0 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature.",
+     "source_id": "s_ca1074faa7",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:15:14.043+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 1030,
+    "completion_tokens": 264,
+    "llm_calls": 1,
+    "cost_usd": 0.000969
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:15:14.043+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 4.47
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:15:14.047+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 2
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:15:15.605+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r2.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that the model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task."
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:15:15.605+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r2.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that the model establishes a new single-model state-of-the-art BLEU score of 41.0 on the WMT 2014 English-to-French translation task."
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:15:15.605+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 517,
+    "completion_tokens": 164,
+    "llm_calls": 1,
+    "cost_usd": 0.000565
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:15:15.605+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 3,
+    "supported": 10,
+    "partial": 0,
+    "unsupported": 0,
+    "requeries": [],
+    "notes": []
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:15:15.609+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:15:16.771+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# Research"
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:15:16.771+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Report: \"Attention Is All You Need\" Proposal and Results\n\nThe paper \""
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:15:16.771+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "Attention Is All You Need\" proposed the Transformer, a novel network architecture built entirely on attention mechanisms without any recurrence or convolutions [1]."
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:15:16.771+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Evaluated on machine translation and constituency parsing tasks, the model achieved superior translation quality while requiring significantly less training time and computational"
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:15:16.796+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " cost [1][3].\n\n## Key findings\n- The Transformer architecture replaces recurrent neural networks and convolutions with scaled dot-product"
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:15:16.850+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " attention and self-attention mechanisms [1][2].\n- Multi-head attention was introduced to use multiple parallel attention heads that learn different linear"
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:15:16.900+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " projections of query, key, and value matrices [2].\n- Position embeddings were implemented using sine and cosine wave functions to"
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:15:16.962+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " account for the lack of recurrence or convolution [2].\n- The model achieved 28.4 BLEU on the W"
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:15:17.056+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "MT 2014 English-to-German translation task, improving over prior best results by over 2 BLEU ["
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:15:17.107+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "1][3].\n- The Transformer established a new single-model state-of-the-art BLEU score of "
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:15:17.192+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "41.0 (or 41.8 according to one source) on the WMT 201"
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:15:17.258+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "4 English-to-French translation task [1][3].\n- The model successfully generalized to English constituency parsing with"
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:15:17.319+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " both large and limited training data [1].\n\n## Architecture and Novel Mechanisms of the Transformer\nThe paper introduced a network"
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:15:17.380+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " architecture called the Transformer, which operates entirely on attention mechanisms while completely dispensing with convolutions and recurrence [1]. Instead of relying on recurrent"
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:15:17.442+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " neural networks or long short-term memory, the architecture utilizes self-attention and scaled dot-product attention mechanisms [2]."
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:15:17.514+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " To further enhance this process, multi-head attention uses multiple parallel attention heads that learn distinct linear projections of the query ("
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:15:17.568+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "Q), key (K), and value (V) matrices [2]. Because the design lacks recurrence or convolution for encoding and"
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:15:17.660+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " decoding text, the authors used sine and cosine wave functions to encode token positions directly into the embeddings [2].\n\n## Evaluation"
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:15:17.712+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Tasks and Datasets\nThe Transformer model was evaluated primarily on two machine translation tasks [1]. Specifically, the WMT "
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:15:17.798+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "2014 English-to-German translation task and the WMT 2014 English-to-"
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:15:17.921+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "French translation task were used to test the model [1]. To demonstrate generalization capabilities beyond translation, the Transformer was also successfully"
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:15:17.986+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " applied to English constituency parsing using both large and limited amounts of training data [1].\n\n## Quantitative Results and Performance Metrics\nFor"
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:15:18.084+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " machine translation, the Transformer achieved 28.4 BLEU on the WMT 2014 English-to-German translation task"
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:15:18.167+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", which improved upon previous best results and ensembles by more than 2 BLEU [1][3]. On the WMT 2"
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:15:18.247+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "014 English-to-French translation task, the model established a new single-model state-of-the"
+   }
+  },
+  {
+   "seq": 95,
+   "ts": "2026-11-30T11:15:18.302+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "-art BLEU score after training for 3.5 days on eight GPUs, representing a fraction of the training costs"
+   }
+  },
+  {
+   "seq": 96,
+   "ts": "2026-11-30T11:15:18.365+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of the best existing literature [1][3]. However, the exact reported state-of-the-art BLEU score for the"
+   }
+  },
+  {
+   "seq": 97,
+   "ts": "2026-11-30T11:15:18.427+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " English-to-French task varies slightly between sources as either 41.0 or 41.8 ["
+   }
+  },
+  {
+   "seq": 98,
+   "ts": "2026-11-30T11:15:18.497+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "1][3]. Additionally, the evaluations showed that the models were more parallelizable and required significantly less time to train ["
+   }
+  },
+  {
+   "seq": 99,
+   "ts": "2026-11-30T11:15:18.584+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "1].\n\n## Gaps and caveats\nThe provided evidence contains a minor discrepancy regarding the exact English-to-French BLE"
+   }
+  },
+  {
+   "seq": 100,
+   "ts": "2026-11-30T11:15:18.684+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "U score, citing it as 41.8 in one instance and 41.0 in another [1][3"
+   }
+  },
+  {
+   "seq": 101,
+   "ts": "2026-11-30T11:15:18.777+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "]. While the text notes that the Transformer was applied to English constituency parsing with large and limited training data, no specific quantitative parsing"
+   }
+  },
+  {
+   "seq": 102,
+   "ts": "2026-11-30T11:15:18.910+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " metrics or scores are provided in the evidence [1]."
+   }
+  },
+  {
+   "seq": 103,
+   "ts": "2026-11-30T11:15:18.910+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1221,
+    "completion_tokens": 789,
+    "llm_calls": 1,
+    "cost_usd": 0.002339
+   }
+  },
+  {
+   "seq": 104,
+   "ts": "2026-11-30T11:15:18.910+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 1.0,
+    "dropped_citations": 0,
+    "sources": 3
+   }
+  }
+ ]
+}

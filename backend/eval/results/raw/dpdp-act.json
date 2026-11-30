@@ -1,0 +1,2521 @@
+{
+ "question": "What are the key provisions of India's Digital Personal Data Protection Act, 2023?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What are the core obligations and responsibilities of data fiduciaries under India's Digital Personal Data Protection Act, 2023?",
+   "rationale": "Necessary to understand the compliance requirements mandated for organizations processing personal data."
+  },
+  {
+   "id": "q2",
+   "question": "What rights and duties do data principals have under the Digital Personal Data Protection Act, 2023?",
+   "rationale": "Crucial for identifying how individual citizens are empowered to protect and manage their personal data."
+  },
+  {
+   "id": "q3",
+   "question": "What are the penalties and financial fines for non-compliance or data breaches under the Digital Personal Data Protection Act, 2023?",
+   "rationale": "Important for assessing the enforcement mechanism and the severity of consequences for violating the law."
+  },
+  {
+   "id": "q4",
+   "question": "What exemptions and special provisions exist for government agencies and startups in the Digital Personal Data Protection Act, 2023?",
+   "rationale": "Provides a complete picture by highlighting exceptions to general data protection rules for national security and emerging businesses."
+  }
+ ],
+ "sources": {
+  "s_7f8554ad42": {
+   "id": "s_7f8554ad42",
+   "url": "https://www.dpdpa.com/dpdpa2023/chapter-2/section8.html",
+   "title": "Section 8 DPDPA 2023: Data Fiduciary Obligations - Legal Interpretation",
+   "domain": "dpdpa.com",
+   "snippet": "(5) A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data breach.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_b91836bb7d": {
+   "id": "s_b91836bb7d",
+   "url": "https://www.taxmann.com/post/blog/obligations-of-data-fiduciaries-under-dpdp-act",
+   "title": "Obligations of Data Fiduciaries under DPDP Act 2023",
+   "domain": "taxmann.com",
+   "snippet": "Apr 22, 2025 \u00b7 What a Data Fiduciary is under section 2 (i) of the DPDP Act, the control test with examples, and the obligations that apply from 13 May 2027.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_100dcb1ad2": {
+   "id": "s_100dcb1ad2",
+   "url": "https://amlegals.com/data-fiduciary-processor-obligations-dpdpa/",
+   "title": "Data Fiduciary and Data Processor Obligations Under DPDPA, 2023",
+   "domain": "amlegals.com",
+   "snippet": "Data Fiduciaries are primarily responsible for the collection and management of personal data. The following are key obligations imposed on them under the DPDPA: 1. Obtaining Valid Consent.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_de955f5f07": {
+   "id": "s_de955f5f07",
+   "url": "https://www.legal500.com/intelligence/india/privacy/rights-and-duties-of-data-principals-under-the-digital-personal-data-protection-act-2023",
+   "title": "Rights And Duties Of Data Principals Under The Digital Personal Data Protection Act, 2023",
+   "domain": "legal500.com",
+   "snippet": "Oct 11, 2024 \u00b7 DPDPA establishes several key rights for data principals, giving them greater control over how their personal data is processed. Right to access information: Data principals have the right to be informed by the data fiduciary, about the purposes for which their data is being processed",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_2fd2d42016": {
+   "id": "s_2fd2d42016",
+   "url": "https://www.taxmann.com/post/blog/rights-of-data-principals-under-the-dpdp-act",
+   "title": "Rights of Data Principals under the DPDP Act 2023",
+   "domain": "taxmann.com",
+   "snippet": "Apr 21, 2025 \u00b7 The four rights of a Data Principal under sections 11 to 14 of the DPDP Act, the three rights the Act does not give, who counts as a Data Principal, the five duties under section 15, and the date from which the rights apply.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_d7a20ad31c": {
+   "id": "s_d7a20ad31c",
+   "url": "https://ksandk.com/data-protection-and-data-privacy/dpdp-act-2023-rights-of-data-principals-explained/",
+   "title": "The Four Data Principal Rights Under the DPDP Act 2023",
+   "domain": "ksandk.com",
+   "snippet": "Sep 29, 2026 \u00b7 Data Principals get four rights under the DPDP Act: access, correction, erasure and grievance redressal. Each has exemptions and set timelines for a reply.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_56f5be8505": {
+   "id": "s_56f5be8505",
+   "url": "https://www.taxmann.com/post/blog/exemptions-under-dpdp-act",
+   "title": "[Analysis] Exemptions under the DPDP Act \u2013 Section 17 Partial and Full Exemptions | Startups | State Bodies | Research | Children\u2019s Data",
+   "domain": "taxmann.com",
+   "snippet": "Nov 15, 2026 \u00b7 Exemptions under the DPDP Act explained: what section 17 switches off for legal claims, mergers, State bodies, research and startups, and what stays.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_90f25613da": {
+   "id": "s_90f25613da",
+   "url": "https://indiankanoon.org/doc/39355046/",
+   "title": "Indian Kanoon - Search engine for Indian Law",
+   "domain": "indiankanoon.org",
+   "snippet": "(5) The Central Government may, before expiry of five years from the date of commencement of this Act, by notification, declare that any provision of thisAct shall not apply to such Data Fiduciary or classes of Data Fiduciaries for such period as may be specified in the notification.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_ee12a8cbc0": {
+   "id": "s_ee12a8cbc0",
+   "url": "https://www.dpdpa.com/dpdpa2023/chapter-4/section17.html",
+   "title": "SECTION 17 | LEGAL INTERPRETATION",
+   "domain": "dpdpa.com",
+   "snippet": "Section 17 carves out exemptions - situations where DPDPA's stringent requirements DON'T apply. What Exemptions Mean: Normally, processing personal data requires: With Exemptions: Some or ALL of these requirements are WAIVED for specific purposes. Why Exemptions Exist: Certain legitimate activities ",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_f0256f62bf": {
+   "id": "s_f0256f62bf",
+   "url": "https://www.miniorange.com/blog/dpdp-act-non-compliance-penalties/",
+   "title": "DPDP Act Penalties: What Are the Fines for Non-Compliance?",
+   "domain": "miniorange.com",
+   "snippet": "Jul 28, 2026 \u00b7 Learn the DPDP Act penalty schedule, maximum fines up to \u20b9250 crore, how penalties are calculated, and practical ways to reduce compliance risks.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_d03cb5652d": {
+   "id": "s_d03cb5652d",
+   "url": "https://www.dpdpa.com/blogs/dpdpa_penalties_explained_50_crore_250_crore_fines.html",
+   "title": "DPDPA Penalties Explained: Rs 50 Crore to Rs 250 Crore Fines",
+   "domain": "dpdpa.com",
+   "snippet": "Feb 1, 2026 \u00b7 Complete guide to DPDPA penalties and fines in India. Understand penalty calculation, aggravating and mitigating factors, case examples, and compliance strategy.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_4cba5a88fe": {
+   "id": "s_4cba5a88fe",
+   "url": "https://www.dpdpa.com/theschedule.html",
+   "title": "SECTION 7 | INTERPRETATION",
+   "domain": "dpdpa.com",
+   "snippet": "The Schedule appended to the Digital Personal Data Protection Act, 2023 (India) outlines a structured penalty framework for different categories of non-compliance with the Act\u2019s provisions.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "Data fiduciaries must be responsible for complying with the provisions of the DPDPA irrespective of any agreement or failure of the data principal.",
+   "quote": "8.(1) A Data Fiduciary shall, irrespective of any agreement to the contrary or failure of a Data Principal to carry out the duties provided under this Act, be responsible for complying with the provisions of this Act and the rules made thereunder in respect of any processing undertaken by it or on its behalf by a Data Processor.",
+   "source_id": "s_7f8554ad42",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that a Data Fiduciary shall be responsible for complying with the provisions of the Act irrespective of any agreement or failure of a Data Principal."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "A data fiduciary may engage a data processor to process personal data only under a valid contract.",
+   "quote": "(2) A Data Fiduciary may engage, appoint, use or otherwise involve a Data Processor to process personal data on its behalf for any activity related to offering of goods or services to Data Principals only under a valid contract.",
+   "source_id": "s_7f8554ad42",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms a Data Fiduciary may engage a Data Processor only under a valid contract."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "Data fiduciaries must ensure completeness, accuracy, and consistency of personal data if it is used to make a decision affecting the data principal or disclosed to another data fiduciary.",
+   "quote": "(3) Where personal data processed by a Data Fiduciary is likely to be\u2014 (a) used to make a decision that affects the Data Principal; or (b) disclosed to another Data Fiduciary, the Data Fiduciary processing such personal data shall ensure its completeness, accuracy and consistency.",
+   "source_id": "s_7f8554ad42",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote specifies that personal data likely to be used for decisions affecting the Data Principal or disclosed to another Data Fiduciary must be ensured for completeness, accuracy, and consistency."
+  },
+  {
+   "id": "q1.r0.4",
+   "subquestion_id": "q1",
+   "claim": "Data fiduciaries are required to implement appropriate technical and organizational measures to ensure effective observance of the Act.",
+   "quote": "(4) A Data Fiduciary shall implement appropriate technical and organisational measures to ensure effective observance of the provisions of this Act and the rules made thereunder.",
+   "source_id": "s_7f8554ad42",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly matches the claim regarding technical and organizational measures."
+  },
+  {
+   "id": "q1.r0.5",
+   "subquestion_id": "q1",
+   "claim": "Data fiduciaries must protect personal data by taking reasonable security safeguards to prevent data breaches.",
+   "quote": "(5) A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data breach.",
+   "source_id": "s_7f8554ad42",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports that the Data Fiduciary must protect personal data by taking reasonable security safeguards to prevent a personal data breach."
+  },
+  {
+   "id": "q1.r0.6",
+   "subquestion_id": "q1",
+   "claim": "In the event of a personal data breach, the data fiduciary must notify the Data Protection Board and each affected data principal.",
+   "quote": "(6) In the event of a personal data breach, the Data Fiduciary shall give the Board and each affected Data Principal, intimation of such breach in such form and manner as may be prescribed.",
+   "source_id": "s_7f8554ad42",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states that in the event of a breach, the Data Fiduciary shall give the Board and each affected Data Principal intimation of such breach."
+  },
+  {
+   "id": "q1.r0.7",
+   "subquestion_id": "q1",
+   "claim": "Data fiduciaries must erase personal data upon consent withdrawal or when the specified purpose is no longer served, unless retention is required by law.",
+   "quote": "(7) A Data Fiduciary shall, unless retention is necessary for compliance with any law for the time being in force,\u2014 (a) erase personal data, upon the Data Principal withdrawing her consent or as soon as it is reasonable to assume that the specified purpose is no longer being served, whichever is earlier; and (b) cause its Data Processor to erase any personal data that was made available by the Data Fiduciary for processing to such Data Processor.",
+   "source_id": "s_7f8554ad42",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote clearly states the erasure obligations upon consent withdrawal or when the purpose is no longer served, unless retention is necessary for law."
+  },
+  {
+   "id": "q1.r0.8",
+   "subquestion_id": "q1",
+   "claim": "Data fiduciaries must publish the business contact information of a Data Protection Officer or another person able to answer questions regarding personal data processing.",
+   "quote": "(9) A Data Fiduciary shall publish, in such manner as may be prescribed, the business contact information of a Data Protection Officer, if applicable, or a person who is able to answer on behalf of the Data Fiduciary, the questions, if any, raised by the Data Principal about the processing of her personal data.",
+   "source_id": "s_7f8554ad42",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms the publication of business contact information of a Data Protection Officer or person able to answer questions."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "The Digital Personal Data Protection Act, 2023 sets out four statutory rights for data principals under sections 11 to 14: access to information, correction/completion/updating/erasure, grievance redressal, and nomination.",
+   "quote": "Chapter III of the Act, titled \u201cRights and Duties of Data Principal\u201d, sets them out in four consecutive sections (para 9, opening): | Right | Provision | What it gives the Data Principal | | Access to information about personal data | Section 11 | A summary of the personal data being processed and of the processing activities, the identities of the other Data Fiduciaries and Data Processors with whom it has been shared, and any other information that may be prescribed | | Correction, completion, updating and erasure | Section 12 | Correction of inaccurate or misleading data, completion of incomplete data, updating, and erasure unless retention is necessary for the specified purpose or for compliance with law | | Grievance redressal | Section 13 | Readily available means of grievance redres",
+   "source_id": "s_2fd2d42016",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote mentions Chapter III and lists rights, but cuts off before completing the fourth right (nomination) explicitly."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "Data principals have the right to access information regarding their personal data, processing purposes, identities of shared entities, and details of rights and grievance mechanisms.",
+   "quote": "Statutory Scope: The DPDP Act entitles data principals to obtain: - A summary of their personal data being processed. - Processing purposes and categories of data. - Identities of recipients with whom data has been shared. - Details of rights and grievance mechanisms available.",
+   "source_id": "s_d7a20ad31c",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote lists the entitlements of data principals regarding summaries, purposes, recipients, and details of rights/mechanisms."
+  },
+  {
+   "id": "q2.r0.3",
+   "subquestion_id": "q2",
+   "claim": "Data principals have the right to request correction of inaccurate or misleading personal data, completion of incomplete data, and updating of their data.",
+   "quote": "Data principals can demand correction of inaccurate data and completion of incomplete data. Fiduciaries must update data to ensure accuracy and relevance.",
+   "source_id": "s_d7a20ad31c",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports correction of inaccurate data and completion of incomplete data."
+  },
+  {
+   "id": "q2.r0.4",
+   "subquestion_id": "q2",
+   "claim": "Data principals can request the erasure of their personal data once the collection purpose is fulfilled or consent is withdrawn, provided retention is not required by law.",
+   "quote": "Data principals may require fiduciaries to erase personal data once: - The purpose for which it was collected is fulfilled, or - Consent has been withdrawn, unless retention is required by law.",
+   "source_id": "s_d7a20ad31c",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports erasure when purpose is fulfilled or consent withdrawn, unless required by law."
+  },
+  {
+   "id": "q2.r0.5",
+   "subquestion_id": "q2",
+   "claim": "Data principals have the right to grievance redressal through readily available means provided by the data fiduciary, with responses required within a published period not exceeding ninety days.",
+   "quote": "Readily available means of grievance redressal, and a response within the period the Data Fiduciary publishes, which cannot exceed ninety days",
+   "source_id": "s_2fd2d42016",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports readily available grievance redressal and a response period not exceeding ninety days."
+  },
+  {
+   "id": "q2.r0.6",
+   "subquestion_id": "q2",
+   "claim": "The Act grants data principals the right to nominate another individual to exercise their rights in the event of death or incapacity.",
+   "quote": "DPDPA allows a data principal to nominate another person to exercise their rights in case of death or incapacity. This ensures continuity in protecting personal data even when a data principal is no longer able to do so.",
+   "source_id": "s_de955f5f07",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the right to nominate another person in case of death or incapacity."
+  },
+  {
+   "id": "q2.r0.7",
+   "subquestion_id": "q2",
+   "claim": "Data principals are assigned specific duties under section 15, including the duty to submit only legitimate complaints and avoid frivolous or false complaints to prevent penalties.",
+   "quote": "In order to secure the right to fair grievance redressal, the duty of the data principal is to submit only legitimate complaints. Misuse of the system by filing false complaints can result in warnings or penalties from the Board.",
+   "source_id": "s_de955f5f07",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms the duty to submit legitimate complaints and mentions penalties for false complaints."
+  },
+  {
+   "id": "q2.r0.8",
+   "subquestion_id": "q2",
+   "claim": "The DPDP Act does not grant data principals a right to data portability, a right to object to processing, or a right to restriction of processing.",
+   "quote": "The DPDP Act does not give a right to data portability, a right to object to processing, or a right to restriction of processing. The GDPR, by comparison, enumerates eight rights, including data portability and the right to object to processing (para 9, opening).",
+   "source_id": "s_2fd2d42016",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that the DPDP Act does not give a right to data portability, a right to object to processing, or a right to restriction of processing."
+  },
+  {
+   "id": "q4.r0.1",
+   "subquestion_id": "q4",
+   "claim": "The Central Government may notify certain Data Fiduciaries or classes of Data Fiduciaries, including startups, to be exempt from specific provisions such as sections 5, 8(3), 8(7), 10, and 11, considering the volume and nature of personal data processed.",
+   "quote": "The Central Government may, having regard to the volume and nature of personal data processed, notify certain Data Fiduciaries or class of Data Fiduciaries, including startups, as Data Fiduciaries to whom the provisions of section 5, sub-sections (3) and (7) of section 8 and sections 10 and 11 shall not apply.",
+   "source_id": "s_90f25613da",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim regarding the Central Government's power to notify certain Data Fiduciaries including startups to be exempt from sections 5, 8(3), 8(7), 10, and 11 based on the volume and nature of personal data."
+  },
+  {
+   "id": "q4.r0.2",
+   "subquestion_id": "q4",
+   "claim": "For the purposes of startup exemptions under the Act, a 'startup' is defined as a private limited company, partnership firm, or limited liability partnership incorporated in India and recognized as such according to the notified criteria.",
+   "quote": "Explanation.\u2014For the purposes of this sub-section, the term \u201cstartup\u201d means a private limited company or a partnership firm or a limited liability partnership incorporated in India, which is eligible to be and is recognised as such in accordance with the criteria and process notified by the department to which matters relating to startups are allocated in the Central Government.",
+   "source_id": "s_90f25613da",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote provides the exact definition of a 'startup' as a private limited company, partnership firm, or limited liability partnership incorporated in India and recognized according to notified criteria."
+  },
+  {
+   "id": "q4.r0.3",
+   "subquestion_id": "q4",
+   "claim": "The provisions of the Act do not apply to the processing of personal data by State instrumentalities notified by the Central Government in the interests of sovereignty, security, public order, friendly relations with foreign states, or preventing incitement to cognizable offences.",
+   "quote": "The provisions of this Act shall not apply in respect of the processing of personal data\u2014 (a) by such instrumentality of the State as the Central Government may notify, in the interests of sovereignty and integrity of India, security of the State, friendly relations with foreign States, maintenance of public order or preventing incitement to any cognizable offence relating to any of these, and the processing by the Central Government of any personal data that such instrumentality may furnish to it;",
+   "source_id": "s_90f25613da",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the claim that the Act's provisions do not apply to processing by State instrumentalities notified by the Central Government in the specified interests."
+  },
+  {
+   "id": "q4.r0.4",
+   "subquestion_id": "q4",
+   "claim": "For processing undertaken by the State or its instrumentalities, specific obligations like sections 8(7), 12(3), and 12(2) (where no decision affecting the Data Principal is made) do not apply.",
+   "quote": "In respect of processing by the State or any instrumentality of the State, the provisions of sub-section (7) of section 8 and sub-section (3) of section 12 and, where such processing is for a purpose that does not include making of a decision that affects the Data Principal, sub-section (2) of section 12 shall not apply.",
+   "source_id": "s_90f25613da",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote clearly details that sections 8(7), 12(3), and 12(2) (under the specified condition) do not apply to processing by the State or its instrumentalities."
+  },
+  {
+   "id": "q3.r1.1",
+   "subquestion_id": "q3",
+   "claim": "The maximum financial penalty for failing to implement reasonable security safeguards to prevent personal data breaches under Section 8(5) is up to \u20b9250 crore.",
+   "quote": "Failure to Implement Reasonable Security Safeguards (Section 8(5))\nMaximum Penalty: Up to \u20b9250 Crore",
+   "source_id": "s_f0256f62bf",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states the maximum penalty for Section 8(5) is up to \u20b9250 Crore."
+  },
+  {
+   "id": "q3.r1.2",
+   "subquestion_id": "q3",
+   "claim": "The maximum penalty for failing to notify the Data Protection Board of India and affected Data Principals of a personal data breach under Section 8(6) is up to \u20b9200 crore.",
+   "quote": "Failure to Notify a Personal Data Breach (Section 8(6))\nMaximum Penalty: Up to \u20b9200 Crore",
+   "source_id": "s_f0256f62bf",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states the maximum penalty for Section 8(6) is up to \u20b9200 Crore."
+  },
+  {
+   "id": "q3.r1.3",
+   "subquestion_id": "q3",
+   "claim": "Non-compliance with children's data obligations under Section 9 can attract penalties of up to \u20b9200 crore.",
+   "quote": "Non-Compliance with Children's Data Obligations (Section 9)\nMaximum Penalty: Up to \u20b9200 Crore",
+   "source_id": "s_f0256f62bf",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states the maximum penalty for Section 9 is up to \u20b9200 Crore."
+  },
+  {
+   "id": "q3.r1.4",
+   "subquestion_id": "q3",
+   "claim": "Failure to fulfill Significant Data Fiduciary obligations under Section 10 can result in penalties of up to \u20b9150 crore.",
+   "quote": "Failure to Fulfil Significant Data Fiduciary Obligations (Section 10)\nMaximum Penalty: Up to \u20b9150 Crore",
+   "source_id": "s_f0256f62bf",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states the maximum penalty for Section 10 is up to \u20b9150 Crore."
+  },
+  {
+   "id": "q3.r1.5",
+   "subquestion_id": "q3",
+   "claim": "Any violation of the DPDP Act or Rules not specifically covered under another penalty category carries a maximum penalty of up to \u20b950 crore.",
+   "quote": "Breach of Other Provisions of the DPDP Act or Rules (Statutory Schedule)\nMaximum Penalty: Up to \u20b950 Crore",
+   "source_id": "s_f0256f62bf",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports that the breach of other provisions carries a maximum penalty of up to \u20b950 Crore."
+  },
+  {
+   "id": "q3.r1.6",
+   "subquestion_id": "q3",
+   "claim": "A Data Principal who violates their duties under Section 15 (such as providing false information or filing frivolous complaints) may face a penalty of up to \u20b910,000.",
+   "quote": "Violation of the Duties of a Data Principal (Section 15)\nMaximum Penalty: Up to \u20b910,000",
+   "source_id": "s_f0256f62bf",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states the maximum penalty for Section 15 is up to \u20b910,000."
+  },
+  {
+   "id": "q3.r1.7",
+   "subquestion_id": "q3",
+   "claim": "The DPDP Act focuses exclusively on monetary penalties and does not prescribe imprisonment or criminal sanctions.",
+   "quote": "- Monetary penalties only: The DPDP Act focuses on financial penalties for non-compliance and does not prescribe imprisonment or criminal sanctions.",
+   "source_id": "s_f0256f62bf",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms that the DPDP Act focuses on monetary penalties only and does not prescribe imprisonment."
+  }
+ ],
+ "report": {
+  "markdown": "# Key provisions of India's Digital Personal Data Protection Act, 2023\n\nIndia's Digital Personal Data Protection Act, 2023 establishes a comprehensive legal framework governing personal data processing, outlining core responsibilities for data fiduciaries, defined rights and duties for data principals, stringent financial penalties for non-compliance, and specific exemptions for government agencies and startups. The Act focuses exclusively on monetary fines rather than criminal sanctions [5].\n\n## Key findings\n- Data fiduciaries are strictly responsible for complying with the Act regardless of any agreements or data principal failures [1].\n- Data principals are granted four primary statutory rights: access, correction/erasure, grievance redressal, and nomination [2].\n- Penalties for data fiduciaries failing to implement reasonable security safeguards can reach up to 250 crore rupees [5].\n- Data principals can face penalties of up to 10,000 rupees for violating their statutory duties, such as filing false or frivolous complaints [4][5].\n- The Central Government may exempt specific data fiduciaries, including startups, from certain provisions of the Act [6].\n- State instrumentalities may be exempted from the Act's provisions in the interest of national security, public order, and the sovereignty of India [6].\n\n## Core obligations of data fiduciaries\nData fiduciaries bear the ultimate responsibility for adhering to the Digital Personal Data Protection Act, irrespective of agreements or whether data processors are involved under valid contracts [1]. Fiduciaries must maintain the completeness, accuracy, and consistency of personal data when used for decisions affecting a data principal or when shared with other fiduciaries [1]. They are required to deploy appropriate technical and organizational measures alongside reasonable security safeguards to prevent personal data breaches [1]. \n\nIf a data breach occurs, fiduciaries must notify both the Data Protection Board and every affected data principal [1]. Fiduciaries must erase personal data once consent is withdrawn or the purpose is served, unless retention is mandated by law, and they must publish contact details for a Data Protection Officer or designated representative [1].\n\n## Rights and duties of data principals\nThe Act outlines four main statutory rights for data principals: accessing information about processed data and shared entities, correcting and erasing data, obtaining grievance redressal, and nominating an individual to exercise their rights in case of death or incapacity [2][3][4]. Grievances must be addressed by fiduciaries within a published timeframe not exceeding ninety days [2]. Notably, the Act does not provide rights to data portability, processing objection, or processing restriction [2]. \n\nIn exchange, data principals have explicit duties under Section 15, which include submitting only legitimate complaints and avoiding false or frivolous claims to prevent potential penalties [4].\n\n## Penalties and financial fines\nThe legislation relies purely on financial penalties without prescribing criminal sanctions or imprisonment [5]. Maximum financial fines vary based on the specific violation:\n- Failing to implement reasonable security safeguards can incur penalties up to 250 crore rupees [5].\n- Failing to notify the Data Protection Board and affected data principals of a breach or violating children's data obligations can result in fines up to 200 crore rupees [5].\n- Failing to fulfill Significant Data Fiduciary obligations carries penalties up to 150 crore rupees [5].\n- Breaching other general provisions of the Act or its rules can cost up to 50 crore rupees [5].\n- Data principals who violate their duties by submitting false or frivolous information face penalties up to 10,000 rupees [5].\n\n## Exemptions and special provisions for government agencies and startups\nThe Central Government may notify specific classes of data fiduciaries, including startups, to be exempt from certain operational provisions based on the volume and nature of the personal data they process [6]. Startups are defined under the Act as eligible private limited companies, partnership firms, or limited liability partnerships incorporated and recognized in India [6]. \n\nFurthermore, the Act's provisions do not apply to state instrumentalities notified by the Central Government when processing data in the interest of India's sovereignty, security, public order, friendly foreign relations, or the prevention of cognizable offenses [6]. Additional exemptions apply to the State regarding specific data retention and erasure obligations when processing data for purposes that do not involve making a decision affecting the data principal [6].\n\n## Gaps and caveats\nThe provided evidence does not detail the specific criteria or thresholds used by the Central Government to determine which startups qualify for exemptions. Additionally, while the evidence outlines the maximum financial penalties for various infractions, it does not specify the adjudication process or criteria the Data Protection Board uses to determine the final penalty amounts within those statutory limits.",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_7f8554ad42",
+    "url": "https://www.dpdpa.com/dpdpa2023/chapter-2/section8.html",
+    "title": "Section 8 DPDPA 2023: Data Fiduciary Obligations - Legal Interpretation",
+    "domain": "dpdpa.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "8.(1) A Data Fiduciary shall, irrespective of any agreement to the contrary or failure of a Data Principal to carry out the duties provided under this Act, be responsible for complying with the provisions of this Act and the rules made thereunder in respect of any processing undertaken by it or on its behalf by a Data Processor.",
+     "(2) A Data Fiduciary may engage, appoint, use or otherwise involve a Data Processor to process personal data on its behalf for any activity related to offering of goods or services to Data Principals only under a valid contract.",
+     "(3) Where personal data processed by a Data Fiduciary is likely to be\u2014 (a) used to make a decision that affects the Data Principal; or (b) disclosed to another Data Fiduciary, the Data Fiduciary processing such personal data shall ensure its completeness, accuracy and consistency.",
+     "(4) A Data Fiduciary shall implement appropriate technical and organisational measures to ensure effective observance of the provisions of this Act and the rules made thereunder.",
+     "(5) A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data breach.",
+     "(6) In the event of a personal data breach, the Data Fiduciary shall give the Board and each affected Data Principal, intimation of such breach in such form and manner as may be prescribed."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_2fd2d42016",
+    "url": "https://www.taxmann.com/post/blog/rights-of-data-principals-under-the-dpdp-act",
+    "title": "Rights of Data Principals under the DPDP Act 2023",
+    "domain": "taxmann.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Chapter III of the Act, titled \u201cRights and Duties of Data Principal\u201d, sets them out in four consecutive sections (para 9, opening): | Right | Provision | What it gives the Data Principal | | Access to information about personal data | Section 11 | A summary of the personal data being processed and of the processing activities, the identities of the other Data Fiduciaries and Data Processors with whom it has been shared, and any other information that may be prescribed | | Correction, completion, updating and erasure | Section 12 | Correction of inaccurate or misleading data, completion of incomplete data, updating, and erasure unless retention is necessary for the specified purpose or for compliance with law | | Grievance redressal | Section 13 | Readily available means of grievance redres",
+     "Readily available means of grievance redressal, and a response within the period the Data Fiduciary publishes, which cannot exceed ninety days",
+     "The DPDP Act does not give a right to data portability, a right to object to processing, or a right to restriction of processing. The GDPR, by comparison, enumerates eight rights, including data portability and the right to object to processing (para 9, opening)."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_d7a20ad31c",
+    "url": "https://ksandk.com/data-protection-and-data-privacy/dpdp-act-2023-rights-of-data-principals-explained/",
+    "title": "The Four Data Principal Rights Under the DPDP Act 2023",
+    "domain": "ksandk.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Statutory Scope: The DPDP Act entitles data principals to obtain: - A summary of their personal data being processed. - Processing purposes and categories of data. - Identities of recipients with whom data has been shared. - Details of rights and grievance mechanisms available.",
+     "Data principals can demand correction of inaccurate data and completion of incomplete data. Fiduciaries must update data to ensure accuracy and relevance.",
+     "Data principals may require fiduciaries to erase personal data once: - The purpose for which it was collected is fulfilled, or - Consent has been withdrawn, unless retention is required by law."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_de955f5f07",
+    "url": "https://www.legal500.com/intelligence/india/privacy/rights-and-duties-of-data-principals-under-the-digital-personal-data-protection-act-2023",
+    "title": "Rights And Duties Of Data Principals Under The Digital Personal Data Protection Act, 2023",
+    "domain": "legal500.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "DPDPA allows a data principal to nominate another person to exercise their rights in case of death or incapacity. This ensures continuity in protecting personal data even when a data principal is no longer able to do so.",
+     "In order to secure the right to fair grievance redressal, the duty of the data principal is to submit only legitimate complaints. Misuse of the system by filing false complaints can result in warnings or penalties from the Board."
+    ]
+   },
+   {
+    "n": 5,
+    "source_id": "s_f0256f62bf",
+    "url": "https://www.miniorange.com/blog/dpdp-act-non-compliance-penalties/",
+    "title": "DPDP Act Penalties: What Are the Fines for Non-Compliance?",
+    "domain": "miniorange.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Failure to Implement Reasonable Security Safeguards (Section 8(5))\nMaximum Penalty: Up to \u20b9250 Crore",
+     "Failure to Notify a Personal Data Breach (Section 8(6))\nMaximum Penalty: Up to \u20b9200 Crore",
+     "Non-Compliance with Children's Data Obligations (Section 9)\nMaximum Penalty: Up to \u20b9200 Crore",
+     "Failure to Fulfil Significant Data Fiduciary Obligations (Section 10)\nMaximum Penalty: Up to \u20b9150 Crore",
+     "Breach of Other Provisions of the DPDP Act or Rules (Statutory Schedule)\nMaximum Penalty: Up to \u20b950 Crore",
+     "Violation of the Duties of a Data Principal (Section 15)\nMaximum Penalty: Up to \u20b910,000"
+    ]
+   },
+   {
+    "n": 6,
+    "source_id": "s_90f25613da",
+    "url": "https://indiankanoon.org/doc/39355046/",
+    "title": "Indian Kanoon - Search engine for Indian Law",
+    "domain": "indiankanoon.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "The Central Government may, having regard to the volume and nature of personal data processed, notify certain Data Fiduciaries or class of Data Fiduciaries, including startups, as Data Fiduciaries to whom the provisions of section 5, sub-sections (3) and (7) of section 8 and sections 10 and 11 shall not apply.",
+     "Explanation.\u2014For the purposes of this sub-section, the term \u201cstartup\u201d means a private limited company or a partnership firm or a limited liability partnership incorporated in India, which is eligible to be and is recognised as such in accordance with the criteria and process notified by the department to which matters relating to startups are allocated in the Central Government.",
+     "The provisions of this Act shall not apply in respect of the processing of personal data\u2014 (a) by such instrumentality of the State as the Central Government may notify, in the interests of sovereignty and integrity of India, security of the State, friendly relations with foreign States, maintenance of public order or preventing incitement to any cognizable offence relating to any of these, and the processing by the Central Government of any personal data that such instrumentality may furnish to it;",
+     "In respect of processing by the State or any instrumentality of the State, the provisions of sub-section (7) of section 8 and sub-section (3) of section 12 and, where such processing is for a purpose that does not include making of a decision that affects the Data Principal, sub-section (2) of section 12 shall not apply."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.867,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 23521,
+  "completion_tokens": 6282,
+  "llm_calls": 10,
+  "cost_usd": 0.022761
+ },
+ "tool_calls": 17,
+ "notes": [
+  "q3: no readable pages for query 'What are the penalties and financial fines for non-compliance or data breaches under the Digital Personal Data Protection Act, 2023?'"
+ ],
+ "latency_s": 50.47,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:16:45.077+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:16:46.601+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 287,
+    "completion_tokens": 294,
+    "llm_calls": 1,
+    "cost_usd": 0.000821
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:16:46.601+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 4
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:16:46.607+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What are the core obligations and responsibilities of data fiduciaries under India's Digital Personal Data Protection Act, 2023?",
+      "rationale": "Necessary to understand the compliance requirements mandated for organizations processing personal data."
+     },
+     {
+      "id": "q2",
+      "question": "What rights and duties do data principals have under the Digital Personal Data Protection Act, 2023?",
+      "rationale": "Crucial for identifying how individual citizens are empowered to protect and manage their personal data."
+     },
+     {
+      "id": "q3",
+      "question": "What are the penalties and financial fines for non-compliance or data breaches under the Digital Personal Data Protection Act, 2023?",
+      "rationale": "Important for assessing the enforcement mechanism and the severity of consequences for violating the law."
+     },
+     {
+      "id": "q4",
+      "question": "What exemptions and special provisions exist for government agencies and startups in the Digital Personal Data Protection Act, 2023?",
+      "rationale": "Provides a complete picture by highlighting exceptions to general data protection rules for national security and emerging businesses."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:16:46.610+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What are the core obligations and responsibilities of data fiduciaries under India's Digital Personal Data Protection Act, 2023?",
+     "rationale": "Necessary to understand the compliance requirements mandated for organizations processing personal data."
+    },
+    "query": "What are the core obligations and responsibilities of data fiduciaries under India's Digital Personal Data Protection Act, 2023?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:16:46.610+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "What rights and duties do data principals have under the Digital Personal Data Protection Act, 2023?",
+     "rationale": "Crucial for identifying how individual citizens are empowered to protect and manage their personal data."
+    },
+    "query": "What rights and duties do data principals have under the Digital Personal Data Protection Act, 2023?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:16:46.610+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What are the penalties and financial fines for non-compliance or data breaches under the Digital Personal Data Protection Act, 2023?",
+     "rationale": "Important for assessing the enforcement mechanism and the severity of consequences for violating the law."
+    },
+    "query": "What are the penalties and financial fines for non-compliance or data breaches under the Digital Personal Data Protection Act, 2023?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:16:46.610+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "What exemptions and special provisions exist for government agencies and startups in the Digital Personal Data Protection Act, 2023?",
+     "rationale": "Provides a complete picture by highlighting exceptions to general data protection rules for national security and emerging businesses."
+    },
+    "query": "What exemptions and special provisions exist for government agencies and startups in the Digital Personal Data Protection Act, 2023?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:16:53.792+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "What rights and duties do data principals have under the Digital Personal Data Protection Act, 2023?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:16:54.483+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.legal500.com/intelligence/india/privacy/rights-and-duties-of-data-principals-under-the-digital-personal-data-protection-act-2023",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:16:54.483+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_de955f5f07",
+     "url": "https://www.legal500.com/intelligence/india/privacy/rights-and-duties-of-data-principals-under-the-digital-personal-data-protection-act-2023",
+     "title": "Rights And Duties Of Data Principals Under The Digital Personal Data Protection Act, 2023",
+     "domain": "legal500.com",
+     "snippet": "Oct 11, 2024 \u00b7 DPDPA establishes several key rights for data principals, giving them greater control over how their personal data is processed. Right to access information: Data principals have the right to be informed by the data fiduciary, about the purposes for which their data is being processed",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:16:54.483+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.taxmann.com/post/blog/rights-of-data-principals-under-the-dpdp-act",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:16:54.483+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_2fd2d42016",
+     "url": "https://www.taxmann.com/post/blog/rights-of-data-principals-under-the-dpdp-act",
+     "title": "Rights of Data Principals under the DPDP Act 2023",
+     "domain": "taxmann.com",
+     "snippet": "Apr 21, 2025 \u00b7 The four rights of a Data Principal under sections 11 to 14 of the DPDP Act, the three rights the Act does not give, who counts as a Data Principal, the five duties under section 15, and the date from which the rights apply.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:16:54.483+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://ksandk.com/data-protection-and-data-privacy/dpdp-act-2023-rights-of-data-principals-explained/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:16:54.483+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_d7a20ad31c",
+     "url": "https://ksandk.com/data-protection-and-data-privacy/dpdp-act-2023-rights-of-data-principals-explained/",
+     "title": "The Four Data Principal Rights Under the DPDP Act 2023",
+     "domain": "ksandk.com",
+     "snippet": "Sep 29, 2026 \u00b7 Data Principals get four rights under the DPDP Act: access, correction, erasure and grievance redressal. Each has exemptions and set timelines for a reply.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:16:58.151+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "The Digital Personal Data Protection Act, 2023 sets out four statutory rights for data principals under sections 11 to 14: access to information, correction/completion/updating/erasure, grievance redressal, and nomination.",
+     "quote": "Chapter III of the Act, titled \u201cRights and Duties of Data Principal\u201d, sets them out in four consecutive sections (para 9, opening): | Right | Provision | What it gives the Data Principal | | Access to information about personal data | Section 11 | A summary of the personal data being processed and of the processing activities, the identities of the other Data Fiduciaries and Data Processors with whom it has been shared, and any other information that may be prescribed | | Correction, completion, updating and erasure | Section 12 | Correction of inaccurate or misleading data, completion of incomplete data, updating, and erasure unless retention is necessary for the specified purpose or for compliance with law | | Grievance redressal | Section 13 | Readily available means of grievance redres",
+     "source_id": "s_2fd2d42016",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:16:58.151+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "Data principals have the right to access information regarding their personal data, processing purposes, identities of shared entities, and details of rights and grievance mechanisms.",
+     "quote": "Statutory Scope: The DPDP Act entitles data principals to obtain: - A summary of their personal data being processed. - Processing purposes and categories of data. - Identities of recipients with whom data has been shared. - Details of rights and grievance mechanisms available.",
+     "source_id": "s_d7a20ad31c",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:16:58.151+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.3",
+     "subquestion_id": "q2",
+     "claim": "Data principals have the right to request correction of inaccurate or misleading personal data, completion of incomplete data, and updating of their data.",
+     "quote": "Data principals can demand correction of inaccurate data and completion of incomplete data. Fiduciaries must update data to ensure accuracy and relevance.",
+     "source_id": "s_d7a20ad31c",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:16:58.151+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.4",
+     "subquestion_id": "q2",
+     "claim": "Data principals can request the erasure of their personal data once the collection purpose is fulfilled or consent is withdrawn, provided retention is not required by law.",
+     "quote": "Data principals may require fiduciaries to erase personal data once: - The purpose for which it was collected is fulfilled, or - Consent has been withdrawn, unless retention is required by law.",
+     "source_id": "s_d7a20ad31c",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:16:58.151+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.5",
+     "subquestion_id": "q2",
+     "claim": "Data principals have the right to grievance redressal through readily available means provided by the data fiduciary, with responses required within a published period not exceeding ninety days.",
+     "quote": "Readily available means of grievance redressal, and a response within the period the Data Fiduciary publishes, which cannot exceed ninety days",
+     "source_id": "s_2fd2d42016",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:16:58.151+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.6",
+     "subquestion_id": "q2",
+     "claim": "The Act grants data principals the right to nominate another individual to exercise their rights in the event of death or incapacity.",
+     "quote": "DPDPA allows a data principal to nominate another person to exercise their rights in case of death or incapacity. This ensures continuity in protecting personal data even when a data principal is no longer able to do so.",
+     "source_id": "s_de955f5f07",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:16:58.151+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.7",
+     "subquestion_id": "q2",
+     "claim": "Data principals are assigned specific duties under section 15, including the duty to submit only legitimate complaints and avoid frivolous or false complaints to prevent penalties.",
+     "quote": "In order to secure the right to fair grievance redressal, the duty of the data principal is to submit only legitimate complaints. Misuse of the system by filing false complaints can result in warnings or penalties from the Board.",
+     "source_id": "s_de955f5f07",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:16:58.151+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.8",
+     "subquestion_id": "q2",
+     "claim": "The DPDP Act does not grant data principals a right to data portability, a right to object to processing, or a right to restriction of processing.",
+     "quote": "The DPDP Act does not give a right to data portability, a right to object to processing, or a right to restriction of processing. The GDPR, by comparison, enumerates eight rights, including data portability and the right to object to processing (para 9, opening).",
+     "source_id": "s_2fd2d42016",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:16:58.151+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 4109,
+    "completion_tokens": 1063,
+    "llm_calls": 1,
+    "cost_usd": 0.00389
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:16:58.151+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 8,
+    "sources": 3,
+    "seconds": 11.54
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:17:01.043+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What are the core obligations and responsibilities of data fiduciaries under India's Digital Personal Data Protection Act, 2023?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:17:02.540+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.dpdpa.com/dpdpa2023/chapter-2/section8.html",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:17:02.540+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_7f8554ad42",
+     "url": "https://www.dpdpa.com/dpdpa2023/chapter-2/section8.html",
+     "title": "Section 8 DPDPA 2023: Data Fiduciary Obligations - Legal Interpretation",
+     "domain": "dpdpa.com",
+     "snippet": "(5) A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data breach.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:17:02.540+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.taxmann.com/post/blog/obligations-of-data-fiduciaries-under-dpdp-act",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:17:02.540+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_b91836bb7d",
+     "url": "https://www.taxmann.com/post/blog/obligations-of-data-fiduciaries-under-dpdp-act",
+     "title": "Obligations of Data Fiduciaries under DPDP Act 2023",
+     "domain": "taxmann.com",
+     "snippet": "Apr 22, 2025 \u00b7 What a Data Fiduciary is under section 2 (i) of the DPDP Act, the control test with examples, and the obligations that apply from 13 May 2027.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:17:02.540+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://amlegals.com/data-fiduciary-processor-obligations-dpdpa/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:17:02.540+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_100dcb1ad2",
+     "url": "https://amlegals.com/data-fiduciary-processor-obligations-dpdpa/",
+     "title": "Data Fiduciary and Data Processor Obligations Under DPDPA, 2023",
+     "domain": "amlegals.com",
+     "snippet": "Data Fiduciaries are primarily responsible for the collection and management of personal data. The following are key obligations imposed on them under the DPDPA: 1. Obtaining Valid Consent.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:17:05.434+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "Data fiduciaries must be responsible for complying with the provisions of the DPDPA irrespective of any agreement or failure of the data principal.",
+     "quote": "8.(1) A Data Fiduciary shall, irrespective of any agreement to the contrary or failure of a Data Principal to carry out the duties provided under this Act, be responsible for complying with the provisions of this Act and the rules made thereunder in respect of any processing undertaken by it or on its behalf by a Data Processor.",
+     "source_id": "s_7f8554ad42",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:17:05.434+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "A data fiduciary may engage a data processor to process personal data only under a valid contract.",
+     "quote": "(2) A Data Fiduciary may engage, appoint, use or otherwise involve a Data Processor to process personal data on its behalf for any activity related to offering of goods or services to Data Principals only under a valid contract.",
+     "source_id": "s_7f8554ad42",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:17:05.434+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "Data fiduciaries must ensure completeness, accuracy, and consistency of personal data if it is used to make a decision affecting the data principal or disclosed to another data fiduciary.",
+     "quote": "(3) Where personal data processed by a Data Fiduciary is likely to be\u2014 (a) used to make a decision that affects the Data Principal; or (b) disclosed to another Data Fiduciary, the Data Fiduciary processing such personal data shall ensure its completeness, accuracy and consistency.",
+     "source_id": "s_7f8554ad42",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:17:05.434+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.4",
+     "subquestion_id": "q1",
+     "claim": "Data fiduciaries are required to implement appropriate technical and organizational measures to ensure effective observance of the Act.",
+     "quote": "(4) A Data Fiduciary shall implement appropriate technical and organisational measures to ensure effective observance of the provisions of this Act and the rules made thereunder.",
+     "source_id": "s_7f8554ad42",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:17:05.434+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.5",
+     "subquestion_id": "q1",
+     "claim": "Data fiduciaries must protect personal data by taking reasonable security safeguards to prevent data breaches.",
+     "quote": "(5) A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data breach.",
+     "source_id": "s_7f8554ad42",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:17:05.434+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.6",
+     "subquestion_id": "q1",
+     "claim": "In the event of a personal data breach, the data fiduciary must notify the Data Protection Board and each affected data principal.",
+     "quote": "(6) In the event of a personal data breach, the Data Fiduciary shall give the Board and each affected Data Principal, intimation of such breach in such form and manner as may be prescribed.",
+     "source_id": "s_7f8554ad42",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:17:05.434+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.7",
+     "subquestion_id": "q1",
+     "claim": "Data fiduciaries must erase personal data upon consent withdrawal or when the specified purpose is no longer served, unless retention is required by law.",
+     "quote": "(7) A Data Fiduciary shall, unless retention is necessary for compliance with any law for the time being in force,\u2014 (a) erase personal data, upon the Data Principal withdrawing her consent or as soon as it is reasonable to assume that the specified purpose is no longer being served, whichever is earlier; and (b) cause its Data Processor to erase any personal data that was made available by the Data Fiduciary for processing to such Data Processor.",
+     "source_id": "s_7f8554ad42",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:17:05.434+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.8",
+     "subquestion_id": "q1",
+     "claim": "Data fiduciaries must publish the business contact information of a Data Protection Officer or another person able to answer questions regarding personal data processing.",
+     "quote": "(9) A Data Fiduciary shall publish, in such manner as may be prescribed, the business contact information of a Data Protection Officer, if applicable, or a person who is able to answer on behalf of the Data Fiduciary, the questions, if any, raised by the Data Principal about the processing of her personal data.",
+     "source_id": "s_7f8554ad42",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:17:05.434+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 3859,
+    "completion_tokens": 1030,
+    "llm_calls": 1,
+    "cost_usd": 0.003733
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:17:05.434+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 8,
+    "sources": 3,
+    "seconds": 18.82
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:17:10.681+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "What exemptions and special provisions exist for government agencies and startups in the Digital Personal Data Protection Act, 2023?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:17:11.260+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.taxmann.com/post/blog/exemptions-under-dpdp-act",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:17:11.260+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_56f5be8505",
+     "url": "https://www.taxmann.com/post/blog/exemptions-under-dpdp-act",
+     "title": "[Analysis] Exemptions under the DPDP Act \u2013 Section 17 Partial and Full Exemptions | Startups | State Bodies | Research | Children\u2019s Data",
+     "domain": "taxmann.com",
+     "snippet": "Nov 15, 2026 \u00b7 Exemptions under the DPDP Act explained: what section 17 switches off for legal claims, mergers, State bodies, research and startups, and what stays.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:17:11.260+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://indiankanoon.org/doc/39355046/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:17:11.260+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_90f25613da",
+     "url": "https://indiankanoon.org/doc/39355046/",
+     "title": "Indian Kanoon - Search engine for Indian Law",
+     "domain": "indiankanoon.org",
+     "snippet": "(5) The Central Government may, before expiry of five years from the date of commencement of this Act, by notification, declare that any provision of thisAct shall not apply to such Data Fiduciary or classes of Data Fiduciaries for such period as may be specified in the notification.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:17:11.260+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.dpdpa.com/dpdpa2023/chapter-4/section17.html",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:17:11.260+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_ee12a8cbc0",
+     "url": "https://www.dpdpa.com/dpdpa2023/chapter-4/section17.html",
+     "title": "SECTION 17 | LEGAL INTERPRETATION",
+     "domain": "dpdpa.com",
+     "snippet": "Section 17 carves out exemptions - situations where DPDPA's stringent requirements DON'T apply. What Exemptions Mean: Normally, processing personal data requires: With Exemptions: Some or ALL of these requirements are WAIVED for specific purposes. Why Exemptions Exist: Certain legitimate activities ",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:17:12.904+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What are the penalties and financial fines for non-compliance or data breaches under the Digital Personal Data Protection Act, 2023?",
+    "results": 0,
+    "cached": false
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:17:12.904+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 0,
+    "sources": 0,
+    "seconds": 26.29
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:17:13.473+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.1",
+     "subquestion_id": "q4",
+     "claim": "The Central Government may notify certain Data Fiduciaries or classes of Data Fiduciaries, including startups, to be exempt from specific provisions such as sections 5, 8(3), 8(7), 10, and 11, considering the volume and nature of personal data processed.",
+     "quote": "The Central Government may, having regard to the volume and nature of personal data processed, notify certain Data Fiduciaries or class of Data Fiduciaries, including startups, as Data Fiduciaries to whom the provisions of section 5, sub-sections (3) and (7) of section 8 and sections 10 and 11 shall not apply.",
+     "source_id": "s_90f25613da",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:17:13.473+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.2",
+     "subquestion_id": "q4",
+     "claim": "For the purposes of startup exemptions under the Act, a 'startup' is defined as a private limited company, partnership firm, or limited liability partnership incorporated in India and recognized as such according to the notified criteria.",
+     "quote": "Explanation.\u2014For the purposes of this sub-section, the term \u201cstartup\u201d means a private limited company or a partnership firm or a limited liability partnership incorporated in India, which is eligible to be and is recognised as such in accordance with the criteria and process notified by the department to which matters relating to startups are allocated in the Central Government.",
+     "source_id": "s_90f25613da",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:17:13.473+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.3",
+     "subquestion_id": "q4",
+     "claim": "The provisions of the Act do not apply to the processing of personal data by State instrumentalities notified by the Central Government in the interests of sovereignty, security, public order, friendly relations with foreign states, or preventing incitement to cognizable offences.",
+     "quote": "The provisions of this Act shall not apply in respect of the processing of personal data\u2014 (a) by such instrumentality of the State as the Central Government may notify, in the interests of sovereignty and integrity of India, security of the State, friendly relations with foreign States, maintenance of public order or preventing incitement to any cognizable offence relating to any of these, and the processing by the Central Government of any personal data that such instrumentality may furnish to it;",
+     "source_id": "s_90f25613da",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:17:13.473+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.4",
+     "subquestion_id": "q4",
+     "claim": "For processing undertaken by the State or its instrumentalities, specific obligations like sections 8(7), 12(3), and 12(2) (where no decision affecting the Data Principal is made) do not apply.",
+     "quote": "In respect of processing by the State or any instrumentality of the State, the provisions of sub-section (7) of section 8 and sub-section (3) of section 12 and, where such processing is for a purpose that does not include making of a decision that affects the Data Principal, sub-section (2) of section 12 shall not apply.",
+     "source_id": "s_90f25613da",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:17:13.473+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 3746,
+    "completion_tokens": 677,
+    "llm_calls": 1,
+    "cost_usd": 0.002816
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:17:13.473+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 4,
+    "sources": 3,
+    "seconds": 26.86
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:17:13.480+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that a Data Fiduciary shall be responsible for complying with the provisions of the Act irrespective of any agreement or failure of a Data Principal."
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms a Data Fiduciary may engage a Data Processor only under a valid contract."
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote specifies that personal data likely to be used for decisions affecting the Data Principal or disclosed to another Data Fiduciary must be ensured for completeness, accuracy, and consistency."
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly matches the claim regarding technical and organizational measures."
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports that the Data Fiduciary must protect personal data by taking reasonable security safeguards to prevent a personal data breach."
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.6",
+    "verdict": "supported",
+    "verdict_reason": "The quote states that in the event of a breach, the Data Fiduciary shall give the Board and each affected Data Principal intimation of such breach."
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.7",
+    "verdict": "supported",
+    "verdict_reason": "The quote clearly states the erasure obligations upon consent withdrawal or when the purpose is no longer served, unless retention is necessary for law."
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.8",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms the publication of business contact information of a Data Protection Officer or person able to answer questions."
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "partial",
+    "verdict_reason": "The quote mentions Chapter III and lists rights, but cuts off before completing the fourth right (nomination) explicitly."
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote lists the entitlements of data principals regarding summaries, purposes, recipients, and details of rights/mechanisms."
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports correction of inaccurate data and completion of incomplete data."
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports erasure when purpose is fulfilled or consent withdrawn, unless required by law."
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports readily available grievance redressal and a response period not exceeding ninety days."
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.6",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the right to nominate another person in case of death or incapacity."
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.7",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms the duty to submit legitimate complaints and mentions penalties for false complaints."
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.8",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that the DPDP Act does not give a right to data portability, a right to object to processing, or a right to restriction of processing."
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim regarding the Central Government's power to notify certain Data Fiduciaries including startups to be exempt from sections 5, 8(3), 8(7), 10, and 11 based on the volume and nature of personal data."
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote provides the exact definition of a 'startup' as a private limited company, partnership firm, or limited liability partnership incorporated in India and recognized according to notified criteria."
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the claim that the Act's provisions do not apply to processing by State instrumentalities notified by the Central Government in the specified interests."
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:17:15.544+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote clearly details that sections 8(7), 12(3), and 12(2) (under the specified condition) do not apply to processing by the State or its instrumentalities."
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:17:16.705+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 3306,
+    "completion_tokens": 1151,
+    "llm_calls": 3,
+    "cost_usd": 0.003869
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:17:16.705+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 19,
+    "partial": 1,
+    "unsupported": 0,
+    "requeries": [
+     "Digital Personal Data Protection Act 2023 penalties fines schedule non-compliance section"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:17:16.709+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What are the penalties and financial fines for non-compliance or data breaches under the Digital Personal Data Protection Act, 2023?",
+     "rationale": "Important for assessing the enforcement mechanism and the severity of consequences for violating the law."
+    },
+    "query": "Digital Personal Data Protection Act 2023 penalties fines schedule non-compliance section",
+    "round": 1
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:17:26.729+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "Digital Personal Data Protection Act 2023 penalties fines schedule non-compliance section",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:17:28.124+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.miniorange.com/blog/dpdp-act-non-compliance-penalties/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:17:28.124+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_f0256f62bf",
+     "url": "https://www.miniorange.com/blog/dpdp-act-non-compliance-penalties/",
+     "title": "DPDP Act Penalties: What Are the Fines for Non-Compliance?",
+     "domain": "miniorange.com",
+     "snippet": "Jul 28, 2026 \u00b7 Learn the DPDP Act penalty schedule, maximum fines up to \u20b9250 crore, how penalties are calculated, and practical ways to reduce compliance risks.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:17:28.124+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.dpdpa.com/blogs/dpdpa_penalties_explained_50_crore_250_crore_fines.html",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:17:28.124+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_d03cb5652d",
+     "url": "https://www.dpdpa.com/blogs/dpdpa_penalties_explained_50_crore_250_crore_fines.html",
+     "title": "DPDPA Penalties Explained: Rs 50 Crore to Rs 250 Crore Fines",
+     "domain": "dpdpa.com",
+     "snippet": "Feb 1, 2026 \u00b7 Complete guide to DPDPA penalties and fines in India. Understand penalty calculation, aggravating and mitigating factors, case examples, and compliance strategy.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:17:28.124+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.dpdpa.com/theschedule.html",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:17:28.124+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_4cba5a88fe",
+     "url": "https://www.dpdpa.com/theschedule.html",
+     "title": "SECTION 7 | INTERPRETATION",
+     "domain": "dpdpa.com",
+     "snippet": "The Schedule appended to the Digital Personal Data Protection Act, 2023 (India) outlines a structured penalty framework for different categories of non-compliance with the Act\u2019s provisions.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:17:29.973+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.1",
+     "subquestion_id": "q3",
+     "claim": "The maximum financial penalty for failing to implement reasonable security safeguards to prevent personal data breaches under Section 8(5) is up to \u20b9250 crore.",
+     "quote": "Failure to Implement Reasonable Security Safeguards (Section 8(5))\nMaximum Penalty: Up to \u20b9250 Crore",
+     "source_id": "s_f0256f62bf",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:17:29.973+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.2",
+     "subquestion_id": "q3",
+     "claim": "The maximum penalty for failing to notify the Data Protection Board of India and affected Data Principals of a personal data breach under Section 8(6) is up to \u20b9200 crore.",
+     "quote": "Failure to Notify a Personal Data Breach (Section 8(6))\nMaximum Penalty: Up to \u20b9200 Crore",
+     "source_id": "s_f0256f62bf",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:17:29.973+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.3",
+     "subquestion_id": "q3",
+     "claim": "Non-compliance with children's data obligations under Section 9 can attract penalties of up to \u20b9200 crore.",
+     "quote": "Non-Compliance with Children's Data Obligations (Section 9)\nMaximum Penalty: Up to \u20b9200 Crore",
+     "source_id": "s_f0256f62bf",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:17:29.973+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.4",
+     "subquestion_id": "q3",
+     "claim": "Failure to fulfill Significant Data Fiduciary obligations under Section 10 can result in penalties of up to \u20b9150 crore.",
+     "quote": "Failure to Fulfil Significant Data Fiduciary Obligations (Section 10)\nMaximum Penalty: Up to \u20b9150 Crore",
+     "source_id": "s_f0256f62bf",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:17:29.973+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.5",
+     "subquestion_id": "q3",
+     "claim": "Any violation of the DPDP Act or Rules not specifically covered under another penalty category carries a maximum penalty of up to \u20b950 crore.",
+     "quote": "Breach of Other Provisions of the DPDP Act or Rules (Statutory Schedule)\nMaximum Penalty: Up to \u20b950 Crore",
+     "source_id": "s_f0256f62bf",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:17:29.973+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.6",
+     "subquestion_id": "q3",
+     "claim": "A Data Principal who violates their duties under Section 15 (such as providing false information or filing frivolous complaints) may face a penalty of up to \u20b910,000.",
+     "quote": "Violation of the Duties of a Data Principal (Section 15)\nMaximum Penalty: Up to \u20b910,000",
+     "source_id": "s_f0256f62bf",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:17:29.973+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.7",
+     "subquestion_id": "q3",
+     "claim": "The DPDP Act focuses exclusively on monetary penalties and does not prescribe imprisonment or criminal sanctions.",
+     "quote": "- Monetary penalties only: The DPDP Act focuses on financial penalties for non-compliance and does not prescribe imprisonment or criminal sanctions.",
+     "source_id": "s_f0256f62bf",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 95,
+   "ts": "2026-11-30T11:17:29.973+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 4120,
+    "completion_tokens": 670,
+    "llm_calls": 1,
+    "cost_usd": 0.002911
+   }
+  },
+  {
+   "seq": 96,
+   "ts": "2026-11-30T11:17:29.973+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 7,
+    "sources": 3,
+    "seconds": 13.26
+   }
+  },
+  {
+   "seq": 97,
+   "ts": "2026-11-30T11:17:29.977+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 1
+   }
+  },
+  {
+   "seq": 98,
+   "ts": "2026-11-30T11:17:31.264+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states the maximum penalty for Section 8(5) is up to \u20b9250 Crore."
+   }
+  },
+  {
+   "seq": 99,
+   "ts": "2026-11-30T11:17:31.264+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states the maximum penalty for Section 8(6) is up to \u20b9200 Crore."
+   }
+  },
+  {
+   "seq": 100,
+   "ts": "2026-11-30T11:17:31.264+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states the maximum penalty for Section 9 is up to \u20b9200 Crore."
+   }
+  },
+  {
+   "seq": 101,
+   "ts": "2026-11-30T11:17:31.264+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states the maximum penalty for Section 10 is up to \u20b9150 Crore."
+   }
+  },
+  {
+   "seq": 102,
+   "ts": "2026-11-30T11:17:31.264+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports that the breach of other provisions carries a maximum penalty of up to \u20b950 Crore."
+   }
+  },
+  {
+   "seq": 103,
+   "ts": "2026-11-30T11:17:31.264+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.6",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states the maximum penalty for Section 15 is up to \u20b910,000."
+   }
+  },
+  {
+   "seq": 104,
+   "ts": "2026-11-30T11:17:31.264+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.7",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms that the DPDP Act focuses on monetary penalties only and does not prescribe imprisonment."
+   }
+  },
+  {
+   "seq": 105,
+   "ts": "2026-11-30T11:17:31.264+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 909,
+    "completion_tokens": 421,
+    "llm_calls": 1,
+    "cost_usd": 0.001325
+   }
+  },
+  {
+   "seq": 106,
+   "ts": "2026-11-30T11:17:31.264+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 2,
+    "supported": 26,
+    "partial": 1,
+    "unsupported": 0,
+    "requeries": [],
+    "notes": []
+   }
+  },
+  {
+   "seq": 107,
+   "ts": "2026-11-30T11:17:31.269+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 108,
+   "ts": "2026-11-30T11:17:32.561+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# Key"
+   }
+  },
+  {
+   "seq": 109,
+   "ts": "2026-11-30T11:17:32.561+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " provisions of India's Digital Personal Data Protection Act, 2023\n\nIndia'"
+   }
+  },
+  {
+   "seq": 110,
+   "ts": "2026-11-30T11:17:32.561+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "s Digital Personal Data Protection Act, 2023 establishes a comprehensive legal framework governing personal data processing, outlining core"
+   }
+  },
+  {
+   "seq": 111,
+   "ts": "2026-11-30T11:17:32.591+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " responsibilities for data fiduciaries, defined rights and duties for data principals, stringent financial penalties for non-compliance, and specific exemptions for government"
+   }
+  },
+  {
+   "seq": 112,
+   "ts": "2026-11-30T11:17:32.650+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " agencies and startups. The Act focuses exclusively on monetary fines rather than criminal sanctions [5].\n\n## Key findings\n-"
+   }
+  },
+  {
+   "seq": 113,
+   "ts": "2026-11-30T11:17:32.757+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Data fiduciaries are strictly responsible for complying with the Act regardless of any agreements or data principal failures [1].\n"
+   }
+  },
+  {
+   "seq": 114,
+   "ts": "2026-11-30T11:17:32.821+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "- Data principals are granted four primary statutory rights: access, correction/erasure, grievance redressal, and nomination [2]."
+   }
+  },
+  {
+   "seq": 115,
+   "ts": "2026-11-30T11:17:32.891+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "\n- Penalties for data fiduciaries failing to implement reasonable security safeguards can reach up to 250 crore rupees [5]."
+   }
+  },
+  {
+   "seq": 116,
+   "ts": "2026-11-30T11:17:32.966+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "\n- Data principals can face penalties of up to 10,000 rupees for violating their statutory duties, such as filing"
+   }
+  },
+  {
+   "seq": 117,
+   "ts": "2026-11-30T11:17:33.075+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " false or frivolous complaints [4][5].\n- The Central Government may exempt specific data fiduciaries, including startups"
+   }
+  },
+  {
+   "seq": 118,
+   "ts": "2026-11-30T11:17:33.146+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", from certain provisions of the Act [6].\n- State instrumentalities may be exempted from the Act's provisions in the interest"
+   }
+  },
+  {
+   "seq": 119,
+   "ts": "2026-11-30T11:17:33.222+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of national security, public order, and the sovereignty of India [6].\n\n## Core obligations of data fiduciaries\nData"
+   }
+  },
+  {
+   "seq": 120,
+   "ts": "2026-11-30T11:17:33.324+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " fiduciaries bear the ultimate responsibility for adhering to the Digital Personal Data Protection Act, irrespective of agreements or whether data processors"
+   }
+  },
+  {
+   "seq": 121,
+   "ts": "2026-11-30T11:17:33.366+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " are involved under valid contracts [1]. Fiduciaries must maintain the completeness, accuracy, and consistency of personal data when used for"
+   }
+  },
+  {
+   "seq": 122,
+   "ts": "2026-11-30T11:17:33.460+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " decisions affecting a data principal or when shared with other fiduciaries [1]. They are required to deploy appropriate technical and organizational measures alongside"
+   }
+  },
+  {
+   "seq": 123,
+   "ts": "2026-11-30T11:17:33.530+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " reasonable security safeguards to prevent personal data breaches [1]. \n\nIf a data breach occurs, fiduciaries must notify both"
+   }
+  },
+  {
+   "seq": 124,
+   "ts": "2026-11-30T11:17:33.631+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the Data Protection Board and every affected data principal [1]. Fiduciaries must erase personal data once consent is withdrawn or the"
+   }
+  },
+  {
+   "seq": 125,
+   "ts": "2026-11-30T11:17:33.723+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " purpose is served, unless retention is mandated by law, and they must publish contact details for a Data Protection Officer or designated"
+   }
+  },
+  {
+   "seq": 126,
+   "ts": "2026-11-30T11:17:33.803+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " representative [1].\n\n## Rights and duties of data principals\nThe Act outlines four main statutory rights for data principals: accessing information"
+   }
+  },
+  {
+   "seq": 127,
+   "ts": "2026-11-30T11:17:33.865+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " about processed data and shared entities, correcting and erasing data, obtaining grievance redressal, and nominating an individual to exercise their rights"
+   }
+  },
+  {
+   "seq": 128,
+   "ts": "2026-11-30T11:17:33.925+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " in case of death or incapacity [2][3][4]. Grievances must be addressed by fiduciaries within"
+   }
+  },
+  {
+   "seq": 129,
+   "ts": "2026-11-30T11:17:34.019+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " a published timeframe not exceeding ninety days [2]. Notably, the Act does not provide rights to data portability, processing objection"
+   }
+  },
+  {
+   "seq": 130,
+   "ts": "2026-11-30T11:17:34.112+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", or processing restriction [2]. \n\nIn exchange, data principals have explicit duties under Section 15, which"
+   }
+  },
+  {
+   "seq": 131,
+   "ts": "2026-11-30T11:17:34.173+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " include submitting only legitimate complaints and avoiding false or frivolous claims to prevent potential penalties [4].\n\n## Penalties and financial fines\n"
+   }
+  },
+  {
+   "seq": 132,
+   "ts": "2026-11-30T11:17:34.251+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "The legislation relies purely on financial penalties without prescribing criminal sanctions or imprisonment [5]. Maximum financial fines vary based on the specific violation:"
+   }
+  },
+  {
+   "seq": 133,
+   "ts": "2026-11-30T11:17:34.302+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "\n- Failing to implement reasonable security safeguards can incur penalties up to 250 crore rupees [5].\n-"
+   }
+  },
+  {
+   "seq": 134,
+   "ts": "2026-11-30T11:17:34.359+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Failing to notify the Data Protection Board and affected data principals of a breach or violating children's data obligations can result in fines"
+   }
+  },
+  {
+   "seq": 135,
+   "ts": "2026-11-30T11:17:34.442+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " up to 200 crore rupees [5].\n- Failing to fulfill Significant Data Fiduciary obligations carries penalties up to 15"
+   }
+  },
+  {
+   "seq": 136,
+   "ts": "2026-11-30T11:17:34.536+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "0 crore rupees [5].\n- Breaching other general provisions of the Act or its rules can cost up to "
+   }
+  },
+  {
+   "seq": 137,
+   "ts": "2026-11-30T11:17:34.622+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "50 crore rupees [5].\n- Data principals who violate their duties by submitting false or frivolous information face penalties up to 10,"
+   }
+  },
+  {
+   "seq": 138,
+   "ts": "2026-11-30T11:17:34.724+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "000 rupees [5].\n\n## Exemptions and special provisions for government agencies and startups\nThe Central Government may notify"
+   }
+  },
+  {
+   "seq": 139,
+   "ts": "2026-11-30T11:17:34.799+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " specific classes of data fiduciaries, including startups, to be exempt from certain operational provisions based on the volume and nature of the personal data they"
+   }
+  },
+  {
+   "seq": 140,
+   "ts": "2026-11-30T11:17:34.884+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " process [6]. Startups are defined under the Act as eligible private limited companies, partnership firms, or limited liability partnerships"
+   }
+  },
+  {
+   "seq": 141,
+   "ts": "2026-11-30T11:17:34.989+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " incorporated and recognized in India [6]. \n\nFurthermore, the Act's provisions do not apply to state instrumentalities"
+   }
+  },
+  {
+   "seq": 142,
+   "ts": "2026-11-30T11:17:35.044+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " notified by the Central Government when processing data in the interest of India's sovereignty, security, public order, friendly foreign"
+   }
+  },
+  {
+   "seq": 143,
+   "ts": "2026-11-30T11:17:35.133+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " relations, or the prevention of cognizable offenses [6]. Additional exemptions apply to the State regarding specific data retention and erasure obligations when processing data"
+   }
+  },
+  {
+   "seq": 144,
+   "ts": "2026-11-30T11:17:35.251+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " for purposes that do not involve making a decision affecting the data principal [6].\n\n## Gaps and caveats\nThe provided"
+   }
+  },
+  {
+   "seq": 145,
+   "ts": "2026-11-30T11:17:35.310+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " evidence does not detail the specific criteria or thresholds used by the Central Government to determine which startups qualify for exemptions. Additionally, while"
+   }
+  },
+  {
+   "seq": 146,
+   "ts": "2026-11-30T11:17:35.408+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the evidence outlines the maximum financial penalties for various infractions, it does not specify the adjudication process or criteria the Data Protection Board uses to determine"
+   }
+  },
+  {
+   "seq": 147,
+   "ts": "2026-11-30T11:17:35.462+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the final penalty amounts within those statutory limits."
+   }
+  },
+  {
+   "seq": 148,
+   "ts": "2026-11-30T11:17:35.540+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 3185,
+    "completion_tokens": 976,
+    "llm_calls": 1,
+    "cost_usd": 0.003396
+   }
+  },
+  {
+   "seq": 149,
+   "ts": "2026-11-30T11:17:35.540+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.867,
+    "dropped_citations": 0,
+    "sources": 6
+   }
+  }
+ ]
+}

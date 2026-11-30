@@ -1,0 +1,1517 @@
+{
+ "question": "What are the key dates and changes in PCI DSS version 4.0?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is the official release date of PCI DSS version 4.0 and when did PCI DSS version 3.2.1 officially retire?",
+   "rationale": "Establishes the primary timeline and lifecycle dates for the transition to PCI DSS v4.0."
+  },
+  {
+   "id": "q2",
+   "question": "What are the key structural and technical changes introduced in PCI DSS version 4.0 compared to version 3.2.1?",
+   "rationale": "Identifies the major security requirements, customized approach, and framework updates in the new standard."
+  },
+  {
+   "id": "q3",
+   "question": "What are the key milestone dates and phased deadlines for implementing future-dated requirements in PCI DSS version 4.0?",
+   "rationale": "Details the specific compliance deadlines and grace periods for organizations adopting the v4.0 requirements."
+  }
+ ],
+ "sources": {
+  "s_a57e9219f5": {
+   "id": "s_a57e9219f5",
+   "url": "https://www.pcisecuritystandards.org/about_us/press_releases/securing-the-future-of-payments-pci-ssc-publishes-pci-data-security-standard-v4-0/",
+   "title": "Securing the Future of Payments: PCI SSC Publishes PCI Data Security Standard v4.0",
+   "domain": "pcisecuritystandards.org",
+   "snippet": "Mar 31, 2022 \u00b7 To provide organizations time to understand the changes in version 4.0 and implement any updates needed, the current version of PCI DSS, v3.2.1, will remain active for two years until it is retired on 31 March 2024.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_17879e7087": {
+   "id": "s_17879e7087",
+   "url": "https://docs.tenable.com/cyber-exposure-studies/pci-dss/Content/Overview.htm",
+   "title": "PCI DSS v4.0 Overview",
+   "domain": "docs.tenable.com",
+   "snippet": "Jul 17, 2026 \u00b7 PCI DSS version 3.2.1 was officially retired on March 31, 2024 and version 4.0 became the industry standard moving forward. On March 31, 2025 all version 4.0 requirements will become mandatory.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_9033bec497": {
+   "id": "s_9033bec497",
+   "url": "https://www.nccgroup.com/pci-dss-v40-explained/",
+   "title": "PCI DSS v4.0 Explained",
+   "domain": "nccgroup.com",
+   "snippet": "Jul 11, 2022 \u00b7 PCI DSS v3.2.1 and PCI DSS v4.0 are valid until March 31, 2024, when the older version expires. It's crucial that you weigh the pros and cons of updating now versus later, but we always recommend starting the transition as soon as possible.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_acd6f79458": {
+   "id": "s_acd6f79458",
+   "url": "https://www.pcicompliance.com/pci-dss-3-2-1-vs-4-0/",
+   "title": "PCI DSS 3.2.1 vs 4.0: Key Changes Explained",
+   "domain": "pcicompliance.com",
+   "snippet": "Jan 30, 2026 \u00b7 This comparison examines the key changes, new requirements, and strategic implications of upgrading from PCI DSS 3.2.1 to 4.0. Whether you\u2019re currently compliant with version 3.2.1 or planning your compliance strategy, this guide will help you navigate the transition.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_25186c3084": {
+   "id": "s_25186c3084",
+   "url": "https://cloudsecurityalliance.org/articles/pci-dss-3-2-vs-4-0-understanding-the-difference-and-how-to-prepare-for-the-updated-version",
+   "title": "PCI DSS 3.2 vs. 4.0\u2014Understanding the Difference | CSA",
+   "domain": "cloudsecurityalliance.org",
+   "snippet": "Jan 22, 2024 \u00b7 We encourage you to review the changes in the official PCI DSS 4.0 document from the PCI Security Standards Council (SSC) to fully understand the changes and what steps you need to take to be prepared for and implement version 4.0.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_d38a96f659": {
+   "id": "s_d38a96f659",
+   "url": "https://accorppartners.com/blogs/pci-dss/pci-dss-v40-vs-v321-everything-you-need-to-know",
+   "title": "PCI DSS v4.0 vs v3.2.1: Key Differences & Transition Guide",
+   "domain": "accorppartners.com",
+   "snippet": "The biggest difference is that PCI DSS v4.0 focuses more on continuous security and customised risk-based controls instead of checkbox compliance. Version 3.2.1 mainly emphasised fixed technical requirements. The newer framework gives businesses flexibility in how they meet PCI DSS compliance rules ",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_82463eee2f": {
+   "id": "s_82463eee2f",
+   "url": "https://www.pcicompliance.com/pci-dss-4-0-timeline/",
+   "title": "Mastering PCI DSS 4.0: Key Dates & Compliance Steps",
+   "domain": "pcicompliance.com",
+   "snippet": "Dec 18, 2025 \u00b7 This comprehensive guide will walk you through the critical dates, new requirements, and implementation strategies you need to know. You\u2019ll learn how to develop a realistic compliance timeline, avoid common pitfalls, and leverage available resources to ensure your organization meets a",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_cc4194db27": {
+   "id": "s_cc4194db27",
+   "url": "https://topfloorsecurity.com/insights/pci-dss-v4-future-dated-requirements/",
+   "title": "PCI DSS v4.0 Future-Dated Requirements Guide",
+   "domain": "topfloorsecurity.com",
+   "snippet": "Feb 20, 2026 \u00b7 As of March 31, 2025, every future-dated requirement is now mandatory. There is no additional grace period. Qualified Security Assessors (QSAs) are required to evaluate these requirements during assessments, and non-compliance will result in findings.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_ea9631f574": {
+   "id": "s_ea9631f574",
+   "url": "https://blog.rsisecurity.com/pci-dss-4-0-timeline-when-do-you-need-to-comply/",
+   "title": "PCI DSS 4.0 Timeline: When Do You Need to Comply?",
+   "domain": "blog.rsisecurity.com",
+   "snippet": "The official release date of PCI DSS v4.0 draftwas March 31, 2022, but the compliance deadlineallows for the time needed to make the transition to the new requirements. PCI DSS v3.2.1 will remain active until March 31, 2024, giving organizations two years to learn and implement the new standards. Af",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "PCI DSS version 4.0 was officially published and released on March 31, 2022.",
+   "quote": "WAKEFIELD, Mass., 31 March 2022 \u2014 Today, the PCI Security Standards Council (PCI SSC), a global payment security forum, published version 4.0 of the PCI Data Security Standard (PCI DSS).",
+   "source_id": "s_a57e9219f5",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly confirms PCI DSS version 4.0 was published on March 31, 2022."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "PCI DSS version 3.2.1 officially retired on March 31, 2024.",
+   "quote": "PCI DSS version 3.2.1 was officially retired on March 31, 2024 and version 4.0 became the industry standard moving forward.",
+   "source_id": "s_17879e7087",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote clearly states PCI DSS version 3.2.1 officially retired on March 31, 2024."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "PCI DSS 4.0 introduces a customized approach alongside the traditional defined approach for implementing security controls.",
+   "quote": "Implementation Approach | Defined approach only | Defined + Customized approaches",
+   "source_id": "s_acd6f79458",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote lists the implementation approaches as 'Defined approach only' and 'Defined + Customized approaches', but doesn't fully spell out the claim text without inference."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "PCI DSS 4.0 extends multi-factor authentication requirements to all access to the cardholder data environment, including local console access.",
+   "quote": "While 3.2.1 required multi-factor authentication for remote access to the cardholder data environment, 4.0 extends MFA requirements to all access to the CDE, including local console access.",
+   "source_id": "s_acd6f79458",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim regarding extending MFA requirements to all access to the CDE including local console access."
+  },
+  {
+   "id": "q2.r0.3",
+   "subquestion_id": "q2",
+   "claim": "PCI DSS version 4.0 increases the password length requirement from eight to 12 characters compared to version 3.2.",
+   "quote": "Updated password requirements, including increasing password length requirements from eight to 12 characters;",
+   "source_id": "s_25186c3084",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly supports increasing password length requirements from eight to 12 characters."
+  },
+  {
+   "id": "q2.r0.4",
+   "subquestion_id": "q2",
+   "claim": "PCI DSS 4.0 shifts focus from point-in-time annual compliance assessments to an emphasis on continuous security and monitoring.",
+   "quote": "PCI DSS 3.2: Compliance is viewed from a point-in-time assessment. - PCI DSS 4.0: Encourages continuous security and monitoring, highlighting that compliance is an ongoing process, not just an annual audit.",
+   "source_id": "s_25186c3084",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote highlights continuous security and monitoring as an ongoing process compared to a point-in-time assessment."
+  },
+  {
+   "id": "q2.r0.5",
+   "subquestion_id": "q2",
+   "claim": "Version 4.0 deprecates SSL and early TLS versions, requiring organizations to implement TLS 1.2 or higher, with TLS 1.3 recommended.",
+   "quote": "Organizations must implement TLS 1.2 or higher, with TLS 1.3 recommended.",
+   "source_id": "s_acd6f79458",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote mentions implementing TLS 1.2 or higher with TLS 1.3 recommended, but does not explicitly mention the deprecation of SSL and early TLS versions."
+  },
+  {
+   "id": "q2.r0.6",
+   "subquestion_id": "q2",
+   "claim": "PCI DSS 4.0 introduces requirements for authenticated vulnerability scanning and more frequent testing of critical systems compared to annual penetration testing.",
+   "quote": "PCI DSS 4.0 introduces requirements for authenticated vulnerability scanning and more frequent testing of critical systems.",
+   "source_id": "s_acd6f79458",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote mentions authenticated vulnerability scanning and more frequent testing, but does not mention penetration testing."
+  },
+  {
+   "id": "q2.r0.7",
+   "subquestion_id": "q2",
+   "claim": "PCI DSS 4.0 provides specific guidance for cloud environments, containerized applications, microservices, and serverless computing.",
+   "quote": "The standard recognizes containerized applications, microservices, and serverless computing, providing more specific guidance for these technologies.",
+   "source_id": "s_acd6f79458",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote mentions containerized applications, microservices, and serverless computing and guidance, but omits cloud environments."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "PCI DSS version 4.0 was officially released and published on March 31, 2022.",
+   "quote": "March 31, 2022: PCI DSS 4.0 officially published and available for use",
+   "source_id": "s_82463eee2f",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the release date and publication of PCI DSS 4.0."
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "PCI DSS version 3.2.1 was retired completely and version 4.0 became fully mandatory along with all future-dated requirements on March 31, 2025.",
+   "quote": "As of March 31, 2025, every future-dated requirement is now mandatory. There is no additional grace period.",
+   "source_id": "s_cc4194db27",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote states future-dated requirements became mandatory on March 31, 2025, but does not explicitly mention version 3.2.1 being retired completely."
+  },
+  {
+   "id": "q3.r0.3",
+   "subquestion_id": "q3",
+   "claim": "March 31, 2024 marked the date when PCI DSS 4.0 became the active standard and all new assessments had to use v4.0.",
+   "quote": "March 31, 2024: PCI DSS 4.0 becomes the active standard; new assessments must use v4.0",
+   "source_id": "s_82463eee2f",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms March 31, 2024 as the date PCI DSS 4.0 became the active standard requiring new assessments to use v4.0."
+  }
+ ],
+ "report": {
+  "markdown": "# Key Dates and Changes in PCI DSS Version 4.0\n\nPCI DSS version 4.0 was released on March 31, 2022, to replace the older standard, with version 3.2.1 officially retiring on March 31, 2024. The new version introduces several structural updates, including a customized implementation approach, extended multi-factor authentication requirements, and an emphasis on continuous security rather than point-in-time assessments. All future-dated requirements became fully mandatory when the grace period ended on March 31, 2025.\n\n## Key findings\n- PCI DSS version 4.0 was officially published on March 31, 2022 [1].\n- Version 3.2.1 officially retired on March 31, 2024, at which point version 4.0 became the active standard for new assessments [2][5].\n- The standard introduces a customized implementation approach alongside the traditional defined approach [3].\n- Multi-factor authentication requirements were extended to all access to the cardholder data environment, including local console access [3].\n- Password length requirements were increased from eight to 12 characters [4].\n- All future-dated requirements became fully mandatory as of March 31, 2025 [6].\n\n## Release and Retirement Timeline\nPCI DSS version 4.0 was officially published and released on March 31, 2022 [1]. By March 31, 2024, version 3.2.1 officially retired, and version 4.0 became the active standard requiring all new assessments to use it [2][5]. March 31, 2025, marked the date when every future-dated requirement became completely mandatory with no further grace periods [6].\n\n## Structural and Technical Changes\nVersion 4.0 introduces a customized approach alongside the traditional defined approach for implementing security controls [3]. The standard shifts focus from a point-in-time annual compliance assessment toward continuous security and monitoring [4]. Technical updates include extending multi-factor authentication to all access to the cardholder data environment, such as local console access [3], and increasing the required password length from eight to 12 characters [4]. \n\nAdditionally, version 4.0 deprecates SSL and early TLS, requiring TLS 1.2 or higher while recommending TLS 1.3 [3]. It introduces requirements for authenticated vulnerability scanning and more frequent testing of critical systems [3]. The standard also provides specific guidance for modern architectures, including cloud environments, containerized applications, microservices, and serverless computing [3].\n\n## Gaps and caveats\nThe provided evidence does not detail intermediate milestone deadlines between March 2022 and March 2025 for specific future-dated requirements, other than the general final deadline. Additionally, the exact specifics of how the customized approach operates are not deeply elaborated beyond its introduction alongside the defined approach.",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_a57e9219f5",
+    "url": "https://www.pcisecuritystandards.org/about_us/press_releases/securing-the-future-of-payments-pci-ssc-publishes-pci-data-security-standard-v4-0/",
+    "title": "Securing the Future of Payments: PCI SSC Publishes PCI Data Security Standard v4.0",
+    "domain": "pcisecuritystandards.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "WAKEFIELD, Mass., 31 March 2022 \u2014 Today, the PCI Security Standards Council (PCI SSC), a global payment security forum, published version 4.0 of the PCI Data Security Standard (PCI DSS)."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_17879e7087",
+    "url": "https://docs.tenable.com/cyber-exposure-studies/pci-dss/Content/Overview.htm",
+    "title": "PCI DSS v4.0 Overview",
+    "domain": "docs.tenable.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "PCI DSS version 3.2.1 was officially retired on March 31, 2024 and version 4.0 became the industry standard moving forward."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_acd6f79458",
+    "url": "https://www.pcicompliance.com/pci-dss-3-2-1-vs-4-0/",
+    "title": "PCI DSS 3.2.1 vs 4.0: Key Changes Explained",
+    "domain": "pcicompliance.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Implementation Approach | Defined approach only | Defined + Customized approaches",
+     "While 3.2.1 required multi-factor authentication for remote access to the cardholder data environment, 4.0 extends MFA requirements to all access to the CDE, including local console access.",
+     "Organizations must implement TLS 1.2 or higher, with TLS 1.3 recommended.",
+     "PCI DSS 4.0 introduces requirements for authenticated vulnerability scanning and more frequent testing of critical systems.",
+     "The standard recognizes containerized applications, microservices, and serverless computing, providing more specific guidance for these technologies."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_25186c3084",
+    "url": "https://cloudsecurityalliance.org/articles/pci-dss-3-2-vs-4-0-understanding-the-difference-and-how-to-prepare-for-the-updated-version",
+    "title": "PCI DSS 3.2 vs. 4.0\u2014Understanding the Difference | CSA",
+    "domain": "cloudsecurityalliance.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "Updated password requirements, including increasing password length requirements from eight to 12 characters;",
+     "PCI DSS 3.2: Compliance is viewed from a point-in-time assessment. - PCI DSS 4.0: Encourages continuous security and monitoring, highlighting that compliance is an ongoing process, not just an annual audit."
+    ]
+   },
+   {
+    "n": 5,
+    "source_id": "s_82463eee2f",
+    "url": "https://www.pcicompliance.com/pci-dss-4-0-timeline/",
+    "title": "Mastering PCI DSS 4.0: Key Dates & Compliance Steps",
+    "domain": "pcicompliance.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "March 31, 2022: PCI DSS 4.0 officially published and available for use",
+     "March 31, 2024: PCI DSS 4.0 becomes the active standard; new assessments must use v4.0"
+    ]
+   },
+   {
+    "n": 6,
+    "source_id": "s_cc4194db27",
+    "url": "https://topfloorsecurity.com/insights/pci-dss-v4-future-dated-requirements/",
+    "title": "PCI DSS v4.0 Future-Dated Requirements Guide",
+    "domain": "topfloorsecurity.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "As of March 31, 2025, every future-dated requirement is now mandatory. There is no additional grace period."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.75,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 14395,
+  "completion_tokens": 2640,
+  "llm_calls": 6,
+  "cost_usd": 0.010918
+ },
+ "tool_calls": 12,
+ "notes": [],
+ "latency_s": 15.28,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:19:17.914+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:19:19.249+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 282,
+    "completion_tokens": 233,
+    "llm_calls": 1,
+    "cost_usd": 0.000667
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:19:19.249+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 3
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:19:19.257+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is the official release date of PCI DSS version 4.0 and when did PCI DSS version 3.2.1 officially retire?",
+      "rationale": "Establishes the primary timeline and lifecycle dates for the transition to PCI DSS v4.0."
+     },
+     {
+      "id": "q2",
+      "question": "What are the key structural and technical changes introduced in PCI DSS version 4.0 compared to version 3.2.1?",
+      "rationale": "Identifies the major security requirements, customized approach, and framework updates in the new standard."
+     },
+     {
+      "id": "q3",
+      "question": "What are the key milestone dates and phased deadlines for implementing future-dated requirements in PCI DSS version 4.0?",
+      "rationale": "Details the specific compliance deadlines and grace periods for organizations adopting the v4.0 requirements."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:19:19.261+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is the official release date of PCI DSS version 4.0 and when did PCI DSS version 3.2.1 officially retire?",
+     "rationale": "Establishes the primary timeline and lifecycle dates for the transition to PCI DSS v4.0."
+    },
+    "query": "What is the official release date of PCI DSS version 4.0 and when did PCI DSS version 3.2.1 officially retire?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:19:19.261+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "What are the key structural and technical changes introduced in PCI DSS version 4.0 compared to version 3.2.1?",
+     "rationale": "Identifies the major security requirements, customized approach, and framework updates in the new standard."
+    },
+    "query": "What are the key structural and technical changes introduced in PCI DSS version 4.0 compared to version 3.2.1?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:19:19.261+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What are the key milestone dates and phased deadlines for implementing future-dated requirements in PCI DSS version 4.0?",
+     "rationale": "Details the specific compliance deadlines and grace periods for organizations adopting the v4.0 requirements."
+    },
+    "query": "What are the key milestone dates and phased deadlines for implementing future-dated requirements in PCI DSS version 4.0?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:19:21.119+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "What are the key structural and technical changes introduced in PCI DSS version 4.0 compared to version 3.2.1?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:19:21.132+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is the official release date of PCI DSS version 4.0 and when did PCI DSS version 3.2.1 officially retire?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:19:23.409+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.pcisecuritystandards.org/about_us/press_releases/securing-the-future-of-payments-pci-ssc-publishes-pci-data-security-standard-v4-0/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:19:23.409+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_a57e9219f5",
+     "url": "https://www.pcisecuritystandards.org/about_us/press_releases/securing-the-future-of-payments-pci-ssc-publishes-pci-data-security-standard-v4-0/",
+     "title": "Securing the Future of Payments: PCI SSC Publishes PCI Data Security Standard v4.0",
+     "domain": "pcisecuritystandards.org",
+     "snippet": "Mar 31, 2022 \u00b7 To provide organizations time to understand the changes in version 4.0 and implement any updates needed, the current version of PCI DSS, v3.2.1, will remain active for two years until it is retired on 31 March 2024.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:19:23.409+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://docs.tenable.com/cyber-exposure-studies/pci-dss/Content/Overview.htm",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:19:23.409+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_17879e7087",
+     "url": "https://docs.tenable.com/cyber-exposure-studies/pci-dss/Content/Overview.htm",
+     "title": "PCI DSS v4.0 Overview",
+     "domain": "docs.tenable.com",
+     "snippet": "Jul 17, 2026 \u00b7 PCI DSS version 3.2.1 was officially retired on March 31, 2024 and version 4.0 became the industry standard moving forward. On March 31, 2025 all version 4.0 requirements will become mandatory.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:19:23.409+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.nccgroup.com/pci-dss-v40-explained/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:19:23.409+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_9033bec497",
+     "url": "https://www.nccgroup.com/pci-dss-v40-explained/",
+     "title": "PCI DSS v4.0 Explained",
+     "domain": "nccgroup.com",
+     "snippet": "Jul 11, 2022 \u00b7 PCI DSS v3.2.1 and PCI DSS v4.0 are valid until March 31, 2024, when the older version expires. It's crucial that you weigh the pros and cons of updating now versus later, but we always recommend starting the transition as soon as possible.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:19:24.006+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.pcicompliance.com/pci-dss-3-2-1-vs-4-0/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:19:24.008+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_acd6f79458",
+     "url": "https://www.pcicompliance.com/pci-dss-3-2-1-vs-4-0/",
+     "title": "PCI DSS 3.2.1 vs 4.0: Key Changes Explained",
+     "domain": "pcicompliance.com",
+     "snippet": "Jan 30, 2026 \u00b7 This comparison examines the key changes, new requirements, and strategic implications of upgrading from PCI DSS 3.2.1 to 4.0. Whether you\u2019re currently compliant with version 3.2.1 or planning your compliance strategy, this guide will help you navigate the transition.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:19:24.008+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://cloudsecurityalliance.org/articles/pci-dss-3-2-vs-4-0-understanding-the-difference-and-how-to-prepare-for-the-updated-version",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:19:24.008+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_25186c3084",
+     "url": "https://cloudsecurityalliance.org/articles/pci-dss-3-2-vs-4-0-understanding-the-difference-and-how-to-prepare-for-the-updated-version",
+     "title": "PCI DSS 3.2 vs. 4.0\u2014Understanding the Difference | CSA",
+     "domain": "cloudsecurityalliance.org",
+     "snippet": "Jan 22, 2024 \u00b7 We encourage you to review the changes in the official PCI DSS 4.0 document from the PCI Security Standards Council (SSC) to fully understand the changes and what steps you need to take to be prepared for and implement version 4.0.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:19:24.008+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://accorppartners.com/blogs/pci-dss/pci-dss-v40-vs-v321-everything-you-need-to-know",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:19:24.008+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_d38a96f659",
+     "url": "https://accorppartners.com/blogs/pci-dss/pci-dss-v40-vs-v321-everything-you-need-to-know",
+     "title": "PCI DSS v4.0 vs v3.2.1: Key Differences & Transition Guide",
+     "domain": "accorppartners.com",
+     "snippet": "The biggest difference is that PCI DSS v4.0 focuses more on continuous security and customised risk-based controls instead of checkbox compliance. Version 3.2.1 mainly emphasised fixed technical requirements. The newer framework gives businesses flexibility in how they meet PCI DSS compliance rules ",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:19:25.041+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "PCI DSS version 4.0 was officially published and released on March 31, 2022.",
+     "quote": "WAKEFIELD, Mass., 31 March 2022 \u2014 Today, the PCI Security Standards Council (PCI SSC), a global payment security forum, published version 4.0 of the PCI Data Security Standard (PCI DSS).",
+     "source_id": "s_a57e9219f5",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:19:25.041+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "PCI DSS version 3.2.1 officially retired on March 31, 2024.",
+     "quote": "PCI DSS version 3.2.1 was officially retired on March 31, 2024 and version 4.0 became the industry standard moving forward.",
+     "source_id": "s_17879e7087",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:19:25.041+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 3503,
+    "completion_tokens": 223,
+    "llm_calls": 1,
+    "cost_usd": 0.001608
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:19:25.041+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 5.78
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:19:25.392+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What are the key milestone dates and phased deadlines for implementing future-dated requirements in PCI DSS version 4.0?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:19:25.961+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "PCI DSS 4.0 introduces a customized approach alongside the traditional defined approach for implementing security controls.",
+     "quote": "Implementation Approach | Defined approach only | Defined + Customized approaches",
+     "source_id": "s_acd6f79458",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:19:25.961+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "PCI DSS 4.0 extends multi-factor authentication requirements to all access to the cardholder data environment, including local console access.",
+     "quote": "While 3.2.1 required multi-factor authentication for remote access to the cardholder data environment, 4.0 extends MFA requirements to all access to the CDE, including local console access.",
+     "source_id": "s_acd6f79458",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:19:25.961+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.3",
+     "subquestion_id": "q2",
+     "claim": "PCI DSS version 4.0 increases the password length requirement from eight to 12 characters compared to version 3.2.",
+     "quote": "Updated password requirements, including increasing password length requirements from eight to 12 characters;",
+     "source_id": "s_25186c3084",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:19:25.961+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.4",
+     "subquestion_id": "q2",
+     "claim": "PCI DSS 4.0 shifts focus from point-in-time annual compliance assessments to an emphasis on continuous security and monitoring.",
+     "quote": "PCI DSS 3.2: Compliance is viewed from a point-in-time assessment. - PCI DSS 4.0: Encourages continuous security and monitoring, highlighting that compliance is an ongoing process, not just an annual audit.",
+     "source_id": "s_25186c3084",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:19:25.961+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.5",
+     "subquestion_id": "q2",
+     "claim": "Version 4.0 deprecates SSL and early TLS versions, requiring organizations to implement TLS 1.2 or higher, with TLS 1.3 recommended.",
+     "quote": "Organizations must implement TLS 1.2 or higher, with TLS 1.3 recommended.",
+     "source_id": "s_acd6f79458",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:19:25.961+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.6",
+     "subquestion_id": "q2",
+     "claim": "PCI DSS 4.0 introduces requirements for authenticated vulnerability scanning and more frequent testing of critical systems compared to annual penetration testing.",
+     "quote": "PCI DSS 4.0 introduces requirements for authenticated vulnerability scanning and more frequent testing of critical systems.",
+     "source_id": "s_acd6f79458",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:19:25.961+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.7",
+     "subquestion_id": "q2",
+     "claim": "PCI DSS 4.0 provides specific guidance for cloud environments, containerized applications, microservices, and serverless computing.",
+     "quote": "The standard recognizes containerized applications, microservices, and serverless computing, providing more specific guidance for these technologies.",
+     "source_id": "s_acd6f79458",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:19:25.961+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 3878,
+    "completion_tokens": 639,
+    "llm_calls": 1,
+    "cost_usd": 0.002761
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:19:25.961+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 7,
+    "sources": 3,
+    "seconds": 6.7
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:19:27.761+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.pcicompliance.com/pci-dss-4-0-timeline/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:19:27.761+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_82463eee2f",
+     "url": "https://www.pcicompliance.com/pci-dss-4-0-timeline/",
+     "title": "Mastering PCI DSS 4.0: Key Dates & Compliance Steps",
+     "domain": "pcicompliance.com",
+     "snippet": "Dec 18, 2025 \u00b7 This comprehensive guide will walk you through the critical dates, new requirements, and implementation strategies you need to know. You\u2019ll learn how to develop a realistic compliance timeline, avoid common pitfalls, and leverage available resources to ensure your organization meets a",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:19:27.761+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://topfloorsecurity.com/insights/pci-dss-v4-future-dated-requirements/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:19:27.761+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_cc4194db27",
+     "url": "https://topfloorsecurity.com/insights/pci-dss-v4-future-dated-requirements/",
+     "title": "PCI DSS v4.0 Future-Dated Requirements Guide",
+     "domain": "topfloorsecurity.com",
+     "snippet": "Feb 20, 2026 \u00b7 As of March 31, 2025, every future-dated requirement is now mandatory. There is no additional grace period. Qualified Security Assessors (QSAs) are required to evaluate these requirements during assessments, and non-compliance will result in findings.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:19:27.761+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://blog.rsisecurity.com/pci-dss-4-0-timeline-when-do-you-need-to-comply/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:19:27.761+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_ea9631f574",
+     "url": "https://blog.rsisecurity.com/pci-dss-4-0-timeline-when-do-you-need-to-comply/",
+     "title": "PCI DSS 4.0 Timeline: When Do You Need to Comply?",
+     "domain": "blog.rsisecurity.com",
+     "snippet": "The official release date of PCI DSS v4.0 draftwas March 31, 2022, but the compliance deadlineallows for the time needed to make the transition to the new requirements. PCI DSS v3.2.1 will remain active until March 31, 2024, giving organizations two years to learn and implement the new standards. Af",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:19:29.509+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "PCI DSS version 4.0 was officially released and published on March 31, 2022.",
+     "quote": "March 31, 2022: PCI DSS 4.0 officially published and available for use",
+     "source_id": "s_82463eee2f",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:19:29.509+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "PCI DSS version 3.2.1 was retired completely and version 4.0 became fully mandatory along with all future-dated requirements on March 31, 2025.",
+     "quote": "As of March 31, 2025, every future-dated requirement is now mandatory. There is no additional grace period.",
+     "source_id": "s_cc4194db27",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:19:29.509+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.3",
+     "subquestion_id": "q3",
+     "claim": "March 31, 2024 marked the date when PCI DSS 4.0 became the active standard and all new assessments had to use v4.0.",
+     "quote": "March 31, 2024: PCI DSS 4.0 becomes the active standard; new assessments must use v4.0",
+     "source_id": "s_82463eee2f",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:19:29.509+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 4025,
+    "completion_tokens": 307,
+    "llm_calls": 1,
+    "cost_usd": 0.001975
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:19:29.509+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 10.25
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:19:29.514+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly confirms PCI DSS version 4.0 was published on March 31, 2022."
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote clearly states PCI DSS version 3.2.1 officially retired on March 31, 2024."
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "partial",
+    "verdict_reason": "The quote lists the implementation approaches as 'Defined approach only' and 'Defined + Customized approaches', but doesn't fully spell out the claim text without inference."
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim regarding extending MFA requirements to all access to the CDE including local console access."
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly supports increasing password length requirements from eight to 12 characters."
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote highlights continuous security and monitoring as an ongoing process compared to a point-in-time assessment."
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.5",
+    "verdict": "partial",
+    "verdict_reason": "The quote mentions implementing TLS 1.2 or higher with TLS 1.3 recommended, but does not explicitly mention the deprecation of SSL and early TLS versions."
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.6",
+    "verdict": "partial",
+    "verdict_reason": "The quote mentions authenticated vulnerability scanning and more frequent testing, but does not mention penetration testing."
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.7",
+    "verdict": "partial",
+    "verdict_reason": "The quote mentions containerized applications, microservices, and serverless computing and guidance, but omits cloud environments."
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the release date and publication of PCI DSS 4.0."
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.2",
+    "verdict": "partial",
+    "verdict_reason": "The quote states future-dated requirements became mandatory on March 31, 2025, but does not explicitly mention version 3.2.1 being retired completely."
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms March 31, 2024 as the date PCI DSS 4.0 became the active standard requiring new assessments to use v4.0."
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1377,
+    "completion_tokens": 610,
+    "llm_calls": 1,
+    "cost_usd": 0.001938
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:19:31.190+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 7,
+    "partial": 5,
+    "unsupported": 0,
+    "requeries": [],
+    "notes": []
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:19:31.193+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:19:31.827+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# Key"
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:19:31.827+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Dates and Changes in PCI DSS Version 4.0\n\nPCI DSS version 4."
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:19:31.827+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "0 was released on March 31, 2022, to replace the older standard, with version 3.2."
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:19:31.827+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "1 officially retiring on March 31, 2024. The new version introduces several structural updates, including a customized implementation"
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:19:31.827+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " approach, extended multi-factor authentication requirements, and an emphasis on continuous security rather than point-in-time assessments."
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:19:31.867+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " All future-dated requirements became fully mandatory when the grace period ended on March 31, 2025."
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:19:31.919+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "\n\n## Key findings\n- PCI DSS version 4.0 was officially published on March 31, 2022"
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:19:32.019+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " [1].\n- Version 3.2.1 officially retired on March 31, 2024"
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:19:32.085+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", at which point version 4.0 became the active standard for new assessments [2][5].\n- The standard introduces"
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:19:32.141+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " a customized implementation approach alongside the traditional defined approach [3].\n- Multi-factor authentication requirements were extended to all access to the"
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:19:32.202+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " cardholder data environment, including local console access [3].\n- Password length requirements were increased from eight to 12 characters [4]."
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:19:32.259+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "\n- All future-dated requirements became fully mandatory as of March 31, 2025 [6"
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:19:32.318+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "].\n\n## Release and Retirement Timeline\nPCI DSS version 4.0 was officially published and released on March 31,"
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:19:32.378+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " 2022 [1]. By March 31, 2024, version 3."
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:19:32.458+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "2.1 officially retired, and version 4.0 became the active standard requiring all new assessments to use it [2]["
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:19:32.526+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "5]. March 31, 2025, marked the date when every future-dated requirement became completely"
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:19:32.587+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " mandatory with no further grace periods [6].\n\n## Structural and Technical Changes\nVersion 4.0 introduces a customized"
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:19:32.641+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " approach alongside the traditional defined approach for implementing security controls [3]. The standard shifts focus from a point-in-time annual compliance"
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:19:32.700+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " assessment toward continuous security and monitoring [4]. Technical updates include extending multi-factor authentication to all access to the cardholder data environment,"
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:19:32.758+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " such as local console access [3], and increasing the required password length from eight to 12 characters [4]. \n\nAdditionally"
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:19:32.851+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", version 4.0 deprecates SSL and early TLS, requiring TLS 1.2 or higher while recommending TLS 1."
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:19:32.911+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "3 [3]. It introduces requirements for authenticated vulnerability scanning and more frequent testing of critical systems [3]. The standard also"
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:19:33.004+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " provides specific guidance for modern architectures, including cloud environments, containerized applications, microservices, and serverless computing [3].\n\n"
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:19:33.057+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "## Gaps and caveats\nThe provided evidence does not detail intermediate milestone deadlines between March 2022 and March "
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:19:33.119+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "2025 for specific future-dated requirements, other than the general final deadline. Additionally, the exact specifics of how"
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:19:33.175+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the customized approach operates are not deeply elaborated beyond its introduction alongside the defined approach."
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:19:33.185+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1330,
+    "completion_tokens": 628,
+    "llm_calls": 1,
+    "cost_usd": 0.001969
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:19:33.185+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.75,
+    "dropped_citations": 0,
+    "sources": 6
+   }
+  }
+ ]
+}

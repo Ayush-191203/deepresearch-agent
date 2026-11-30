@@ -1,0 +1,2301 @@
+{
+ "question": "What is Corrective Retrieval Augmented Generation (CRAG)?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is the core architecture and workflow of the Corrective Retrieval Augmented Generation (CRAG) framework?",
+   "rationale": "To understand the fundamental design and operational steps of the CRAG model."
+  },
+  {
+   "id": "q2",
+   "question": "How does the evaluator component in CRAG assess the quality of retrieved documents?",
+   "rationale": "To identify the specific mechanism used to classify retrieved information as correct, ambiguous, or incorrect."
+  },
+  {
+   "id": "q3",
+   "question": "What are the specific corrective actions taken by CRAG when retrieved documents are deemed unreliable?",
+   "rationale": "To explain the recovery strategies, such as web searching or knowledge refinement, employed by the system."
+  },
+  {
+   "id": "q4",
+   "question": "How does CRAG improve performance compared to standard RAG systems in benchmark datasets?",
+   "rationale": "To provide evidence of the effectiveness and performance gains of the CRAG approach."
+  }
+ ],
+ "sources": {
+  "s_abfc360c11": {
+   "id": "s_abfc360c11",
+   "url": "https://arxiv.org/abs/2401.15884",
+   "title": "Corrective Retrieval Augmented Generation",
+   "domain": "arxiv.org",
+   "snippet": "Jan 29, 2024 \u00b7 Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered. May 13, 2026 \u00b7 CRAG (Corrective RAG), proposed in 2024, ad",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_bd453b11c5": {
+   "id": "s_bd453b11c5",
+   "url": "https://arxiv.org/abs/2603.16169",
+   "title": "Open-Source Reproduction and Explainability Analysis of Corrective Retrieval Augmented Generation",
+   "domain": "arxiv.org",
+   "snippet": "Mar 17, 2026 \u00b7 Corrective Retrieval Augmented Generation (CRAG) improves the robustness of RAG systems by evaluating retrieved document quality and triggering corrective actions. Sep 3, 2025 \u00b7 Learn what Corrective RAG (CRAG) is, how it works, how to implement it, and why it improves accuracy in ret",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_6e2162a7e3": {
+   "id": "s_6e2162a7e3",
+   "url": "https://aclanthology.org/2026.findings-aacl.151.pdf",
+   "title": "Corrective Retrieval Augmented Generation - ACL Anthology",
+   "domain": "aclanthology.org",
+   "snippet": "To this end, we propose Corrective Retrieval Augmented Generation (CRAG), an autonomous agent that dynamically corrects and refines the retrieval content. Specifically, an agent core is introduced that perceives, decides, and executes in a closed loop.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_4ebf733cd4": {
+   "id": "s_4ebf733cd4",
+   "url": "https://arxiv.org/pdf/2401.15884v1",
+   "title": "Corrective Retrieval Augmented Generation - arXiv.org",
+   "domain": "arxiv.org",
+   "snippet": "In summary, our contributions in this paper are three-fold: 1) This paper studies the scenarios where the retriever returns inaccurate results and, to the best of our knowledge, makes the first attempt to design corrective strategies for RAG to improve its robustness.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_62ed8f0ad5": {
+   "id": "s_62ed8f0ad5",
+   "url": "https://www.geeksforgeeks.org/artificial-intelligence/corrective-retrieval-augmented-generation-crag/",
+   "title": "Corrective Retrieval Augmented Generation (CRAG)",
+   "domain": "geeksforgeeks.org",
+   "snippet": "Oct 9, 2025 \u00b7 CRAG ensures that only validated, accurate and context specific medical information is passed to the LLM. For example, when a doctor asks \u201csafe antibiotic dosage for children under 5,\u201d CRAG filters out irrelevant studies or outdated dosage charts.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_e4e9c49c6f": {
+   "id": "s_e4e9c49c6f",
+   "url": "https://arxiv.org/abs/2406.04744",
+   "title": "CRAG -- Comprehensive RAG Benchmark",
+   "domain": "arxiv.org",
+   "snippet": "Jun 7, 2024 \u00b7 To bridge this gap, we introduce the Comprehensive RAG Benchmark (CRAG), a factual question answering benchmark of 4,409 question-answer pairs and mock APIs to simulate web and Knowledge Graph (KG) search. To bridge this gap, we introduce the Comprehensive RAG Benchmark (CRAG), a factu",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_94bde83b3d": {
+   "id": "s_94bde83b3d",
+   "url": "https://arxiv.org/pdf/2406.04744v1",
+   "title": "CRAG - Comprehensive RAG Benchmark - arXiv.org",
+   "domain": "arxiv.org",
+   "snippet": "In this section, we present the performance of LLMs and RAG systems on CRAG, demonstrating that CRAG has a reasonable level of difficulty and can help draw insights and show directions in developing RAG techniques.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_b6e8f77b54": {
+   "id": "s_b6e8f77b54",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/1435d2d0fca85a84d83ddcb754f58c29-Abstract-Datasets_and_Benchmarks_Track.html",
+   "title": "CRAG - Comprehensive RAG Benchmark",
+   "domain": "proceedings.neurips.cc",
+   "snippet": "To bridge this gap, we introduce the Comprehensive RAG Benchmark (CRAG), a factual question answering benchmark of 4,409 question-answer pairs and mock APIs to simulate web and Knowledge Graph (KG) search.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_ce51e3717e": {
+   "id": "s_ce51e3717e",
+   "url": "https://github.com/gali1/Corrective_Retrieval_Augmented_Generation_-CRAG-/blob/main/README.md",
+   "title": "Corrective_Retrieval_Augmented_Generation_-CRAG-/README.md at main \u00b7 gali1/Corrective_Retrieval_Augmented_Generation_-CRAG-",
+   "domain": "github.com",
+   "snippet": "Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered.",
+   "credibility": 0.6,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "established reference site"
+   ],
+   "fetched": true
+  },
+  "s_52ac64b52f": {
+   "id": "s_52ac64b52f",
+   "url": "https://openreview.net/forum?id=JnWJbrnaUE",
+   "title": "Verifying your browser",
+   "domain": "openreview.net",
+   "snippet": "Sep 25, 2024 \u00b7 Authors propose a cost-effective method to filter, refine and improve documents in RAG. This method can be applied in various RAG pipelines. Detailed experiments show the effectiveness, robustness, efficiency of CRAG. CRAG can not handle the multi-hop QA task.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_7a33df6fac": {
+   "id": "s_7a33df6fac",
+   "url": "https://openreview.net/pdf?id=jzGe7a8Bsh",
+   "title": "Corrective Retrieval Augmented Generation - OpenReview",
+   "domain": "openreview.net",
+   "snippet": "A method named Corrective Retrieval-Augmented Generation (CRAG) is proposed to self-correct the retrieval results and improve the utilization of documents for augmenting generation.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_535cbacc91": {
+   "id": "s_535cbacc91",
+   "url": "https://arxiv.org/pdf/2406.04744",
+   "title": "CRAG \u2013 Comprehensive RAG Benchmark - arXiv.org",
+   "domain": "arxiv.org",
+   "snippet": "In this section, we present the performance of LLMs and RAG systems on CRAG, demonstrating that CRAG has a reasonable level of difficulty and can help draw insights and show directions in developing RAG techniques.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_e7b07d0dfd": {
+   "id": "s_e7b07d0dfd",
+   "url": "https://huggingface.co/papers/2406.04744",
+   "title": "CRAG -- Comprehensive RAG Benchmark",
+   "domain": "huggingface.co",
+   "snippet": "Jun 7, 2024 \u00b7 To bridge this gap, we introduce the Comprehensive RAG Benchmark (CRAG), a factual question answering benchmark of 4,409 question-answer pairs and mock APIs to simulate web and Knowledge Graph (KG) search.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_f41f75367f": {
+   "id": "s_f41f75367f",
+   "url": "https://dl.acm.org/doi/10.5555/3737916.3738251",
+   "title": "CRAG - comprehensive RAG benchmark | Proceedings of the 38th ...",
+   "domain": "dl.acm.org",
+   "snippet": "Dec 10, 2024 \u00b7 To bridge this gap, we introduce the Comprehensive RAG Benchmark (CRAG), a factual question answering benchmark of 4,409 question-answer pairs and mock APIs to simulate web and Knowledge Graph (KG) search.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_d7f5153dd4": {
+   "id": "s_d7f5153dd4",
+   "url": "https://arxiv.org/html/2401.15884",
+   "title": "Corrective Retrieval Augmented Generation",
+   "domain": "arxiv.org",
+   "snippet": "Oct 7, 2024 \u00b7 Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_731fcfc84d": {
+   "id": "s_731fcfc84d",
+   "url": "https://aclanthology.org/2026.findings-aacl.151/",
+   "title": "Corrective Retrieval Augmented Generation",
+   "domain": "aclanthology.org",
+   "snippet": "Nov 5, 2026 \u00b7 To this end, we propose Corrective Retrieval Augmented Generation (CRAG), an autonomous agent that dynamically corrects and refines the retrieval content. Specifically, an agent core is introduced that perceives, decides, and executes in a closed loop.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_779182719f": {
+   "id": "s_779182719f",
+   "url": "https://openreview.net/pdf?id=JnWJbrnaUE",
+   "title": "CORRECTIVE RETRIEVAL AUGMENTED GENERATION",
+   "domain": "openreview.net",
+   "snippet": "ng. To this end, we propose the Corrective Retrieval Augmented Generation (CRAG) to improve the robustness of generat. on. Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which differ",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_8bc806ddd7": {
+   "id": "s_8bc806ddd7",
+   "url": "https://ieeexplore.ieee.org/document/11114027",
+   "title": "Evaluating Accuracy in Large Language Models: Benchmarking ...",
+   "domain": "ieeexplore.ieee.org",
+   "snippet": "The main focus of this technical survey is on correct answers as the key performance indicator (KPI) for comparing two well-known RAG methods: Naive RAG and Corrective retrieval augmented Generation (CRAG).",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_249842bf73": {
+   "id": "s_249842bf73",
+   "url": "https://arxiv.org/html/2401.15884v3",
+   "title": "Corrective Retrieval Augmented Generation",
+   "domain": "arxiv.org",
+   "snippet": "Oct 7, 2024 \u00b7 It can be seen that CRAG still showed competitive performance when the underlying LLMs was changed from SelfRAG-LLaMA2-7b to LLaMA2-hf-7b, while the performance of Self-RAG dropped significantly, even underperforming the standard RAG on several benchmarks.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_1b3ca97abe": {
+   "id": "s_1b3ca97abe",
+   "url": "https://github.com/HuskyInSalt/CRAG/",
+   "title": "Corrective Retrieval Augmented Generation",
+   "domain": "github.com",
+   "snippet": "Although retrieval-augmented generation (RAG) is a practicable complement to LLMs, it relies heavily on the relevance of retrieved documents, raising concerns about how the model behaves if retrieval goes wrong.",
+   "credibility": 0.6,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "established reference site"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "A lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query and return a confidence degree.",
+   "quote": "Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered.",
+   "source_id": "s_abfc360c11",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that the lightweight retrieval evaluator assesses overall quality and returns a confidence degree."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "Large-scale web searches are utilized as an extension for augmenting retrieval results when static corpora return sub-optimal documents.",
+   "quote": "Since retrieval from static and limited corpora can only return sub-optimal documents, large-scale web searches are utilized as an extension for augmenting the retrieval results.",
+   "source_id": "s_abfc360c11",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly matches the claim about static corpora returning sub-optimal documents and large-scale web searches being used for augmentation."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "A decompose-then-recompose algorithm is designed for retrieved documents to selectively focus on key information and filter out irrelevant information.",
+   "quote": "Besides, a decompose-then-recompose algorithm is designed for retrieved documents to selectively focus on key information and filter out irrelevant information in them.",
+   "source_id": "s_abfc360c11",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim regarding the decompose-then-recompose algorithm focusing on key information and filtering out irrelevant information."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "When retrieved documents are deemed incorrect, CRAG conducts a web search to retrieve additional relevant information from the internet.",
+   "quote": "6. Web Search (if Incorrect): If the documents are incorrect, web search is conducted to retrieve additional relevant information from the internet to make the knowledge base dynamic.",
+   "source_id": "s_62ed8f0ad5",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote clearly states that if documents are incorrect, a web search is conducted to retrieve additional relevant information."
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "When retrieved documents are deemed ambiguous, CRAG combines both internal knowledge from the initial retrieval and external knowledge obtained from a web search.",
+   "quote": "7. Combining Knowledge (if Ambiguous): If the documents are ambiguous, it combines both internal knowledge from initial retrieval and external knowledge from web search.",
+   "source_id": "s_62ed8f0ad5",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states that if documents are ambiguous, it combines internal knowledge from initial retrieval and external knowledge from web search."
+  },
+  {
+   "id": "q3.r0.3",
+   "subquestion_id": "q3",
+   "claim": "When retrieved documents are evaluated as correct, CRAG performs actions such as filtering out low quality or outdated documents, re-ranking them, and preventing duplicated results.",
+   "quote": "- Filter: Removes low quality or outdated documents.\n- Rerank: Combines similarity, quality and freshness to reorder docs.\n- Duplication: Prevents repeated or duplicated results.",
+   "source_id": "s_62ed8f0ad5",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly details the actions (filter, rerank, duplication prevention) performed when documents are evaluated."
+  },
+  {
+   "id": "q2.r1.1",
+   "subquestion_id": "q2",
+   "claim": "A lightweight retrieval evaluator is designed in CRAG to assess the overall quality of retrieved documents for a query and return a confidence degree.",
+   "quote": "Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered.",
+   "source_id": "s_ce51e3717e",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly states that a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query and return a confidence degree."
+  },
+  {
+   "id": "q2.r2.1",
+   "subquestion_id": "q2",
+   "claim": "A lightweight retrieval evaluator assesses the overall quality of retrieved documents for a query and returns a confidence degree.",
+   "quote": "Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered.",
+   "source_id": "s_d7f5153dd4",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly states that the lightweight retrieval evaluator assesses the overall quality of retrieved documents and returns a confidence degree."
+  },
+  {
+   "id": "q2.r2.2",
+   "subquestion_id": "q2",
+   "claim": "The confidence degree from the retrieval evaluator triggers different knowledge retrieval actions such as Correct, Incorrect, and Ambiguous.",
+   "quote": "A confidence degree is quantified based on which different knowledge retrieval actions of {Correct, Incorrect, Ambiguous} can be triggered.",
+   "source_id": "s_d7f5153dd4",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms that the confidence degree is used to trigger the specific knowledge retrieval actions of Correct, Incorrect, and Ambiguous."
+  },
+  {
+   "id": "q4.r2.1",
+   "subquestion_id": "q4",
+   "claim": "CRAG significantly improves the performance of standard RAG and state-of-the-art Self-RAG across both short- and long-form generation tasks.",
+   "quote": "Results on four datasets of PopQA (Mallen et al., 2023), Biography (Min et al., 2023), Pub Health (Zhang et al., 2023a), and Arc-Challenge (Bhakthavatsalam et al., 2021) show that CRAG can significantly improve the performance of standard RAG and state-of-the-art Self-RAG, demonstrating its generalizability across both short- and long-form generation tasks.",
+   "source_id": "s_249842bf73",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the claim that CRAG improves performance over standard RAG and Self-RAG across short- and long-form generation tasks."
+  }
+ ],
+ "report": {
+  "markdown": "# What is Corrective Retrieval Augmented Generation (CRAG)?\nCorrective Retrieval Augmented Generation (CRAG) is a framework that uses a lightweight retrieval evaluator and dynamic web searches to assess and correct retrieved documents before generation. It significantly improves upon standard Retrieval Augmented Generation (RAG) and Self-RAG across various short- and long-form generation tasks.\n\n## Key findings\n- A lightweight retrieval evaluator assesses the quality of retrieved documents and yields a confidence degree [1][2][3].\n- Confidence degrees trigger specific knowledge retrieval actions categorized as Correct, Incorrect, and Ambiguous [3].\n- Large-scale web searches are utilized to augment retrieval results when static corpora return sub-optimal documents [1].\n- A decompose-then-recompose algorithm helps filter out irrelevant information and selectively focuses on key data [1].\n- CRAG significantly improves performance compared to standard RAG and Self-RAG across four benchmark datasets [5].\n\n## Core Architecture and Workflow\nThe core architecture of CRAG features a lightweight retrieval evaluator designed to assess overall document quality for a given query and return a confidence degree [1]. Because static and limited corpora often return sub-optimal documents, large-scale web searches are integrated as an extension to augment retrieval results [1]. Additionally, the framework incorporates a decompose-then-recompose algorithm for retrieved documents, which selectively focuses on key information while filtering out irrelevant data [1].\n\n## Evaluator Component and Confidence Actions\nThe evaluator component assesses the quality of retrieved documents for a query and produces a quantified confidence degree [1][2][3]. Based on this confidence degree, different knowledge retrieval actions are triggered [1][2][3]. Specifically, the actions triggered are categorized as Correct, Incorrect, and Ambiguous [3].\n\n## Specific Corrective Actions\nWhen retrieved documents are evaluated as correct, CRAG performs actions including filtering out low quality or outdated documents, re-ranking documents by combining similarity, quality, and freshness, and preventing duplicated results [4]. If documents are deemed incorrect, a web search is conducted to fetch additional relevant information from the internet, making the knowledge base dynamic [4]. If the documents are evaluated as ambiguous, CRAG combines both internal knowledge from the initial retrieval and external knowledge obtained via a web search [4].\n\n## Performance Improvements on Benchmarks\nCRAG demonstrates significant performance improvements over standard RAG and state-of-the-art Self-RAG [5]. Its generalizability has been proven across both short- and long-form generation tasks using four specific datasets: PopQA, Biography, Pub Health, and Arc-Challenge [5].\n\n## Gaps and caveats\nThe provided evidence does not detail the exact internal mathematical mechanisms of the lightweight retrieval evaluator or the decompose-then-recompose algorithm. Furthermore, there are no details on the specific prompt designs or underlying large language models utilized within the framework.",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_abfc360c11",
+    "url": "https://arxiv.org/abs/2401.15884",
+    "title": "Corrective Retrieval Augmented Generation",
+    "domain": "arxiv.org",
+    "credibility_label": "high",
+    "quotes": [
+     "Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered.",
+     "Since retrieval from static and limited corpora can only return sub-optimal documents, large-scale web searches are utilized as an extension for augmenting the retrieval results.",
+     "Besides, a decompose-then-recompose algorithm is designed for retrieved documents to selectively focus on key information and filter out irrelevant information in them."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_ce51e3717e",
+    "url": "https://github.com/gali1/Corrective_Retrieval_Augmented_Generation_-CRAG-/blob/main/README.md",
+    "title": "Corrective_Retrieval_Augmented_Generation_-CRAG-/README.md at main \u00b7 gali1/Corrective_Retrieval_Augmented_Generation_-CRAG-",
+    "domain": "github.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_d7f5153dd4",
+    "url": "https://arxiv.org/html/2401.15884",
+    "title": "Corrective Retrieval Augmented Generation",
+    "domain": "arxiv.org",
+    "credibility_label": "high",
+    "quotes": [
+     "Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered.",
+     "A confidence degree is quantified based on which different knowledge retrieval actions of {Correct, Incorrect, Ambiguous} can be triggered."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_62ed8f0ad5",
+    "url": "https://www.geeksforgeeks.org/artificial-intelligence/corrective-retrieval-augmented-generation-crag/",
+    "title": "Corrective Retrieval Augmented Generation (CRAG)",
+    "domain": "geeksforgeeks.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "6. Web Search (if Incorrect): If the documents are incorrect, web search is conducted to retrieve additional relevant information from the internet to make the knowledge base dynamic.",
+     "7. Combining Knowledge (if Ambiguous): If the documents are ambiguous, it combines both internal knowledge from initial retrieval and external knowledge from web search.",
+     "- Filter: Removes low quality or outdated documents.\n- Rerank: Combines similarity, quality and freshness to reorder docs.\n- Duplication: Prevents repeated or duplicated results."
+    ]
+   },
+   {
+    "n": 5,
+    "source_id": "s_249842bf73",
+    "url": "https://arxiv.org/html/2401.15884v3",
+    "title": "Corrective Retrieval Augmented Generation",
+    "domain": "arxiv.org",
+    "credibility_label": "high",
+    "quotes": [
+     "Results on four datasets of PopQA (Mallen et al., 2023), Biography (Min et al., 2023), Pub Health (Zhang et al., 2023a), and Arc-Challenge (Bhakthavatsalam et al., 2021) show that CRAG can significantly improve the performance of standard RAG and state-of-the-art Self-RAG, demonstrating its generalizability across both short- and long-form generation tasks."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.8,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 16545,
+  "completion_tokens": 2691,
+  "llm_calls": 14,
+  "cost_usd": 0.011691
+ },
+ "tool_calls": 29,
+ "notes": [
+  "q2: no readable pages for query 'How does the evaluator component in CRAG assess the quality of retrieved documents?'",
+  "re-research skipped: token/tool budget reached"
+ ],
+ "latency_s": 75.28,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:20:13.880+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:20:21.492+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 277,
+    "completion_tokens": 259,
+    "llm_calls": 1,
+    "cost_usd": 0.000731
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:20:21.492+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 4
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:20:21.498+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is the core architecture and workflow of the Corrective Retrieval Augmented Generation (CRAG) framework?",
+      "rationale": "To understand the fundamental design and operational steps of the CRAG model."
+     },
+     {
+      "id": "q2",
+      "question": "How does the evaluator component in CRAG assess the quality of retrieved documents?",
+      "rationale": "To identify the specific mechanism used to classify retrieved information as correct, ambiguous, or incorrect."
+     },
+     {
+      "id": "q3",
+      "question": "What are the specific corrective actions taken by CRAG when retrieved documents are deemed unreliable?",
+      "rationale": "To explain the recovery strategies, such as web searching or knowledge refinement, employed by the system."
+     },
+     {
+      "id": "q4",
+      "question": "How does CRAG improve performance compared to standard RAG systems in benchmark datasets?",
+      "rationale": "To provide evidence of the effectiveness and performance gains of the CRAG approach."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:20:21.505+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is the core architecture and workflow of the Corrective Retrieval Augmented Generation (CRAG) framework?",
+     "rationale": "To understand the fundamental design and operational steps of the CRAG model."
+    },
+    "query": "What is the core architecture and workflow of the Corrective Retrieval Augmented Generation (CRAG) framework?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:20:21.505+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "How does the evaluator component in CRAG assess the quality of retrieved documents?",
+     "rationale": "To identify the specific mechanism used to classify retrieved information as correct, ambiguous, or incorrect."
+    },
+    "query": "How does the evaluator component in CRAG assess the quality of retrieved documents?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:20:21.505+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What are the specific corrective actions taken by CRAG when retrieved documents are deemed unreliable?",
+     "rationale": "To explain the recovery strategies, such as web searching or knowledge refinement, employed by the system."
+    },
+    "query": "What are the specific corrective actions taken by CRAG when retrieved documents are deemed unreliable?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:20:21.505+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "How does CRAG improve performance compared to standard RAG systems in benchmark datasets?",
+     "rationale": "To provide evidence of the effectiveness and performance gains of the CRAG approach."
+    },
+    "query": "How does CRAG improve performance compared to standard RAG systems in benchmark datasets?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:20:26.051+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is the core architecture and workflow of the Corrective Retrieval Augmented Generation (CRAG) framework?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:20:27.511+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/2401.15884",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:20:27.511+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_abfc360c11",
+     "url": "https://arxiv.org/abs/2401.15884",
+     "title": "Corrective Retrieval Augmented Generation",
+     "domain": "arxiv.org",
+     "snippet": "Jan 29, 2024 \u00b7 Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered. Mar 17, 2026 \u00b7 Corrective Retrieval Augmented Generation (",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:20:27.511+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/2603.16169",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:20:27.512+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_bd453b11c5",
+     "url": "https://arxiv.org/abs/2603.16169",
+     "title": "Open-Source Reproduction and Explainability Analysis of Corrective Retrieval Augmented Generation",
+     "domain": "arxiv.org",
+     "snippet": "Mar 17, 2026 \u00b7 Corrective Retrieval Augmented Generation (CRAG) improves the robustness of RAG systems by evaluating retrieved document quality and triggering corrective actions. Sep 3, 2025 \u00b7 Learn what Corrective RAG (CRAG) is, how it works, how to implement it, and why it improves accuracy in ret",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:20:27.512+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://aclanthology.org/2026.findings-aacl.151.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:20:27.512+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_6e2162a7e3",
+     "url": "https://aclanthology.org/2026.findings-aacl.151.pdf",
+     "title": "Corrective Retrieval Augmented Generation - ACL Anthology",
+     "domain": "aclanthology.org",
+     "snippet": "To this end, we propose Corrective Retrieval Augmented Generation (CRAG), an autonomous agent that dynamically corrects and refines the retrieval content. Specifically, an agent core is introduced that perceives, decides, and executes in a closed loop.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:20:29.305+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "A lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query and return a confidence degree.",
+     "quote": "Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered.",
+     "source_id": "s_abfc360c11",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:20:29.305+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "Large-scale web searches are utilized as an extension for augmenting retrieval results when static corpora return sub-optimal documents.",
+     "quote": "Since retrieval from static and limited corpora can only return sub-optimal documents, large-scale web searches are utilized as an extension for augmenting the retrieval results.",
+     "source_id": "s_abfc360c11",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:20:29.305+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "A decompose-then-recompose algorithm is designed for retrieved documents to selectively focus on key information and filter out irrelevant information.",
+     "quote": "Besides, a decompose-then-recompose algorithm is designed for retrieved documents to selectively focus on key information and filter out irrelevant information in them.",
+     "source_id": "s_abfc360c11",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:20:29.305+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 1171,
+    "completion_tokens": 289,
+    "llm_calls": 1,
+    "cost_usd": 0.001074
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:20:29.305+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 7.8
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:20:36.880+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What are the specific corrective actions taken by CRAG when retrieved documents are deemed unreliable?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:20:37.511+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/pdf/2401.15884v1",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:20:37.511+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_4ebf733cd4",
+     "url": "https://arxiv.org/pdf/2401.15884v1",
+     "title": "Corrective Retrieval Augmented Generation - arXiv.org",
+     "domain": "arxiv.org",
+     "snippet": "In summary, our contributions in this paper are three-fold: 1) This paper studies the scenarios where the retriever returns inaccurate results and, to the best of our knowledge, makes the first attempt to design corrective strategies for RAG to improve its robustness.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:20:37.511+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/2401.15884",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:20:37.511+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_abfc360c11",
+     "url": "https://arxiv.org/abs/2401.15884",
+     "title": "Corrective Retrieval Augmented Generation",
+     "domain": "arxiv.org",
+     "snippet": "Jan 29, 2024 \u00b7 Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered. May 13, 2026 \u00b7 CRAG (Corrective RAG), proposed in 2024, ad",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:20:37.511+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.geeksforgeeks.org/artificial-intelligence/corrective-retrieval-augmented-generation-crag/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:20:37.511+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_62ed8f0ad5",
+     "url": "https://www.geeksforgeeks.org/artificial-intelligence/corrective-retrieval-augmented-generation-crag/",
+     "title": "Corrective Retrieval Augmented Generation (CRAG)",
+     "domain": "geeksforgeeks.org",
+     "snippet": "Oct 9, 2025 \u00b7 CRAG ensures that only validated, accurate and context specific medical information is passed to the LLM. For example, when a doctor asks \u201csafe antibiotic dosage for children under 5,\u201d CRAG filters out irrelevant studies or outdated dosage charts.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:20:39.400+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "When retrieved documents are deemed incorrect, CRAG conducts a web search to retrieve additional relevant information from the internet.",
+     "quote": "6. Web Search (if Incorrect): If the documents are incorrect, web search is conducted to retrieve additional relevant information from the internet to make the knowledge base dynamic.",
+     "source_id": "s_62ed8f0ad5",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:20:39.400+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "When retrieved documents are deemed ambiguous, CRAG combines both internal knowledge from the initial retrieval and external knowledge obtained from a web search.",
+     "quote": "7. Combining Knowledge (if Ambiguous): If the documents are ambiguous, it combines both internal knowledge from initial retrieval and external knowledge from web search.",
+     "source_id": "s_62ed8f0ad5",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:20:39.400+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.3",
+     "subquestion_id": "q3",
+     "claim": "When retrieved documents are evaluated as correct, CRAG performs actions such as filtering out low quality or outdated documents, re-ranking them, and preventing duplicated results.",
+     "quote": "- Filter: Removes low quality or outdated documents.\n- Rerank: Combines similarity, quality and freshness to reorder docs.\n- Duplication: Prevents repeated or duplicated results.",
+     "source_id": "s_62ed8f0ad5",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:20:39.400+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 2313,
+    "completion_tokens": 305,
+    "llm_calls": 1,
+    "cost_usd": 0.001456
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:20:39.400+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 17.89
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:20:40.246+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "How does CRAG improve performance compared to standard RAG systems in benchmark datasets?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:20:41.273+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/2406.04744",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:20:41.273+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_e4e9c49c6f",
+     "url": "https://arxiv.org/abs/2406.04744",
+     "title": "CRAG -- Comprehensive RAG Benchmark",
+     "domain": "arxiv.org",
+     "snippet": "Jun 7, 2024 \u00b7 To bridge this gap, we introduce the Comprehensive RAG Benchmark (CRAG), a factual question answering benchmark of 4,409 question-answer pairs and mock APIs to simulate web and Knowledge Graph (KG) search. To bridge this gap, we introduce the Comprehensive RAG Benchmark (CRAG), a factu",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:20:41.273+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/pdf/2406.04744v1",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:20:41.273+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_94bde83b3d",
+     "url": "https://arxiv.org/pdf/2406.04744v1",
+     "title": "CRAG - Comprehensive RAG Benchmark - arXiv.org",
+     "domain": "arxiv.org",
+     "snippet": "In this section, we present the performance of LLMs and RAG systems on CRAG, demonstrating that CRAG has a reasonable level of difficulty and can help draw insights and show directions in developing RAG techniques.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:20:41.273+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/1435d2d0fca85a84d83ddcb754f58c29-Abstract-Datasets_and_Benchmarks_Track.html",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:20:41.273+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_b6e8f77b54",
+     "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/1435d2d0fca85a84d83ddcb754f58c29-Abstract-Datasets_and_Benchmarks_Track.html",
+     "title": "CRAG - Comprehensive RAG Benchmark",
+     "domain": "proceedings.neurips.cc",
+     "snippet": "To bridge this gap, we introduce the Comprehensive RAG Benchmark (CRAG), a factual question answering benchmark of 4,409 question-answer pairs and mock APIs to simulate web and Knowledge Graph (KG) search.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:20:42.637+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 1193,
+    "completion_tokens": 5,
+    "llm_calls": 1,
+    "cost_usd": 0.00037
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:20:42.637+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 21.13
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:20:44.469+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "How does the evaluator component in CRAG assess the quality of retrieved documents?",
+    "results": 0,
+    "cached": false
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:20:44.469+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 0,
+    "sources": 0,
+    "seconds": 22.97
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:20:44.473+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:20:46.055+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that the lightweight retrieval evaluator assesses overall quality and returns a confidence degree."
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:20:46.055+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly matches the claim about static corpora returning sub-optimal documents and large-scale web searches being used for augmentation."
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:20:46.055+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim regarding the decompose-then-recompose algorithm focusing on key information and filtering out irrelevant information."
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:20:46.055+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote clearly states that if documents are incorrect, a web search is conducted to retrieve additional relevant information."
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:20:46.055+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote states that if documents are ambiguous, it combines internal knowledge from initial retrieval and external knowledge from web search."
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:20:46.055+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly details the actions (filter, rerank, duplication prevention) performed when documents are evaluated."
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:20:47.349+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1043,
+    "completion_tokens": 378,
+    "llm_calls": 2,
+    "cost_usd": 0.001258
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:20:47.349+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 6,
+    "partial": 0,
+    "unsupported": 0,
+    "requeries": [
+     "\"Corrective Retrieval-Augmented Generation\" evaluator component document quality assessment method",
+     "CRAG paper benchmark datasets performance comparison standard RAG accuracy"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:20:47.352+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "How does the evaluator component in CRAG assess the quality of retrieved documents?",
+     "rationale": "To identify the specific mechanism used to classify retrieved information as correct, ambiguous, or incorrect."
+    },
+    "query": "\"Corrective Retrieval-Augmented Generation\" evaluator component document quality assessment method",
+    "round": 1
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:20:47.352+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "How does CRAG improve performance compared to standard RAG systems in benchmark datasets?",
+     "rationale": "To provide evidence of the effectiveness and performance gains of the CRAG approach."
+    },
+    "query": "CRAG paper benchmark datasets performance comparison standard RAG accuracy",
+    "round": 1
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:20:51.578+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "\"Corrective Retrieval-Augmented Generation\" evaluator component document quality assessment method",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:20:52.395+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "CRAG paper benchmark datasets performance comparison standard RAG accuracy",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:20:52.482+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://github.com/gali1/Corrective_Retrieval_Augmented_Generation_-CRAG-/blob/main/README.md",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:20:52.482+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_ce51e3717e",
+     "url": "https://github.com/gali1/Corrective_Retrieval_Augmented_Generation_-CRAG-/blob/main/README.md",
+     "title": "Corrective_Retrieval_Augmented_Generation_-CRAG-/README.md at main \u00b7 gali1/Corrective_Retrieval_Augmented_Generation_-CRAG-",
+     "domain": "github.com",
+     "snippet": "Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered.",
+     "credibility": 0.6,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "established reference site"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:20:52.482+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://openreview.net/forum?id=JnWJbrnaUE",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:20:52.482+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_52ac64b52f",
+     "url": "https://openreview.net/forum?id=JnWJbrnaUE",
+     "title": "Verifying your browser",
+     "domain": "openreview.net",
+     "snippet": "Sep 25, 2024 \u00b7 Authors propose a cost-effective method to filter, refine and improve documents in RAG. This method can be applied in various RAG pipelines. Detailed experiments show the effectiveness, robustness, efficiency of CRAG. CRAG can not handle the multi-hop QA task.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:20:52.482+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://openreview.net/pdf?id=jzGe7a8Bsh",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:20:52.482+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_7a33df6fac",
+     "url": "https://openreview.net/pdf?id=jzGe7a8Bsh",
+     "title": "Corrective Retrieval Augmented Generation - OpenReview",
+     "domain": "openreview.net",
+     "snippet": "A method named Corrective Retrieval-Augmented Generation (CRAG) is proposed to self-correct the retrieval results and improve the utilization of documents for augmenting generation.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:20:52.936+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/pdf/2406.04744",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:20:52.936+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_535cbacc91",
+     "url": "https://arxiv.org/pdf/2406.04744",
+     "title": "CRAG \u2013 Comprehensive RAG Benchmark - arXiv.org",
+     "domain": "arxiv.org",
+     "snippet": "In this section, we present the performance of LLMs and RAG systems on CRAG, demonstrating that CRAG has a reasonable level of difficulty and can help draw insights and show directions in developing RAG techniques.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:20:52.936+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://huggingface.co/papers/2406.04744",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:20:52.936+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_e7b07d0dfd",
+     "url": "https://huggingface.co/papers/2406.04744",
+     "title": "CRAG -- Comprehensive RAG Benchmark",
+     "domain": "huggingface.co",
+     "snippet": "Jun 7, 2024 \u00b7 To bridge this gap, we introduce the Comprehensive RAG Benchmark (CRAG), a factual question answering benchmark of 4,409 question-answer pairs and mock APIs to simulate web and Knowledge Graph (KG) search.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:20:52.936+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://dl.acm.org/doi/10.5555/3737916.3738251",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:20:52.936+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_f41f75367f",
+     "url": "https://dl.acm.org/doi/10.5555/3737916.3738251",
+     "title": "CRAG - comprehensive RAG benchmark | Proceedings of the 38th ...",
+     "domain": "dl.acm.org",
+     "snippet": "Dec 10, 2024 \u00b7 To bridge this gap, we introduce the Comprehensive RAG Benchmark (CRAG), a factual question answering benchmark of 4,409 question-answer pairs and mock APIs to simulate web and Knowledge Graph (KG) search.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:20:53.648+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 895,
+    "completion_tokens": 5,
+    "llm_calls": 1,
+    "cost_usd": 0.000281
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:20:53.649+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 6.3
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:20:53.773+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r1.1",
+     "subquestion_id": "q2",
+     "claim": "A lightweight retrieval evaluator is designed in CRAG to assess the overall quality of retrieved documents for a query and return a confidence degree.",
+     "quote": "Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered.",
+     "source_id": "s_ce51e3717e",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:20:53.773+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 1898,
+    "completion_tokens": 111,
+    "llm_calls": 1,
+    "cost_usd": 0.000847
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:20:53.773+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 1,
+    "sources": 3,
+    "seconds": 6.42
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:20:53.778+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 1
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:20:54.427+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r1.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly states that a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query and return a confidence degree."
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:20:55.599+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 573,
+    "completion_tokens": 172,
+    "llm_calls": 2,
+    "cost_usd": 0.000602
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:20:55.599+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 2,
+    "supported": 7,
+    "partial": 0,
+    "unsupported": 0,
+    "requeries": [
+     "\"Corrective Retrieval-Augmented Generation\" evaluator component document quality assessment mechanism",
+     "\"Corrective Retrieval-Augmented Generation\" benchmark performance comparison standard RAG"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:20:55.606+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "How does the evaluator component in CRAG assess the quality of retrieved documents?",
+     "rationale": "To identify the specific mechanism used to classify retrieved information as correct, ambiguous, or incorrect."
+    },
+    "query": "\"Corrective Retrieval-Augmented Generation\" evaluator component document quality assessment mechanism",
+    "round": 2
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:20:55.606+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "How does CRAG improve performance compared to standard RAG systems in benchmark datasets?",
+     "rationale": "To provide evidence of the effectiveness and performance gains of the CRAG approach."
+    },
+    "query": "\"Corrective Retrieval-Augmented Generation\" benchmark performance comparison standard RAG",
+    "round": 2
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:20:59.509+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "\"Corrective Retrieval-Augmented Generation\" evaluator component document quality assessment mechanism",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:21:00.542+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/html/2401.15884",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:21:00.542+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_d7f5153dd4",
+     "url": "https://arxiv.org/html/2401.15884",
+     "title": "Corrective Retrieval Augmented Generation",
+     "domain": "arxiv.org",
+     "snippet": "Oct 7, 2024 \u00b7 Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:21:00.542+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://aclanthology.org/2026.findings-aacl.151/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:21:00.542+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_731fcfc84d",
+     "url": "https://aclanthology.org/2026.findings-aacl.151/",
+     "title": "Corrective Retrieval Augmented Generation",
+     "domain": "aclanthology.org",
+     "snippet": "Nov 5, 2026 \u00b7 To this end, we propose Corrective Retrieval Augmented Generation (CRAG), an autonomous agent that dynamically corrects and refines the retrieval content. Specifically, an agent core is introduced that perceives, decides, and executes in a closed loop.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:21:00.542+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://openreview.net/pdf?id=JnWJbrnaUE",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:21:00.542+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_779182719f",
+     "url": "https://openreview.net/pdf?id=JnWJbrnaUE",
+     "title": "CORRECTIVE RETRIEVAL AUGMENTED GENERATION",
+     "domain": "openreview.net",
+     "snippet": "ng. To this end, we propose the Corrective Retrieval Augmented Generation (CRAG) to improve the robustness of generat. on. Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which differ",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:21:02.065+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r2.1",
+     "subquestion_id": "q2",
+     "claim": "A lightweight retrieval evaluator assesses the overall quality of retrieved documents for a query and returns a confidence degree.",
+     "quote": "Specifically, a lightweight retrieval evaluator is designed to assess the overall quality of retrieved documents for a query, returning a confidence degree based on which different knowledge retrieval actions can be triggered.",
+     "source_id": "s_d7f5153dd4",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:21:02.065+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r2.2",
+     "subquestion_id": "q2",
+     "claim": "The confidence degree from the retrieval evaluator triggers different knowledge retrieval actions such as Correct, Incorrect, and Ambiguous.",
+     "quote": "A confidence degree is quantified based on which different knowledge retrieval actions of {Correct, Incorrect, Ambiguous} can be triggered.",
+     "source_id": "s_d7f5153dd4",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:21:02.065+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 2235,
+    "completion_tokens": 190,
+    "llm_calls": 1,
+    "cost_usd": 0.001146
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:21:02.065+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 6.46
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:21:09.736+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "\"Corrective Retrieval-Augmented Generation\" benchmark performance comparison standard RAG",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:21:10.694+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://ieeexplore.ieee.org/document/11114027",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:21:10.694+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_8bc806ddd7",
+     "url": "https://ieeexplore.ieee.org/document/11114027",
+     "title": "Evaluating Accuracy in Large Language Models: Benchmarking ...",
+     "domain": "ieeexplore.ieee.org",
+     "snippet": "The main focus of this technical survey is on correct answers as the key performance indicator (KPI) for comparing two well-known RAG methods: Naive RAG and Corrective retrieval augmented Generation (CRAG).",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:21:10.694+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/html/2401.15884v3",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:21:10.694+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_249842bf73",
+     "url": "https://arxiv.org/html/2401.15884v3",
+     "title": "Corrective Retrieval Augmented Generation",
+     "domain": "arxiv.org",
+     "snippet": "Oct 7, 2024 \u00b7 It can be seen that CRAG still showed competitive performance when the underlying LLMs was changed from SelfRAG-LLaMA2-7b to LLaMA2-hf-7b, while the performance of Self-RAG dropped significantly, even underperforming the standard RAG on several benchmarks.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 95,
+   "ts": "2026-11-30T11:21:10.694+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://github.com/HuskyInSalt/CRAG/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 96,
+   "ts": "2026-11-30T11:21:10.694+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_1b3ca97abe",
+     "url": "https://github.com/HuskyInSalt/CRAG/",
+     "title": "Corrective Retrieval Augmented Generation",
+     "domain": "github.com",
+     "snippet": "Although retrieval-augmented generation (RAG) is a practicable complement to LLMs, it relies heavily on the relevance of retrieved documents, raising concerns about how the model behaves if retrieval goes wrong.",
+     "credibility": 0.6,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "established reference site"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 97,
+   "ts": "2026-11-30T11:21:18.632+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r2.1",
+     "subquestion_id": "q4",
+     "claim": "CRAG significantly improves the performance of standard RAG and state-of-the-art Self-RAG across both short- and long-form generation tasks.",
+     "quote": "Results on four datasets of PopQA (Mallen et al., 2023), Biography (Min et al., 2023), Pub Health (Zhang et al., 2023a), and Arc-Challenge (Bhakthavatsalam et al., 2021) show that CRAG can significantly improve the performance of standard RAG and state-of-the-art Self-RAG, demonstrating its generalizability across both short- and long-form generation tasks.",
+     "source_id": "s_249842bf73",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 98,
+   "ts": "2026-11-30T11:21:18.632+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 3119,
+    "completion_tokens": 189,
+    "llm_calls": 1,
+    "cost_usd": 0.001408
+   }
+  },
+  {
+   "seq": 99,
+   "ts": "2026-11-30T11:21:18.632+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 1,
+    "sources": 3,
+    "seconds": 23.03
+   }
+  },
+  {
+   "seq": 100,
+   "ts": "2026-11-30T11:21:18.636+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 2
+   }
+  },
+  {
+   "seq": 101,
+   "ts": "2026-11-30T11:21:26.100+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r2.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly states that the lightweight retrieval evaluator assesses the overall quality of retrieved documents and returns a confidence degree."
+   }
+  },
+  {
+   "seq": 102,
+   "ts": "2026-11-30T11:21:26.100+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r2.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms that the confidence degree is used to trigger the specific knowledge retrieval actions of Correct, Incorrect, and Ambiguous."
+   }
+  },
+  {
+   "seq": 103,
+   "ts": "2026-11-30T11:21:26.100+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r2.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the claim that CRAG improves performance over standard RAG and Self-RAG across short- and long-form generation tasks."
+   }
+  },
+  {
+   "seq": 104,
+   "ts": "2026-11-30T11:21:26.100+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 614,
+    "completion_tokens": 200,
+    "llm_calls": 1,
+    "cost_usd": 0.000684
+   }
+  },
+  {
+   "seq": 105,
+   "ts": "2026-11-30T11:21:26.100+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 3,
+    "supported": 10,
+    "partial": 0,
+    "unsupported": 0,
+    "requeries": [],
+    "notes": [
+     "re-research skipped: token/tool budget reached"
+    ]
+   }
+  },
+  {
+   "seq": 106,
+   "ts": "2026-11-30T11:21:26.105+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 107,
+   "ts": "2026-11-30T11:21:27.670+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# What"
+   }
+  },
+  {
+   "seq": 108,
+   "ts": "2026-11-30T11:21:27.671+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " is Corrective Retrieval Augmented Generation (CRAG)?\nCorrective Retrieval Augmented Generation ("
+   }
+  },
+  {
+   "seq": 109,
+   "ts": "2026-11-30T11:21:27.727+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "CRAG) is a framework that uses a lightweight retrieval evaluator and dynamic web searches to assess and correct retrieved documents before generation"
+   }
+  },
+  {
+   "seq": 110,
+   "ts": "2026-11-30T11:21:27.785+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ". It significantly improves upon standard Retrieval Augmented Generation (RAG) and Self-RAG across various short- and long-form generation"
+   }
+  },
+  {
+   "seq": 111,
+   "ts": "2026-11-30T11:21:27.842+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " tasks.\n\n## Key findings\n- A lightweight retrieval evaluator assesses the quality of retrieved documents and yields a confidence degree ["
+   }
+  },
+  {
+   "seq": 112,
+   "ts": "2026-11-30T11:21:27.897+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "1][2][3].\n- Confidence degrees trigger specific knowledge retrieval actions categorized as Correct, Incorrect, and Ambiguous [3].\n"
+   }
+  },
+  {
+   "seq": 113,
+   "ts": "2026-11-30T11:21:27.946+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "- Large-scale web searches are utilized to augment retrieval results when static corpora return sub-optimal documents [1].\n- A decompose-"
+   }
+  },
+  {
+   "seq": 114,
+   "ts": "2026-11-30T11:21:28.006+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "then-recompose algorithm helps filter out irrelevant information and selectively focuses on key data [1].\n- CRAG significantly"
+   }
+  },
+  {
+   "seq": 115,
+   "ts": "2026-11-30T11:21:28.066+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " improves performance compared to standard RAG and Self-RAG across four benchmark datasets [5].\n\n## Core Architecture and Workflow\nThe"
+   }
+  },
+  {
+   "seq": 116,
+   "ts": "2026-11-30T11:21:28.140+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " core architecture of CRAG features a lightweight retrieval evaluator designed to assess overall document quality for a given query and return a confidence degree"
+   }
+  },
+  {
+   "seq": 117,
+   "ts": "2026-11-30T11:21:28.196+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " [1]. Because static and limited corpora often return sub-optimal documents, large-scale web searches are integrated as an extension to augment retrieval"
+   }
+  },
+  {
+   "seq": 118,
+   "ts": "2026-11-30T11:21:28.255+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " results [1]. Additionally, the framework incorporates a decompose-then-recompose algorithm for retrieved documents, which selectively focuses"
+   }
+  },
+  {
+   "seq": 119,
+   "ts": "2026-11-30T11:21:28.316+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " on key information while filtering out irrelevant data [1].\n\n## Evaluator Component and Confidence Actions\nThe evaluator component assesses the quality of retrieved documents"
+   }
+  },
+  {
+   "seq": 120,
+   "ts": "2026-11-30T11:21:28.374+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " for a query and produces a quantified confidence degree [1][2][3]. Based on this confidence degree, different knowledge retrieval actions are triggered ["
+   }
+  },
+  {
+   "seq": 121,
+   "ts": "2026-11-30T11:21:28.456+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "1][2][3]. Specifically, the actions triggered are categorized as Correct, Incorrect, and Ambiguous [3].\n\n## Specific"
+   }
+  },
+  {
+   "seq": 122,
+   "ts": "2026-11-30T11:21:28.543+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Corrective Actions\nWhen retrieved documents are evaluated as correct, CRAG performs actions including filtering out low quality or outdated documents, re-ranking documents"
+   }
+  },
+  {
+   "seq": 123,
+   "ts": "2026-11-30T11:21:28.603+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " by combining similarity, quality, and freshness, and preventing duplicated results [4]. If documents are deemed incorrect, a web search"
+   }
+  },
+  {
+   "seq": 124,
+   "ts": "2026-11-30T11:21:28.690+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " is conducted to fetch additional relevant information from the internet, making the knowledge base dynamic [4]. If the documents are evaluated"
+   }
+  },
+  {
+   "seq": 125,
+   "ts": "2026-11-30T11:21:28.763+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " as ambiguous, CRAG combines both internal knowledge from the initial retrieval and external knowledge obtained via a web search [4].\n\n## Performance"
+   }
+  },
+  {
+   "seq": 126,
+   "ts": "2026-11-30T11:21:28.873+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Improvements on Benchmarks\nCRAG demonstrates significant performance improvements over standard RAG and state-of-the-art Self"
+   }
+  },
+  {
+   "seq": 127,
+   "ts": "2026-11-30T11:21:28.905+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "-RAG [5]. Its generalizability has been proven across both short- and long-form generation tasks using four"
+   }
+  },
+  {
+   "seq": 128,
+   "ts": "2026-11-30T11:21:29.008+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " specific datasets: PopQA, Biography, Pub Health, and Arc-Challenge [5].\n\n## Gaps and caveats\n"
+   }
+  },
+  {
+   "seq": 129,
+   "ts": "2026-11-30T11:21:29.082+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "The provided evidence does not detail the exact internal mathematical mechanisms of the lightweight retrieval evaluator or the decompose-then-recompose algorithm."
+   }
+  },
+  {
+   "seq": 130,
+   "ts": "2026-11-30T11:21:29.149+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Furthermore, there are no details on the specific prompt designs or underlying large language models utilized within the framework."
+   }
+  },
+  {
+   "seq": 131,
+   "ts": "2026-11-30T11:21:29.158+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1214,
+    "completion_tokens": 588,
+    "llm_calls": 1,
+    "cost_usd": 0.001834
+   }
+  },
+  {
+   "seq": 132,
+   "ts": "2026-11-30T11:21:29.158+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.8,
+    "dropped_citations": 0,
+    "sources": 5
+   }
+  }
+ ]
+}

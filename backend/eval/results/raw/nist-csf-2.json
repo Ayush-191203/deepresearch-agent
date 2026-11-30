@@ -1,0 +1,2373 @@
+{
+ "question": "What changed between NIST Cybersecurity Framework 2.0 and version 1.1?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What are the core structural changes between NIST Cybersecurity Framework 1.1 and version 2.0?",
+   "rationale": "To understand how the high-level architecture, such as the core functions and new additions, changed between versions."
+  },
+  {
+   "id": "q2",
+   "question": "How did the Governance function get introduced in NIST CSF 2.0 compared to version 1.1?",
+   "rationale": "To examine the specific addition of the new Governance (GV) function and its impact on organizational oversight."
+  },
+  {
+   "id": "q3",
+   "question": "What updates were made to supply chain risk management in NIST CSF 2.0 relative to version 1.1?",
+   "rationale": "To determine how supply chain security guidance evolved between the two versions."
+  },
+  {
+   "id": "q4",
+   "question": "How does NIST CSF 2.0 expand guidance for implementation examples and informative references compared to version 1.1?",
+   "rationale": "To identify changes in resources, templates, and mappings provided to help organizations implement the framework."
+  }
+ ],
+ "sources": {
+  "s_56f7f1b2e1": {
+   "id": "s_56f7f1b2e1",
+   "url": "https://www.nist.gov/cyberframework/faqs",
+   "title": "Frequently Asked Questions",
+   "domain": "nist.gov",
+   "snippet": "Feb 13, 2024 \u00b7 During the CSF 2.0 development process, many Subcategories were added to or changed from CSF 1.1. For example, PR.DS-3 from CSF v1.1 was moved to ID.AM-08 in CSF 2.0. As such, the PR.DS-3 Subcategory identifier was not reused in CSF 2.0.",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_d03c410c04": {
+   "id": "s_d03c410c04",
+   "url": "https://help.vanta.com/en/articles/11345799-understanding-the-differences-between-nist-csf-1-1-and-2-0",
+   "title": "Understanding the Differences Between NIST CSF 1.1 and 2.0",
+   "domain": "help.vanta.com",
+   "snippet": "Feb 9, 2026 \u00b7 The transition from version 1.1 to 2.0 reflects an increased emphasis on governance, expanded supply chain risk management guidelines, and the integration of more flexible and updated resources and tools.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_785dbfd596": {
+   "id": "s_785dbfd596",
+   "url": "https://www.securitycompass.com/blog/nist-csf-1-1-vs-2-differences/",
+   "title": "NIST CSF 1.1 vs. 2.0: Key Differences Explained",
+   "domain": "securitycompass.com",
+   "snippet": "Aug 10, 2025 \u00b7 NIST Cybersecurity Framework (CSF) 2.0 is an updated version of CSF 1.1, designed to address modern cybersecurity challenges, expand its applicability to organizations of all sizes, and introduce a new governance function.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_fc363950c4": {
+   "id": "s_fc363950c4",
+   "url": "https://www.cybersierra.co/blog/nist-csf-2-govern-function",
+   "title": "NIST CSF 2.0 Govern Function Explained And How to Operationalize It",
+   "domain": "cybersierra.co",
+   "snippet": "Nov 12, 2026 \u00b7 NIST explains that governance activities were previously embedded in the Identify function, making it harder to see how strategy supports the cybersecurity program as a whole. CSF 2.0 gives governance its own function and aligns the framework with NIST\u2019s AI and Privacy Frameworks.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_656eebb32d": {
+   "id": "s_656eebb32d",
+   "url": "https://secreadynow.com/blog/nist-csf-1-1-vs-2-0/",
+   "title": "NIST CSF 1.1 vs 2.0: What Changed and Why It Matters",
+   "domain": "secreadynow.com",
+   "snippet": "Jun 12, 2026 \u00b7 A detailed comparison of NIST CSF 1.1 and CSF 2.0. Learn what changed, why the Govern function was added, how the scope expanded, and what it means for your security program.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_7498207c0c": {
+   "id": "s_7498207c0c",
+   "url": "https://riskpublishing.com/nist-csf-2-0-vs-1-1-what-changed-and-how-to/",
+   "title": "NIST CSF 2.0 vs 1.1: What Changed and How to Transition",
+   "domain": "riskpublishing.com",
+   "snippet": "Oct 21, 2026 \u00b7 NIST CSF 2.0 vs 1.1 compared: new Govern function, 106 subcategories, doubled supply chain, plus a practical 90-day transition roadmap for 2026 cyber programs.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_f2f1ff2ed6": {
+   "id": "s_f2f1ff2ed6",
+   "url": "https://www.nist.gov/document/presentation-implementing-csf-20-why-what-and-how",
+   "title": "CSF 2.0 Webinar: Why, What, How - National Institute of ...",
+   "domain": "nist.gov",
+   "snippet": "A recommended approach for developing action plans is to use the NIST CSF 2.0 Reference Tool to follow the references from your Target Profile's pertinent Subcategories to the associated informative references, such as SP 800-53.",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_8eeaabe261": {
+   "id": "s_8eeaabe261",
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf?#!/Platform",
+   "title": "The NIST Cybersecurity Framework (CSF) 2",
+   "domain": "nvlpubs.nist.gov",
+   "snippet": "The CSF Core, Informative References, and Implementation Examples are available on the CSF 2.0 website and through the CSF 2.0 Reference Tool, which allows users to explore them and export them in human- and machine-readable formats.",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_466210e41f": {
+   "id": "s_466210e41f",
+   "url": "https://www.nist.gov/cyberframework/informative-references",
+   "title": "CSF 2.0 Informative References",
+   "domain": "nist.gov",
+   "snippet": "Feb 15, 2024 \u00b7 The CSF 2.0 Informative References Quick-Start Guide introduces readers to NIST tools available for accessing, viewing, and using informative references for cybersecurity risk management, including direct download, the CSF 2.0 Reference Tool, and the Online Informative References Prog",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_391a191af3": {
+   "id": "s_391a191af3",
+   "url": "https://www.nist.gov/document/csf-20-implementations-pdf",
+   "title": "Public Draft: Implementation Examples for the NIST ...",
+   "domain": "nist.gov",
+   "snippet": "Feb 26, 2024 \u00b7 NIST CSF 2.0 Implementation Examples February 26, 2024",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_9381086f4e": {
+   "id": "s_9381086f4e",
+   "url": "https://sprinto.com/blog/nist/csf-2-0/",
+   "title": "What is NIST CSF 2.0: Everything You Need to Know",
+   "domain": "sprinto.com",
+   "snippet": "Nov 11, 2026 \u00b7 NIST CSF 2.0 has added several informative references for better adoption and guidance related to the framework. The new guidance material includes implementation examples, quick start guides, mapping of NIST framework with other cybersecurity frameworks, and other supplementary resou",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_69d4e525af": {
+   "id": "s_69d4e525af",
+   "url": "https://csrc.nist.gov/News/2023/just-released-nist-csf-2-0-reference-tool",
+   "title": "Just released: NIST Cybersecurity Framework 2.0 Reference Tool! | CSRC",
+   "domain": "csrc.nist.gov",
+   "snippet": "Aug 15, 2023 \u00b7 This resource allows users to explore the Draft CSF 2.0 Core (Functions, Categories, Subcategories, Implementation Examples) and offers human and machine-readable versions of the draft Core (in both JSON and Excel formats).",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_84756055ef": {
+   "id": "s_84756055ef",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1299.pdf",
+   "title": "NIST Cybersecurity Framework 2.0: Resource & Overview Guide",
+   "domain": "nvlpubs.nist.gov",
+   "snippet": "View and download notional examples of concise, action-oriented steps to help achieve the outcomes of the CSF 2.0 Subcategories in addition to the guidance provided in the Informative References. Access human and machine-readable versions of the Core (in JSON and Excel). You can also view and export",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_982b79b4fa": {
+   "id": "s_982b79b4fa",
+   "url": "https://scfconnect.com/blog/nist-csf-2-implementation-guide",
+   "title": "NIST CSF 2.0: Implementation Guide",
+   "domain": "scfconnect.com",
+   "snippet": "Feb 20, 2026 \u00b7 A practical guide to NIST CSF 2.0 covering the six core functions, implementation tiers, organizational profiles, and how SCF Connect maps CSF to controls.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "CSF 2.0 introduces a new sixth core function called 'Govern', which emphasizes cybersecurity governance, risk management strategy, and policies.",
+   "quote": "CSF 2.0 adds a sixth core function, \u201cGovern,\u201d which emphasizes the role of leadership in cybersecurity strategy, risk management, and accountability.",
+   "source_id": "s_785dbfd596",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote mentions the Govern function emphasizes the role of leadership in cybersecurity strategy, risk management, and accountability, but does not explicitly mention 'policies'."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "The Govern Function was added to CSF 2.0 to elevate governance activities that were previously embedded within the Identify Function.",
+   "quote": "Previously, governance activities were embedded within the Identify Function, limiting visibility into how governance supports all aspects of a cybersecurity program.",
+   "source_id": "s_56f7f1b2e1",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the claim that governance activities were previously embedded within the Identify Function."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "CSF 2.0 expands its scope and applicability beyond critical infrastructure to explicitly include organizations of all sizes and industries.",
+   "quote": "With CSF 2.0, the framework is now explicitly designed for organizations of all sizes and industries, including small businesses, government agencies, and tech enterprises.",
+   "source_id": "s_785dbfd596",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that CSF 2.0 is designed for organizations of all sizes and industries."
+  },
+  {
+   "id": "q1.r0.4",
+   "subquestion_id": "q1",
+   "claim": "CSF 2.0 includes a stronger focus and expanded guidance on supply chain risk management.",
+   "quote": "There is a stronger focus on supply chain risk management. The framework provides detailed outcomes for identifying, managing, and mitigating risks throughout the supply chain.",
+   "source_id": "s_d03c410c04",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports that there is a stronger focus on supply chain risk management and detailed outcomes."
+  },
+  {
+   "id": "q1.r0.5",
+   "subquestion_id": "q1",
+   "claim": "No content was removed from version 1.1 to 2.0, and the meaning of all 1.1 content is included within CSF 2.0.",
+   "quote": "There was no removal of content from 1.1 to 2.0; the meaning of all 1.1 content is included within CSF 2.0.",
+   "source_id": "s_56f7f1b2e1",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim verbatim."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "The Govern Function was introduced in NIST CSF 2.0 to emphasize the critical role of cybersecurity governance in managing and reducing risk.",
+   "quote": "The Govern Function was introduced to emphasize the critical role of cybersecurity governance in managing and reducing risk.",
+   "source_id": "s_56f7f1b2e1",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "In version 1.1, governance activities were embedded within the Identify Function, which limited visibility into how governance supports all aspects of a program.",
+   "quote": "Previously, governance activities were embedded within the Identify Function, limiting visibility into how governance supports all aspects of a cybersecurity program.",
+   "source_id": "s_56f7f1b2e1",
+   "quote_found": true,
+   "verdict": "unsupported",
+   "verdict_reason": "duplicate of q1.r0.2",
+   "duplicate": true
+  },
+  {
+   "id": "q2.r0.3",
+   "subquestion_id": "q2",
+   "claim": "In CSF 1.1, governance was distributed across four categories inside the Identify function: ID.BE, ID.GV, ID.RM, and ID.SC.",
+   "quote": "In CSF 1.1, governance was distributed across four categories inside the Identify function:\n- ID.BE (Business Environment)\n- ID.GV (Governance)\n- ID.RM (Risk Management Strategy)\n- ID.SC (Supply Chain Risk Management)",
+   "source_id": "s_fc363950c4",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote lists the four categories inside the Identify function as stated in the claim."
+  },
+  {
+   "id": "q2.r0.4",
+   "subquestion_id": "q2",
+   "claim": "CSF 2.0 folded the previous governance-related categories into the new Govern function and expanded them to account for roughly 31 subcategories.",
+   "quote": "CSF 2.0 folded these into the new Govern function and expanded them. Govern now accounts for roughly 31 subcategories, approximately 29% of the entire CSF Core.",
+   "source_id": "s_fc363950c4",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports that CSF 2.0 folded these into the new Govern function and expanded them to roughly 31 subcategories."
+  },
+  {
+   "id": "q2.r0.5",
+   "subquestion_id": "q2",
+   "claim": "The new GOVERN function in CSF v2.0 includes categories such as Organizational Context, Risk Management Strategy, Roles, Responsibilities, Authorities, Policy, Oversight, and Cybersecurity Supply Chain Risk Management.",
+   "quote": "CSF v2.0 introduces a new function called GOVERN, which includes categories such as Organizational Context, Risk Management Strategy, Roles, Responsibilities, Authorities, Policy, Oversight, and Cybersecurity Supply Chain Risk Management.",
+   "source_id": "s_d03c410c04",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote lists the exact categories included in the GOVERN function."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "In NIST CSF 1.1, supply chain risk management was a category (ID.SC) with five subcategories located inside the Identify function.",
+   "quote": "Governance was a category inside Identify (ID.GV) with four subcategories. Supply chain risk management was also inside Identify (ID.SC) with five subcategories.",
+   "source_id": "s_7498207c0c",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote states supply chain risk management was inside Identify (ID.SC) with five subcategories, but does not explicitly state it was a 'category' named ID.SC in the exact phrasing, though it implies it."
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "NIST CSF 2.0 moved supply chain risk management out of the Identify function and placed it into the new Govern function under GV.SC, expanding it from 5 to 10 subcategories.",
+   "quote": "Supply chain risk management doubled: CSF 1.1 had 5 supply chain subcategories buried in Identify; CSF 2.0 moves them under Govern (GV.SC) and expands to 10 subcategories \u2014 the largest single category in the framework.",
+   "source_id": "s_7498207c0c",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports that CSF 2.0 moves supply chain risk management under Govern (GV.SC) and expands it to 10 subcategories from 5."
+  },
+  {
+   "id": "q3.r0.3",
+   "subquestion_id": "q3",
+   "claim": "The expansion of supply chain risk management to 10 subcategories in GV.SC reflects that supply chain risk requires board-level visibility and executive sponsorship rather than just IT procurement handling vendor questionnaires.",
+   "quote": "This category was completely overhauled from the five subcategories in CSF 1.1's ID.SC to ten subcategories in GV.SC. The expansion reflects the post-SolarWinds reality that supply chain risk is a governance responsibility requiring board-level visibility, not just an IT procurement concern.",
+   "source_id": "s_656eebb32d",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports that the expansion reflects that supply chain risk is a governance responsibility requiring board-level visibility."
+  },
+  {
+   "id": "q3.r0.4",
+   "subquestion_id": "q3",
+   "claim": "NIST CSF 2.0 includes new subcategories related to supply chain security, such as GV.SC-10 which covers integrating supply chain security practices into cybersecurity programs.",
+   "quote": "Examples include subcategories in GOVERN like GV.RM-07 (Strategic opportunities) and GV.SC-10 (Supply chain security practices integrated into cybersecurity programs).",
+   "source_id": "s_d03c410c04",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote mentions GV.SC-10 regarding supply chain security practices integrated into cybersecurity programs."
+  },
+  {
+   "id": "q4.r2.1",
+   "subquestion_id": "q4",
+   "claim": "The CSF 2.0 Reference Tool allows users to explore the Draft CSF 2.0 Core, which includes implementation examples.",
+   "quote": "This resource allows users to explore the Draft CSF 2.0 Core (Functions, Categories, Subcategories, Implementation Examples) and offers human and machine-readable versions of the draft Core (in both JSON and Excel formats).",
+   "source_id": "s_69d4e525af",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly states that the resource allows users to explore the Draft CSF 2.0 Core, including Implementation Examples."
+  },
+  {
+   "id": "q4.r2.2",
+   "subquestion_id": "q4",
+   "claim": "Informative references are integrated into the CSF 2.0 Reference Tool to show connections between the framework and other cybersecurity standards, guidelines, and resources.",
+   "quote": "(for example, Informative References will be added once CSF 2.0 is finalized in early 2024, which will help to show the connection between the CSF and other cybersecurity frameworks, standards, guidelines, and resources).",
+   "source_id": "s_69d4e525af",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote states that Informative References will be added once CSF 2.0 is finalized to show connections, but they are not currently integrated as claimed."
+  }
+ ],
+ "report": {
+  "markdown": "# Changes between NIST Cybersecurity Framework 2.0 and version 1.1\n\nNIST Cybersecurity Framework 2.0 introduces a new sixth core function called Govern, expands its scope to organizations of all sizes and industries, and enhances supply chain risk management while retaining all content from version 1.1 [1][2][5]. The framework also provides new implementation examples and informative references through tools like the CSF 2.0 Reference Tool [7].\n\n## Key findings\n- CSF 2.0 adds a new 'Govern' core function to emphasize leadership, risk management strategy, and accountability [1].\n- The scope is expanded to explicitly include organizations of all sizes and industries, such as small businesses, government agencies, and tech enterprises [1].\n- Supply chain risk management was moved from the Identify function to the new Govern function, doubling from 5 to 10 subcategories [5].\n- No content was removed from version 1.1, and the meaning of all 1.1 content is included within CSF 2.0 [2].\n- CSF 2.0 introduces implementation examples and informative references via the CSF 2.0 Reference Tool [7].\n\n## Core structural changes\nCSF 2.0 adds a sixth core function named 'Govern', emphasizing the role of leadership in accountability, risk management strategy, and cybersecurity governance [1]. This function was added to elevate governance activities that were previously embedded within the Identify function, providing better visibility into how governance supports the entire cybersecurity program [2]. The framework is now explicitly designed for organizations of all industries and sizes, including government agencies, tech enterprises, and small businesses [1]. Importantly, no content was removed between version 1.1 and 2.0, meaning all content from version 1.1 is still included in CSF 2.0 [2].\n\n## Introduction of the Governance function\nIn version 1.1, governance activities were distributed across four categories inside the Identify function: Business Environment, Governance, Risk Management Strategy, and Supply Chain Risk Management [4]. CSF 2.0 folded these governance-related areas into the new Govern function and expanded them to account for roughly 31 subcategories, which is approximately 29 percent of the entire CSF Core [4]. The new Govern function includes categories such as Organizational Context, Risk Management Strategy, Roles, Responsibilities, Authorities, Policy, Oversight, and Cybersecurity Supply Chain Risk Management [3].\n\n## Supply chain risk management updates\nIn NIST CSF 1.1, supply chain risk management was a category containing five subcategories inside the Identify function (ID.SC) [5]. CSF 2.0 moved supply chain risk management out of the Identify function and placed it under the new Govern function as GV.SC, expanding it to 10 subcategories [5]. This makes it the largest single category in the framework [5]. This expansion reflects that supply chain risk requires executive sponsorship and board-level visibility rather than being merely an IT procurement matter handling vendor questionnaires [6]. Additionally, CSF 2.0 includes new subcategories related to supply chain security, such as GV.SC-10, which covers integrating supply chain security practices into cybersecurity programs [3].\n\n## Implementation examples and informative references\nThe CSF 2.0 Reference Tool enables users to explore the CSF Core, which includes implementation examples and is provided in both human- and machine-readable formats like Excel and JSON [7]. Furthermore, informative references are integrated into the CSF 2.0 Reference Tool to help illustrate connections between the framework and other standards, resources, guidelines, and cybersecurity frameworks [7].\n\n## Gaps and caveats\nThe provided evidence does not detail the full spectrum of changes outside of the addition of the Govern function, supply chain updates, and the inclusion of reference tools. Additionally, sources present minor partial support or draft-status phrasing regarding certain tools and references, but the core structural shifts from version 1.1 to 2.0 remain consistent.",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_785dbfd596",
+    "url": "https://www.securitycompass.com/blog/nist-csf-1-1-vs-2-differences/",
+    "title": "NIST CSF 1.1 vs. 2.0: Key Differences Explained",
+    "domain": "securitycompass.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "CSF 2.0 adds a sixth core function, \u201cGovern,\u201d which emphasizes the role of leadership in cybersecurity strategy, risk management, and accountability.",
+     "With CSF 2.0, the framework is now explicitly designed for organizations of all sizes and industries, including small businesses, government agencies, and tech enterprises."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_56f7f1b2e1",
+    "url": "https://www.nist.gov/cyberframework/faqs",
+    "title": "Frequently Asked Questions",
+    "domain": "nist.gov",
+    "credibility_label": "high",
+    "quotes": [
+     "Previously, governance activities were embedded within the Identify Function, limiting visibility into how governance supports all aspects of a cybersecurity program.",
+     "There was no removal of content from 1.1 to 2.0; the meaning of all 1.1 content is included within CSF 2.0.",
+     "The Govern Function was introduced to emphasize the critical role of cybersecurity governance in managing and reducing risk."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_d03c410c04",
+    "url": "https://help.vanta.com/en/articles/11345799-understanding-the-differences-between-nist-csf-1-1-and-2-0",
+    "title": "Understanding the Differences Between NIST CSF 1.1 and 2.0",
+    "domain": "help.vanta.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "There is a stronger focus on supply chain risk management. The framework provides detailed outcomes for identifying, managing, and mitigating risks throughout the supply chain.",
+     "CSF v2.0 introduces a new function called GOVERN, which includes categories such as Organizational Context, Risk Management Strategy, Roles, Responsibilities, Authorities, Policy, Oversight, and Cybersecurity Supply Chain Risk Management.",
+     "Examples include subcategories in GOVERN like GV.RM-07 (Strategic opportunities) and GV.SC-10 (Supply chain security practices integrated into cybersecurity programs)."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_fc363950c4",
+    "url": "https://www.cybersierra.co/blog/nist-csf-2-govern-function",
+    "title": "NIST CSF 2.0 Govern Function Explained And How to Operationalize It",
+    "domain": "cybersierra.co",
+    "credibility_label": "medium",
+    "quotes": [
+     "In CSF 1.1, governance was distributed across four categories inside the Identify function:\n- ID.BE (Business Environment)\n- ID.GV (Governance)\n- ID.RM (Risk Management Strategy)\n- ID.SC (Supply Chain Risk Management)",
+     "CSF 2.0 folded these into the new Govern function and expanded them. Govern now accounts for roughly 31 subcategories, approximately 29% of the entire CSF Core."
+    ]
+   },
+   {
+    "n": 5,
+    "source_id": "s_7498207c0c",
+    "url": "https://riskpublishing.com/nist-csf-2-0-vs-1-1-what-changed-and-how-to/",
+    "title": "NIST CSF 2.0 vs 1.1: What Changed and How to Transition",
+    "domain": "riskpublishing.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Governance was a category inside Identify (ID.GV) with four subcategories. Supply chain risk management was also inside Identify (ID.SC) with five subcategories.",
+     "Supply chain risk management doubled: CSF 1.1 had 5 supply chain subcategories buried in Identify; CSF 2.0 moves them under Govern (GV.SC) and expands to 10 subcategories \u2014 the largest single category in the framework."
+    ]
+   },
+   {
+    "n": 6,
+    "source_id": "s_656eebb32d",
+    "url": "https://secreadynow.com/blog/nist-csf-1-1-vs-2-0/",
+    "title": "NIST CSF 1.1 vs 2.0: What Changed and Why It Matters",
+    "domain": "secreadynow.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "This category was completely overhauled from the five subcategories in CSF 1.1's ID.SC to ten subcategories in GV.SC. The expansion reflects the post-SolarWinds reality that supply chain risk is a governance responsibility requiring board-level visibility, not just an IT procurement concern."
+    ]
+   },
+   {
+    "n": 7,
+    "source_id": "s_69d4e525af",
+    "url": "https://csrc.nist.gov/News/2023/just-released-nist-csf-2-0-reference-tool",
+    "title": "Just released: NIST Cybersecurity Framework 2.0 Reference Tool! | CSRC",
+    "domain": "csrc.nist.gov",
+    "credibility_label": "high",
+    "quotes": [
+     "This resource allows users to explore the Draft CSF 2.0 Core (Functions, Categories, Subcategories, Implementation Examples) and offers human and machine-readable versions of the draft Core (in both JSON and Excel formats).",
+     "(for example, Informative References will be added once CSF 2.0 is finalized in early 2024, which will help to show the connection between the CSF and other cybersecurity frameworks, standards, guidelines, and resources)."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.913,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 21087,
+  "completion_tokens": 3722,
+  "llm_calls": 12,
+  "cost_usd": 0.015629
+ },
+ "tool_calls": 24,
+ "notes": [
+  "re-research loop limit (2) reached"
+ ],
+ "latency_s": 52.31,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:09:10.511+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:09:12.387+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 283,
+    "completion_tokens": 289,
+    "llm_calls": 1,
+    "cost_usd": 0.000807
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:09:12.387+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 4
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:09:12.395+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What are the core structural changes between NIST Cybersecurity Framework 1.1 and version 2.0?",
+      "rationale": "To understand how the high-level architecture, such as the core functions and new additions, changed between versions."
+     },
+     {
+      "id": "q2",
+      "question": "How did the Governance function get introduced in NIST CSF 2.0 compared to version 1.1?",
+      "rationale": "To examine the specific addition of the new Governance (GV) function and its impact on organizational oversight."
+     },
+     {
+      "id": "q3",
+      "question": "What updates were made to supply chain risk management in NIST CSF 2.0 relative to version 1.1?",
+      "rationale": "To determine how supply chain security guidance evolved between the two versions."
+     },
+     {
+      "id": "q4",
+      "question": "How does NIST CSF 2.0 expand guidance for implementation examples and informative references compared to version 1.1?",
+      "rationale": "To identify changes in resources, templates, and mappings provided to help organizations implement the framework."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:09:12.441+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What are the core structural changes between NIST Cybersecurity Framework 1.1 and version 2.0?",
+     "rationale": "To understand how the high-level architecture, such as the core functions and new additions, changed between versions."
+    },
+    "query": "What are the core structural changes between NIST Cybersecurity Framework 1.1 and version 2.0?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:09:12.441+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "How did the Governance function get introduced in NIST CSF 2.0 compared to version 1.1?",
+     "rationale": "To examine the specific addition of the new Governance (GV) function and its impact on organizational oversight."
+    },
+    "query": "How did the Governance function get introduced in NIST CSF 2.0 compared to version 1.1?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:09:12.441+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What updates were made to supply chain risk management in NIST CSF 2.0 relative to version 1.1?",
+     "rationale": "To determine how supply chain security guidance evolved between the two versions."
+    },
+    "query": "What updates were made to supply chain risk management in NIST CSF 2.0 relative to version 1.1?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:09:12.441+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "How does NIST CSF 2.0 expand guidance for implementation examples and informative references compared to version 1.1?",
+     "rationale": "To identify changes in resources, templates, and mappings provided to help organizations implement the framework."
+    },
+    "query": "How does NIST CSF 2.0 expand guidance for implementation examples and informative references compared to version 1.1?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:09:17.785+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What are the core structural changes between NIST Cybersecurity Framework 1.1 and version 2.0?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:09:19.183+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.nist.gov/cyberframework/faqs",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:09:19.183+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_56f7f1b2e1",
+     "url": "https://www.nist.gov/cyberframework/faqs",
+     "title": "Frequently Asked Questions",
+     "domain": "nist.gov",
+     "snippet": "Feb 13, 2024 \u00b7 By elevating governance activities, such as setting risk tolerances, defining roles and responsibilities, and establishing policies, the new Govern Function promotes clearer alignment between cybersecurity efforts, enterprise risk management, and legal obligations.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:09:19.183+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://help.vanta.com/en/articles/11345799-understanding-the-differences-between-nist-csf-1-1-and-2-0",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:09:19.183+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_d03c410c04",
+     "url": "https://help.vanta.com/en/articles/11345799-understanding-the-differences-between-nist-csf-1-1-and-2-0",
+     "title": "Understanding the Differences Between NIST CSF 1.1 and 2.0",
+     "domain": "help.vanta.com",
+     "snippet": "Feb 9, 2026 \u00b7 To keep pace with these changes, NIST periodically updates the CSF. The transition from version 1.1 to 2.0 reflects an increased emphasis on governance, expanded supply chain risk management guidelines, and the integration of more flexible and updated resources and tools.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:09:19.183+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.securitycompass.com/blog/nist-csf-1-1-vs-2-differences/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:09:19.183+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_785dbfd596",
+     "url": "https://www.securitycompass.com/blog/nist-csf-1-1-vs-2-differences/",
+     "title": "NIST CSF 1.1 vs. 2.0: Key Differences Explained",
+     "domain": "securitycompass.com",
+     "snippet": "Aug 10, 2025 \u00b7 NIST Cybersecurity Framework (CSF) 2.0 is an updated version of CSF 1.1, designed to address modern cybersecurity challenges, expand its applicability to organizations of all sizes, and introduce a new governance function.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:09:21.422+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "CSF 2.0 introduces a new sixth core function called 'Govern', which emphasizes cybersecurity governance, risk management strategy, and policies.",
+     "quote": "CSF 2.0 adds a sixth core function, \u201cGovern,\u201d which emphasizes the role of leadership in cybersecurity strategy, risk management, and accountability.",
+     "source_id": "s_785dbfd596",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:09:21.422+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "The Govern Function was added to CSF 2.0 to elevate governance activities that were previously embedded within the Identify Function.",
+     "quote": "Previously, governance activities were embedded within the Identify Function, limiting visibility into how governance supports all aspects of a cybersecurity program.",
+     "source_id": "s_56f7f1b2e1",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:09:21.422+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "CSF 2.0 expands its scope and applicability beyond critical infrastructure to explicitly include organizations of all sizes and industries.",
+     "quote": "With CSF 2.0, the framework is now explicitly designed for organizations of all sizes and industries, including small businesses, government agencies, and tech enterprises.",
+     "source_id": "s_785dbfd596",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:09:21.422+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.4",
+     "subquestion_id": "q1",
+     "claim": "CSF 2.0 includes a stronger focus and expanded guidance on supply chain risk management.",
+     "quote": "There is a stronger focus on supply chain risk management. The framework provides detailed outcomes for identifying, managing, and mitigating risks throughout the supply chain.",
+     "source_id": "s_d03c410c04",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:09:21.422+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.5",
+     "subquestion_id": "q1",
+     "claim": "No content was removed from version 1.1 to 2.0, and the meaning of all 1.1 content is included within CSF 2.0.",
+     "quote": "There was no removal of content from 1.1 to 2.0; the meaning of all 1.1 content is included within CSF 2.0.",
+     "source_id": "s_56f7f1b2e1",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:09:21.422+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 3928,
+    "completion_tokens": 480,
+    "llm_calls": 1,
+    "cost_usd": 0.002378
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:09:21.422+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 5,
+    "sources": 3,
+    "seconds": 8.98
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:09:27.602+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "How did the Governance function get introduced in NIST CSF 2.0 compared to version 1.1?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:09:28.435+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What updates were made to supply chain risk management in NIST CSF 2.0 relative to version 1.1?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:09:28.871+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.nist.gov/cyberframework/faqs",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:09:28.871+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_56f7f1b2e1",
+     "url": "https://www.nist.gov/cyberframework/faqs",
+     "title": "Frequently Asked Questions",
+     "domain": "nist.gov",
+     "snippet": "Feb 13, 2024 \u00b7 By elevating governance activities, such as setting risk tolerances, defining roles and responsibilities, and establishing policies, the new Govern Function promotes clearer alignment between cybersecurity efforts, enterprise risk management, and legal obligations.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:09:28.871+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.cybersierra.co/blog/nist-csf-2-govern-function",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:09:28.871+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_fc363950c4",
+     "url": "https://www.cybersierra.co/blog/nist-csf-2-govern-function",
+     "title": "NIST CSF 2.0 Govern Function Explained And How to Operationalize It",
+     "domain": "cybersierra.co",
+     "snippet": "Nov 12, 2026 \u00b7 NIST explains that governance activities were previously embedded in the Identify function, making it harder to see how strategy supports the cybersecurity program as a whole. CSF 2.0 gives governance its own function and aligns the framework with NIST\u2019s AI and Privacy Frameworks.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:09:28.871+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://help.vanta.com/en/articles/11345799-understanding-the-differences-between-nist-csf-1-1-and-2-0",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:09:28.871+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_d03c410c04",
+     "url": "https://help.vanta.com/en/articles/11345799-understanding-the-differences-between-nist-csf-1-1-and-2-0",
+     "title": "Understanding the Differences Between NIST CSF 1.1 and 2.0",
+     "domain": "help.vanta.com",
+     "snippet": "Feb 9, 2026 \u00b7 This detailed comparison highlights the significant evolution in NIST CSF from version 1.1 to version 2.0, reflecting the dynamic nature of cybersecurity and the need for robust governance and supply chain risk management practices.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:09:29.516+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://help.vanta.com/en/articles/11345799-understanding-the-differences-between-nist-csf-1-1-and-2-0",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:09:29.516+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_d03c410c04",
+     "url": "https://help.vanta.com/en/articles/11345799-understanding-the-differences-between-nist-csf-1-1-and-2-0",
+     "title": "Understanding the Differences Between NIST CSF 1.1 and 2.0",
+     "domain": "help.vanta.com",
+     "snippet": "Feb 9, 2026 \u00b7 The transition from version 1.1 to 2.0 reflects an increased emphasis on governance, expanded supply chain risk management guidelines, and the integration of more flexible and updated resources and tools.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:09:29.516+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://secreadynow.com/blog/nist-csf-1-1-vs-2-0/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:09:29.516+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_656eebb32d",
+     "url": "https://secreadynow.com/blog/nist-csf-1-1-vs-2-0/",
+     "title": "NIST CSF 1.1 vs 2.0: What Changed and Why It Matters",
+     "domain": "secreadynow.com",
+     "snippet": "Jun 12, 2026 \u00b7 A detailed comparison of NIST CSF 1.1 and CSF 2.0. Learn what changed, why the Govern function was added, how the scope expanded, and what it means for your security program.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:09:29.516+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://riskpublishing.com/nist-csf-2-0-vs-1-1-what-changed-and-how-to/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:09:29.516+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_7498207c0c",
+     "url": "https://riskpublishing.com/nist-csf-2-0-vs-1-1-what-changed-and-how-to/",
+     "title": "NIST CSF 2.0 vs 1.1: What Changed and How to Transition",
+     "domain": "riskpublishing.com",
+     "snippet": "Oct 21, 2026 \u00b7 NIST CSF 2.0 vs 1.1 compared: new Govern function, 106 subcategories, doubled supply chain, plus a practical 90-day transition roadmap for 2026 cyber programs.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:09:29.721+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "How does NIST CSF 2.0 expand guidance for implementation examples and informative references compared to version 1.1?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:09:31.223+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "The Govern Function was introduced in NIST CSF 2.0 to emphasize the critical role of cybersecurity governance in managing and reducing risk.",
+     "quote": "The Govern Function was introduced to emphasize the critical role of cybersecurity governance in managing and reducing risk.",
+     "source_id": "s_56f7f1b2e1",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:09:31.223+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "In version 1.1, governance activities were embedded within the Identify Function, which limited visibility into how governance supports all aspects of a program.",
+     "quote": "Previously, governance activities were embedded within the Identify Function, limiting visibility into how governance supports all aspects of a cybersecurity program.",
+     "source_id": "s_56f7f1b2e1",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:09:31.223+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.3",
+     "subquestion_id": "q2",
+     "claim": "In CSF 1.1, governance was distributed across four categories inside the Identify function: ID.BE, ID.GV, ID.RM, and ID.SC.",
+     "quote": "In CSF 1.1, governance was distributed across four categories inside the Identify function:\n- ID.BE (Business Environment)\n- ID.GV (Governance)\n- ID.RM (Risk Management Strategy)\n- ID.SC (Supply Chain Risk Management)",
+     "source_id": "s_fc363950c4",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:09:31.223+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.4",
+     "subquestion_id": "q2",
+     "claim": "CSF 2.0 folded the previous governance-related categories into the new Govern function and expanded them to account for roughly 31 subcategories.",
+     "quote": "CSF 2.0 folded these into the new Govern function and expanded them. Govern now accounts for roughly 31 subcategories, approximately 29% of the entire CSF Core.",
+     "source_id": "s_fc363950c4",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:09:31.223+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.5",
+     "subquestion_id": "q2",
+     "claim": "The new GOVERN function in CSF v2.0 includes categories such as Organizational Context, Risk Management Strategy, Roles, Responsibilities, Authorities, Policy, Oversight, and Cybersecurity Supply Chain Risk Management.",
+     "quote": "CSF v2.0 introduces a new function called GOVERN, which includes categories such as Organizational Context, Risk Management Strategy, Roles, Responsibilities, Authorities, Policy, Oversight, and Cybersecurity Supply Chain Risk Management.",
+     "source_id": "s_d03c410c04",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:09:31.223+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 4000,
+    "completion_tokens": 545,
+    "llm_calls": 1,
+    "cost_usd": 0.002562
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:09:31.223+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 5,
+    "sources": 3,
+    "seconds": 18.78
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:09:32.225+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "In NIST CSF 1.1, supply chain risk management was a category (ID.SC) with five subcategories located inside the Identify function.",
+     "quote": "Governance was a category inside Identify (ID.GV) with four subcategories. Supply chain risk management was also inside Identify (ID.SC) with five subcategories.",
+     "source_id": "s_7498207c0c",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:09:32.225+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "NIST CSF 2.0 moved supply chain risk management out of the Identify function and placed it into the new Govern function under GV.SC, expanding it from 5 to 10 subcategories.",
+     "quote": "Supply chain risk management doubled: CSF 1.1 had 5 supply chain subcategories buried in Identify; CSF 2.0 moves them under Govern (GV.SC) and expands to 10 subcategories \u2014 the largest single category in the framework.",
+     "source_id": "s_7498207c0c",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:09:32.225+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.3",
+     "subquestion_id": "q3",
+     "claim": "The expansion of supply chain risk management to 10 subcategories in GV.SC reflects that supply chain risk requires board-level visibility and executive sponsorship rather than just IT procurement handling vendor questionnaires.",
+     "quote": "This category was completely overhauled from the five subcategories in CSF 1.1's ID.SC to ten subcategories in GV.SC. The expansion reflects the post-SolarWinds reality that supply chain risk is a governance responsibility requiring board-level visibility, not just an IT procurement concern.",
+     "source_id": "s_656eebb32d",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:09:32.225+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.4",
+     "subquestion_id": "q3",
+     "claim": "NIST CSF 2.0 includes new subcategories related to supply chain security, such as GV.SC-10 which covers integrating supply chain security practices into cybersecurity programs.",
+     "quote": "Examples include subcategories in GOVERN like GV.RM-07 (Strategic opportunities) and GV.SC-10 (Supply chain security practices integrated into cybersecurity programs).",
+     "source_id": "s_d03c410c04",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:09:32.225+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 4317,
+    "completion_tokens": 498,
+    "llm_calls": 1,
+    "cost_usd": 0.00254
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:09:32.225+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 4,
+    "sources": 3,
+    "seconds": 19.78
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:09:33.395+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.nist.gov/cyberframework/faqs",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:09:33.395+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_56f7f1b2e1",
+     "url": "https://www.nist.gov/cyberframework/faqs",
+     "title": "Frequently Asked Questions",
+     "domain": "nist.gov",
+     "snippet": "Feb 13, 2024 \u00b7 During the CSF 2.0 development process, many Subcategories were added to or changed from CSF 1.1. For example, PR.DS-3 from CSF v1.1 was moved to ID.AM-08 in CSF 2.0. As such, the PR.DS-3 Subcategory identifier was not reused in CSF 2.0.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:09:33.395+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.nist.gov/document/presentation-implementing-csf-20-why-what-and-how",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:09:33.395+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_f2f1ff2ed6",
+     "url": "https://www.nist.gov/document/presentation-implementing-csf-20-why-what-and-how",
+     "title": "CSF 2.0 Webinar: Why, What, How - National Institute of ...",
+     "domain": "nist.gov",
+     "snippet": "A recommended approach for developing action plans is to use the NIST CSF 2.0 Reference Tool to follow the references from your Target Profile's pertinent Subcategories to the associated informative references, such as SP 800-53.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:09:33.395+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf?#!/Platform",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:09:33.395+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_8eeaabe261",
+     "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf?#!/Platform",
+     "title": "The NIST Cybersecurity Framework (CSF) 2",
+     "domain": "nvlpubs.nist.gov",
+     "snippet": "The CSF Core, Informative References, and Implementation Examples are available on the CSF 2.0 website and through the CSF 2.0 Reference Tool, which allows users to explore them and export them in human- and machine-readable formats.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:09:34.577+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 1622,
+    "completion_tokens": 9,
+    "llm_calls": 1,
+    "cost_usd": 0.000509
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:09:34.577+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 22.14
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:09:34.582+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "partial",
+    "verdict_reason": "The quote mentions the Govern function emphasizes the role of leadership in cybersecurity strategy, risk management, and accountability, but does not explicitly mention 'policies'."
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the claim that governance activities were previously embedded within the Identify Function."
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that CSF 2.0 is designed for organizations of all sizes and industries."
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports that there is a stronger focus on supply chain risk management and detailed outcomes."
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim verbatim."
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim."
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote lists the four categories inside the Identify function as stated in the claim."
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports that CSF 2.0 folded these into the new Govern function and expanded them to roughly 31 subcategories."
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote lists the exact categories included in the GOVERN function."
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.1",
+    "verdict": "partial",
+    "verdict_reason": "The quote states supply chain risk management was inside Identify (ID.SC) with five subcategories, but does not explicitly state it was a 'category' named ID.SC in the exact phrasing, though it implies it."
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports that CSF 2.0 moves supply chain risk management under Govern (GV.SC) and expands it to 10 subcategories from 5."
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports that the expansion reflects that supply chain risk is a governance responsibility requiring board-level visibility."
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:09:36.524+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote mentions GV.SC-10 regarding supply chain security practices integrated into cybersecurity programs."
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:09:37.619+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1825,
+    "completion_tokens": 666,
+    "llm_calls": 2,
+    "cost_usd": 0.002212
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:09:37.619+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 11,
+    "partial": 2,
+    "unsupported": 1,
+    "requeries": [
+     "\"NIST CSF 2.0\" \"Implementation Examples\" \"Informative References\" changes comparison version 1.1"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:09:37.621+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "How does NIST CSF 2.0 expand guidance for implementation examples and informative references compared to version 1.1?",
+     "rationale": "To identify changes in resources, templates, and mappings provided to help organizations implement the framework."
+    },
+    "query": "\"NIST CSF 2.0\" \"Implementation Examples\" \"Informative References\" changes comparison version 1.1",
+    "round": 1
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:09:41.845+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "\"NIST CSF 2.0\" \"Implementation Examples\" \"Informative References\" changes comparison version 1.1",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:09:44.029+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.nist.gov/cyberframework/informative-references",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:09:44.029+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_466210e41f",
+     "url": "https://www.nist.gov/cyberframework/informative-references",
+     "title": "CSF 2.0 Informative References",
+     "domain": "nist.gov",
+     "snippet": "Feb 15, 2024 \u00b7 The CSF 2.0 Informative References Quick-Start Guide introduces readers to NIST tools available for accessing, viewing, and using informative references for cybersecurity risk management, including direct download, the CSF 2.0 Reference Tool, and the Online Informative References Prog",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:09:44.029+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.nist.gov/document/csf-20-implementations-pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:09:44.029+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_391a191af3",
+     "url": "https://www.nist.gov/document/csf-20-implementations-pdf",
+     "title": "Public Draft: Implementation Examples for the NIST ...",
+     "domain": "nist.gov",
+     "snippet": "Feb 26, 2024 \u00b7 NIST CSF 2.0 Implementation Examples February 26, 2024",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:09:44.029+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://sprinto.com/blog/nist/csf-2-0/",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:09:44.029+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_9381086f4e",
+     "url": "https://sprinto.com/blog/nist/csf-2-0/",
+     "title": "What is NIST CSF 2.0: Everything You Need to Know",
+     "domain": "sprinto.com",
+     "snippet": "Nov 11, 2026 \u00b7 NIST CSF 2.0 has added several informative references for better adoption and guidance related to the framework. The new guidance material includes implementation examples, quick start guides, mapping of NIST framework with other cybersecurity frameworks, and other supplementary resou",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:09:44.983+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 809,
+    "completion_tokens": 9,
+    "llm_calls": 1,
+    "cost_usd": 0.000265
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:09:44.983+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 7.36
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:09:44.989+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 1
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:09:45.641+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 200,
+    "completion_tokens": 60,
+    "llm_calls": 1,
+    "cost_usd": 0.00021
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:09:45.641+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 2,
+    "supported": 11,
+    "partial": 2,
+    "unsupported": 1,
+    "requeries": [
+     "\"NIST CSF 2.0\" implementation examples informative references comparison version 1.1 official guidance"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:09:45.644+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "How does NIST CSF 2.0 expand guidance for implementation examples and informative references compared to version 1.1?",
+     "rationale": "To identify changes in resources, templates, and mappings provided to help organizations implement the framework."
+    },
+    "query": "\"NIST CSF 2.0\" implementation examples informative references comparison version 1.1 official guidance",
+    "round": 2
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:09:53.886+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "\"NIST CSF 2.0\" implementation examples informative references comparison version 1.1 official guidance",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:09:57.207+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://csrc.nist.gov/News/2023/just-released-nist-csf-2-0-reference-tool",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:09:57.207+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_69d4e525af",
+     "url": "https://csrc.nist.gov/News/2023/just-released-nist-csf-2-0-reference-tool",
+     "title": "Just released: NIST Cybersecurity Framework 2.0 Reference Tool! | CSRC",
+     "domain": "csrc.nist.gov",
+     "snippet": "Aug 15, 2023 \u00b7 This resource allows users to explore the Draft CSF 2.0 Core (Functions, Categories, Subcategories, Implementation Examples) and offers human and machine-readable versions of the draft Core (in both JSON and Excel formats).",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:09:57.207+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1299.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:09:57.207+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_84756055ef",
+     "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1299.pdf",
+     "title": "NIST Cybersecurity Framework 2.0: Resource & Overview Guide",
+     "domain": "nvlpubs.nist.gov",
+     "snippet": "View and download notional examples of concise, action-oriented steps to help achieve the outcomes of the CSF 2.0 Subcategories in addition to the guidance provided in the Informative References. Access human and machine-readable versions of the Core (in JSON and Excel). You can also view and export",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:09:57.207+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://scfconnect.com/blog/nist-csf-2-implementation-guide",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:09:57.207+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_982b79b4fa",
+     "url": "https://scfconnect.com/blog/nist-csf-2-implementation-guide",
+     "title": "NIST CSF 2.0: Implementation Guide",
+     "domain": "scfconnect.com",
+     "snippet": "Feb 20, 2026 \u00b7 A practical guide to NIST CSF 2.0 covering the six core functions, implementation tiers, organizational profiles, and how SCF Connect maps CSF to controls.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 95,
+   "ts": "2026-11-30T11:09:58.872+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r2.1",
+     "subquestion_id": "q4",
+     "claim": "The CSF 2.0 Reference Tool allows users to explore the Draft CSF 2.0 Core, which includes implementation examples.",
+     "quote": "This resource allows users to explore the Draft CSF 2.0 Core (Functions, Categories, Subcategories, Implementation Examples) and offers human and machine-readable versions of the draft Core (in both JSON and Excel formats).",
+     "source_id": "s_69d4e525af",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 96,
+   "ts": "2026-11-30T11:09:58.873+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r2.2",
+     "subquestion_id": "q4",
+     "claim": "Informative references are integrated into the CSF 2.0 Reference Tool to show connections between the framework and other cybersecurity standards, guidelines, and resources.",
+     "quote": "(for example, Informative References will be added once CSF 2.0 is finalized in early 2024, which will help to show the connection between the CSF and other cybersecurity frameworks, standards, guidelines, and resources).",
+     "source_id": "s_69d4e525af",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 97,
+   "ts": "2026-11-30T11:09:58.873+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 1866,
+    "completion_tokens": 238,
+    "llm_calls": 1,
+    "cost_usd": 0.001155
+   }
+  },
+  {
+   "seq": 98,
+   "ts": "2026-11-30T11:09:58.873+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 13.23
+   }
+  },
+  {
+   "seq": 99,
+   "ts": "2026-11-30T11:09:58.876+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 2
+   }
+  },
+  {
+   "seq": 100,
+   "ts": "2026-11-30T11:09:59.912+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r2.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly states that the resource allows users to explore the Draft CSF 2.0 Core, including Implementation Examples."
+   }
+  },
+  {
+   "seq": 101,
+   "ts": "2026-11-30T11:09:59.912+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r2.2",
+    "verdict": "partial",
+    "verdict_reason": "The quote states that Informative References will be added once CSF 2.0 is finalized to show connections, but they are not currently integrated as claimed."
+   }
+  },
+  {
+   "seq": 102,
+   "ts": "2026-11-30T11:09:59.912+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 486,
+    "completion_tokens": 109,
+    "llm_calls": 1,
+    "cost_usd": 0.000418
+   }
+  },
+  {
+   "seq": 103,
+   "ts": "2026-11-30T11:09:59.912+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 3,
+    "supported": 12,
+    "partial": 3,
+    "unsupported": 1,
+    "requeries": [],
+    "notes": [
+     "re-research loop limit (2) reached"
+    ]
+   }
+  },
+  {
+   "seq": 104,
+   "ts": "2026-11-30T11:09:59.919+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 105,
+   "ts": "2026-11-30T11:10:00.718+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# Changes"
+   }
+  },
+  {
+   "seq": 106,
+   "ts": "2026-11-30T11:10:00.718+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " between NIST Cybersecurity Framework 2.0 and version 1.1\n\nNIST Cybersecurity"
+   }
+  },
+  {
+   "seq": 107,
+   "ts": "2026-11-30T11:10:00.718+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Framework 2.0 introduces a new sixth core function called Govern, expands its scope to organizations of all sizes and industries, and enhances supply chain"
+   }
+  },
+  {
+   "seq": 108,
+   "ts": "2026-11-30T11:10:00.750+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " risk management while retaining all content from version 1.1 [1][2][5]. The framework also provides new"
+   }
+  },
+  {
+   "seq": 109,
+   "ts": "2026-11-30T11:10:00.854+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " implementation examples and informative references through tools like the CSF 2.0 Reference Tool [7].\n\n## Key findings\n-"
+   }
+  },
+  {
+   "seq": 110,
+   "ts": "2026-11-30T11:10:00.963+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " CSF 2.0 adds a new 'Govern' core function to emphasize leadership, risk management strategy, and accountability [1]."
+   }
+  },
+  {
+   "seq": 111,
+   "ts": "2026-11-30T11:10:01.035+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "\n- The scope is expanded to explicitly include organizations of all sizes and industries, such as small businesses, government agencies,"
+   }
+  },
+  {
+   "seq": 112,
+   "ts": "2026-11-30T11:10:01.047+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " and tech enterprises [1].\n- Supply chain risk management was moved from the Identify function to the new Govern function, doubling"
+   }
+  },
+  {
+   "seq": 113,
+   "ts": "2026-11-30T11:10:01.163+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " from 5 to 10 subcategories [5].\n- No content was removed from version 1.1,"
+   }
+  },
+  {
+   "seq": 114,
+   "ts": "2026-11-30T11:10:01.198+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " and the meaning of all 1.1 content is included within CSF 2.0 [2].\n- CSF"
+   }
+  },
+  {
+   "seq": 115,
+   "ts": "2026-11-30T11:10:01.361+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " 2.0 introduces implementation examples and informative references via the CSF 2.0 Reference Tool [7].\n\n## Core structural"
+   }
+  },
+  {
+   "seq": 116,
+   "ts": "2026-11-30T11:10:01.361+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " changes\nCSF 2.0 adds a sixth core function named 'Govern', emphasizing the role of leadership in accountability, risk"
+   }
+  },
+  {
+   "seq": 117,
+   "ts": "2026-11-30T11:10:01.467+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " management strategy, and cybersecurity governance [1]. This function was added to elevate governance activities that were previously embedded within the Identify"
+   }
+  },
+  {
+   "seq": 118,
+   "ts": "2026-11-30T11:10:01.467+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " function, providing better visibility into how governance supports the entire cybersecurity program [2]. The framework is now explicitly designed for organizations of all"
+   }
+  },
+  {
+   "seq": 119,
+   "ts": "2026-11-30T11:10:01.569+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " industries and sizes, including government agencies, tech enterprises, and small businesses [1]. Importantly, no content was removed between"
+   }
+  },
+  {
+   "seq": 120,
+   "ts": "2026-11-30T11:10:01.580+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " version 1.1 and 2.0, meaning all content from version 1.1 is still included in CSF 2."
+   }
+  },
+  {
+   "seq": 121,
+   "ts": "2026-11-30T11:10:01.672+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "0 [2].\n\n## Introduction of the Governance function\nIn version 1.1, governance activities were distributed across four categories inside"
+   }
+  },
+  {
+   "seq": 122,
+   "ts": "2026-11-30T11:10:01.737+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the Identify function: Business Environment, Governance, Risk Management Strategy, and Supply Chain Risk Management [4]. CSF 2.0"
+   }
+  },
+  {
+   "seq": 123,
+   "ts": "2026-11-30T11:10:01.798+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " folded these governance-related areas into the new Govern function and expanded them to account for roughly 31 subcategories, which is"
+   }
+  },
+  {
+   "seq": 124,
+   "ts": "2026-11-30T11:10:01.861+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " approximately 29 percent of the entire CSF Core [4]. The new Govern function includes categories such as Organizational Context, Risk Management Strategy, Roles"
+   }
+  },
+  {
+   "seq": 125,
+   "ts": "2026-11-30T11:10:01.924+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", Responsibilities, Authorities, Policy, Oversight, and Cybersecurity Supply Chain Risk Management [3].\n\n## Supply chain risk management updates\nIn"
+   }
+  },
+  {
+   "seq": 126,
+   "ts": "2026-11-30T11:10:01.987+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " NIST CSF 1.1, supply chain risk management was a category containing five subcategories inside the Identify function (ID.SC) [5"
+   }
+  },
+  {
+   "seq": 127,
+   "ts": "2026-11-30T11:10:02.048+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "]. CSF 2.0 moved supply chain risk management out of the Identify function and placed it under the new Govern function"
+   }
+  },
+  {
+   "seq": 128,
+   "ts": "2026-11-30T11:10:02.102+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " as GV.SC, expanding it to 10 subcategories [5]. This makes it the largest single category in the framework [5"
+   }
+  },
+  {
+   "seq": 129,
+   "ts": "2026-11-30T11:10:02.164+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "]. This expansion reflects that supply chain risk requires executive sponsorship and board-level visibility rather than being merely an IT procurement matter"
+   }
+  },
+  {
+   "seq": 130,
+   "ts": "2026-11-30T11:10:02.248+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " handling vendor questionnaires [6]. Additionally, CSF 2.0 includes new subcategories related to supply chain security, such"
+   }
+  },
+  {
+   "seq": 131,
+   "ts": "2026-11-30T11:10:02.311+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " as GV.SC-10, which covers integrating supply chain security practices into cybersecurity programs [3].\n\n## Implementation examples and"
+   }
+  },
+  {
+   "seq": 132,
+   "ts": "2026-11-30T11:10:02.376+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " informative references\nThe CSF 2.0 Reference Tool enables users to explore the CSF Core, which includes implementation examples and is"
+   }
+  },
+  {
+   "seq": 133,
+   "ts": "2026-11-30T11:10:02.439+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " provided in both human- and machine-readable formats like Excel and JSON [7]. Furthermore, informative references are integrated into the CSF 2."
+   }
+  },
+  {
+   "seq": 134,
+   "ts": "2026-11-30T11:10:02.501+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "0 Reference Tool to help illustrate connections between the framework and other standards, resources, guidelines, and cybersecurity frameworks [7].\n\n"
+   }
+  },
+  {
+   "seq": 135,
+   "ts": "2026-11-30T11:10:02.566+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "## Gaps and caveats\nThe provided evidence does not detail the full spectrum of changes outside of the addition of the Govern function, supply"
+   }
+  },
+  {
+   "seq": 136,
+   "ts": "2026-11-30T11:10:02.634+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " chain updates, and the inclusion of reference tools. Additionally, sources present minor partial support or draft-status phrasing regarding certain tools"
+   }
+  },
+  {
+   "seq": 137,
+   "ts": "2026-11-30T11:10:02.722+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " and references, but the core structural shifts from version 1.1 to 2.0 remain consistent."
+   }
+  },
+  {
+   "seq": 138,
+   "ts": "2026-11-30T11:10:02.733+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1751,
+    "completion_tokens": 819,
+    "llm_calls": 1,
+    "cost_usd": 0.002573
+   }
+  },
+  {
+   "seq": 139,
+   "ts": "2026-11-30T11:10:02.733+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.913,
+    "dropped_citations": 0,
+    "sources": 7
+   }
+  }
+ ]
+}

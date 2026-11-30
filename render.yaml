@@ -21,8 +21,8 @@ services:
         value: https://deepresearch-agent.onrender.com
       - key: RUNS_PER_IP_PER_HOUR
         value: "5"
-      - key: RUNS_PER_DAY_GLOBAL
-        value: "60"
+      - key: RUNS_PER_DAY_GLOBAL # ~10 LLM calls/run; keeps the public demo inside the free-tier daily quota
+        value: "30"
       - key: TAVILY_API_KEY # optional: better search than the keyless DuckDuckGo default
         sync: false
 

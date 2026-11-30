@@ -1,0 +1,1152 @@
+{
+ "question": "What is ColBERT and how does its late interaction retrieval work?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is ColBERT and how does it differ from traditional bi-encoder and cross-encoder retrieval models?",
+   "rationale": "Establishes the definition of ColBERT and its architectural positioning in information retrieval."
+  },
+  {
+   "id": "q2",
+   "question": "How does ColBERT's late interaction mechanism (MaxSim operator) function during retrieval?",
+   "rationale": "Explains the core technical innovation of late interaction and token-level scoring."
+  },
+  {
+   "id": "q3",
+   "question": "What are the efficiency benefits of ColBERT, such as offline document encoding and pre-computing representations?",
+   "rationale": "Details how ColBERT achieves high retrieval speed while maintaining cross-encoder-like effectiveness."
+  }
+ ],
+ "sources": {
+  "s_514520e187": {
+   "id": "s_514520e187",
+   "url": "https://sachinsharma.dev/blogs/colbertv2-late-interaction-vs-cross-encoders-rag-reranking-2026",
+   "title": "ColBERTv2 Late Interaction vs Cross-Encoders: Millisecond RAG Reranking (2026)",
+   "domain": "sachinsharma.dev",
+   "snippet": "5 days ago \u00b7 To solve this, production search systems deploy Two-Stage Retrieval: a fast first-stage candidate retrieval followed by a Neural Reranker. This guide breaks down the architectural showdown between ColBERTv2 Late Interaction (MaxSim), Cross-Encoders (Cohere / BGE), and Bi-Encoder embeddi",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_589ec0af05": {
+   "id": "s_589ec0af05",
+   "url": "https://developer.ibm.com/articles/how-colbert-works/",
+   "title": "How the ColBERT re-ranker model in a RAG system works",
+   "domain": "developer.ibm.com",
+   "snippet": "Sep 3, 2026 \u00b7 Learn how ColBERT uses late interaction and MaxSim scoring to re-rank documents in RAG pipelines, balancing retrieval speed with the deep semantic accuracy of BERT.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_84ffb785aa": {
+   "id": "s_84ffb785aa",
+   "url": "https://ragmehta.substack.com/p/bi-encoder-vs-cross-encoder-vs-colbert",
+   "title": "Bi-Encoder vs Cross-Encoder vs ColBERT and How RAG Decides What Your LLM Reads",
+   "domain": "ragmehta.substack.com",
+   "snippet": "Nov 19, 2026 \u00b7 Like a bi-encoder, it encodes the query and the document separately, so document work happens offline. Unlike a bi-encoder, it keeps one vector per token instead of one vector per text.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_a68e3f93e2": {
+   "id": "s_a68e3f93e2",
+   "url": "https://dataaspirant.com/blog/colbert-explained/",
+   "title": "ColBERT and Late Interaction Explained: MaxSim to ColPali (2026)",
+   "domain": "dataaspirant.com",
+   "snippet": "Sep 11, 2026 \u00b7 ColBERT's answer is to stop pooling. The spectrum is about when query and document first meet. Bi-encoders never let them interact, cross-encoders interact at every layer, and ColBERT delays a cheap interaction until the final scoring step, keeping documents precomputable.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_cf1aa4265a": {
+   "id": "s_cf1aa4265a",
+   "url": "https://mljourney.com/colbert-and-late-interaction-retrieval-how-it-works-and-when-to-use-it/",
+   "title": "ColBERT and Late Interaction Retrieval: How It Works and When to Use It",
+   "domain": "mljourney.com",
+   "snippet": "May 10, 2026 \u00b7 This late interaction mechanism is significantly more expressive than single-vector retrieval, and ColBERT consistently outperforms bi-encoder retrieval on benchmarks while remaining much faster than full cross-encoder reranking.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_40a111dd5b": {
+   "id": "s_40a111dd5b",
+   "url": "https://www.emergentmind.com/topics/colbert-model-architecture",
+   "title": "ColBERT: Late Interaction Neural Retrieval",
+   "domain": "emergentmind.com",
+   "snippet": "ColBERT's design\u2014contextualized token-level encodings, late-interaction via MaxSim, and efficient, modular indexing\u2014has established it as a foundational method for dense passage retrieval.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_f4f26aacb3": {
+   "id": "s_f4f26aacb3",
+   "url": "https://arxiv.org/abs/2004.12832",
+   "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+   "domain": "arxiv.org",
+   "snippet": "Apr 27, 2020 \u00b7 By delaying and yet retaining this fine-granular interaction, ColBERT can leverage the expressiveness of deep LMs while simultaneously gaining the ability to pre-compute document representations offline, considerably speeding up query processing. Jul 25, 2020 \u00b7 By delaying and yet ret",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_bf951653a8": {
+   "id": "s_bf951653a8",
+   "url": "https://dl.acm.org/doi/10.1145/3397271.3401075",
+   "title": "ColBERT | Proceedings of the 43rd International ACM SIGIR ...",
+   "domain": "dl.acm.org",
+   "snippet": "Jul 25, 2020 \u00b7 By delaying and yet retaining this fine-granular interaction, ColBERT can leverage the expressiveness of deep LMs while simultaneously gaining the ability to pre-compute document representations offline, considerably speeding up query processing.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_0d0e40541f": {
+   "id": "s_0d0e40541f",
+   "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/sigir_colbert.pdf",
+   "title": "ColBERT: Efficient and Effective Passage Search via ...",
+   "domain": "people.eecs.berkeley.edu",
+   "snippet": "By delaying and yet retaining this fine-granular interaction, ColBERT can leverage the expressiveness of deep LMs while simultaneously gaining the ability to pre-compute document representations offline, considerably speeding up query processing.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain"
+   ],
+   "fetched": false
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "ColBERT stands for Contextualized Late Interaction over BERT and is a retrieval model balancing the speed of traditional methods with the semantic accuracy of BERT.",
+   "quote": "ColBERT (Contextualized Late Interaction over BERT) is a retrieval model that balances the speed of traditional methods like BM25 (Best Matching 25) with the semantic accuracy of BERT (Bidirectional Encoder Representations from Transformers), an open source deep learning model for natural language understanding.",
+   "source_id": "s_589ec0af05",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states the acronym meaning and the balance between traditional speed and BERT accuracy."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "Bi-encoders encode the query and document separately into a single vector each, allowing document embeddings to be pre-computed offline, but suffer from compression loss since a whole chunk's meaning must fit into one vector.",
+   "quote": "A bi-encoder runs the query and the document through an encoder separately. Each side becomes one vector, and the score is a dot product or cosine similarity.",
+   "source_id": "s_84ffb785aa",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote confirms bi-encoders run query/document separately into one vector each and allow offline computation, but it does not mention compression loss."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "Cross-encoders feed the query and document together into a transformer as a single input for deep interaction across all layers, making them highly accurate but computationally expensive because nothing can be pre-computed.",
+   "quote": "A cross-encoder feeds the query and the document into one transformer as a single input. Every query token attends to every document token in every layer, and the model outputs one score.\nThis is the most accurate of the three, because the model sees both texts at once. It is also the most expensive. Nothing can be computed ahead of time, so you pay one full model pass for every pair you score.",
+   "source_id": "s_84ffb785aa",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly supports all aspects of the claim regarding cross-encoders."
+  },
+  {
+   "id": "q1.r0.4",
+   "subquestion_id": "q1",
+   "claim": "Unlike bi-encoders and cross-encoders, ColBERT uses late interaction by encoding the query and document separately to keep one vector per token, performing the interaction later during scoring via MaxSim.",
+   "quote": "ColBERT, from Omar Khattab and Matei Zaharia at Stanford, takes a middle path. Like a bi-encoder, it encodes the query and the document separately, so document work happens offline. Unlike a bi-encoder, it keeps one vector per token instead of one vector per text. The interaction between query and document happens late, after encoding, in a cheap step called MaxSim.",
+   "source_id": "s_84ffb785aa",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports that ColBERT encodes separately keeping one vector per token and performs late interaction via MaxSim."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "ColBERT computes the relevance score between a query and a document using the MaxSim operator, which finds the maximum similarity for each query token across all document tokens and then sums these per-token maxima.",
+   "quote": "ColBERT encodes the query to a matrix Q of shape (q_len \u00d7 d_model) and the document to a matrix D of shape (d_len \u00d7 d_model) \u2014 one embedding per token. Relevance is computed as the MaxSim operation: for each query token embedding, find its maximum cosine similarity across all document token embeddings, then sum these per-token maxima across all query tokens.",
+   "source_id": "s_cf1aa4265a",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim regarding the MaxSim operator calculation for ColBERT."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "The MaxSim operator allows each query token to independently find its best-matching evidence in the document.",
+   "quote": "This allows each query token to independently find its best matching evidence in the document, which is much more flexible than forcing the entire query-document comparison through a single dot product.",
+   "source_id": "s_cf1aa4265a",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that MaxSim allows each query token to independently find its best matching evidence."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "ColBERT can pre-compute document representations offline, which considerably speeds up query processing.",
+   "quote": "By delaying and yet retaining this fine-granular interaction, ColBERT can leverage the expressiveness of deep LMs while simultaneously gaining the ability to pre-compute document representations offline, considerably speeding up query processing.",
+   "source_id": "s_f4f26aacb3",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports that ColBERT pre-computes document representations offline, speeding up query processing."
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "ColBERT executes two orders-of-magnitude faster and requires four orders-of-magnitude fewer FLOPs per query compared to existing BERT-based models.",
+   "quote": "Results show that ColBERT's effectiveness is competitive with existing BERT-based models (and outperforms every non-BERT baseline), while executing two orders-of-magnitude faster and requiring four orders-of-magnitude fewer FLOPs per query.",
+   "source_id": "s_f4f26aacb3",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the exact performance metrics and comparisons stated in the claim."
+  },
+  {
+   "id": "q3.r0.3",
+   "subquestion_id": "q3",
+   "claim": "ColBERT's pruning-friendly interaction mechanism enables leveraging vector-similarity indexes for end-to-end retrieval directly from a large document collection.",
+   "quote": "Beyond reducing the cost of re-ranking the documents retrieved by a traditional model, ColBERT's pruning-friendly interaction mechanism enables leveraging vector-similarity indexes for end-to-end retrieval directly from a large document collection.",
+   "source_id": "s_f4f26aacb3",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly matches the claim about leveraging vector-similarity indexes for end-to-end retrieval."
+  }
+ ],
+ "report": {
+  "markdown": "# ColBERT and Late Interaction Retrieval\n\nColBERT, which stands for Contextualized Late Interaction over BERT, is a retrieval model designed to balance the speed of traditional methods with the semantic accuracy of BERT [1]. By encoding queries and documents separately to retain individual token vectors, it uses a late interaction mechanism called MaxSim to compute relevance scores efficiently [2][3].\n\n## Key findings\n- ColBERT stands for Contextualized Late Interaction over BERT, balancing traditional retrieval speed with BERT's semantic accuracy [1].\n- Unlike bi-encoders that use a single vector per text, ColBERT maintains one vector per token for queries and documents [2].\n- Unlike expensive cross-encoders, ColBERT encodes query and document text separately so document representations can be computed offline [2][4].\n- The MaxSim operator calculates relevance by finding the maximum cosine similarity for each query token across document tokens and summing the maxima [3].\n- ColBERT executes two orders of magnitude faster and requires four orders of magnitude fewer FLOPs per query compared to other BERT-based models [4].\n\n## What is ColBERT and how does it differ from traditional models?\nColBERT is a retrieval model that aims to bridge the gap between the speed of traditional methods like BM25 and the semantic accuracy of BERT [1]. Traditional bi-encoders encode the query and document separately into a single vector each, allowing document embeddings to be pre-computed offline, but they suffer from compression loss because an entire text's meaning must be squeezed into one vector [2]. Cross-encoders feed the query and document into a transformer as a single input for deep interaction across all layers, making them highly accurate but computationally expensive because nothing can be pre-computed ahead of time [2]. ColBERT takes a middle path by encoding the query and document separately to keep one vector per token, pushing the interaction step to a later stage [2].\n\n## How the MaxSim operator functions during retrieval\nColBERT encodes the query into a matrix of shape (q_len x d_model) and the document into a matrix of shape (d_len x d_model), resulting in one embedding per token [3]. The relevance score is then computed using the MaxSim operation [3]. For each query token embedding, the operator finds its maximum cosine similarity across all document token embeddings, and then sums these per-token maxima across all query tokens [3]. This mechanism provides flexibility by allowing each query token to independently find its best-matching evidence within the document, rather than forcing the entire comparison through a single dot product [3].\n\n## Efficiency benefits and pre-computing representations\nBecause ColBERT delays fine-granular interaction while still retaining it, it can leverage the expressiveness of deep language models while pre-computing document representations offline to significantly speed up query processing [4]. It achieves performance that is competitive with existing BERT-based models while executing two orders-of-magnitude faster and requiring four orders-of-magnitude fewer FLOPs per query [4]. Additionally, ColBERT features a pruning-friendly interaction mechanism that enables the use of vector-similarity indexes for end-to-end retrieval directly from a large document collection [4].\n\n## Gaps and caveats\nThe provided evidence does not detail the exact hardware requirements or indexing steps needed to perform offline document encoding, nor does it discuss specific failure modes or limitations of the MaxSim operator on highly ambiguous queries. Additionally, the texts do not provide direct comparative statistics regarding retrieval accuracy against cross-encoders, only noting that ColBERT is competitive with existing BERT-based models and outperforms non-BERT baselines [4].",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_589ec0af05",
+    "url": "https://developer.ibm.com/articles/how-colbert-works/",
+    "title": "How the ColBERT re-ranker model in a RAG system works",
+    "domain": "developer.ibm.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "ColBERT (Contextualized Late Interaction over BERT) is a retrieval model that balances the speed of traditional methods like BM25 (Best Matching 25) with the semantic accuracy of BERT (Bidirectional Encoder Representations from Transformers), an open source deep learning model for natural language understanding."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_84ffb785aa",
+    "url": "https://ragmehta.substack.com/p/bi-encoder-vs-cross-encoder-vs-colbert",
+    "title": "Bi-Encoder vs Cross-Encoder vs ColBERT and How RAG Decides What Your LLM Reads",
+    "domain": "ragmehta.substack.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "A bi-encoder runs the query and the document through an encoder separately. Each side becomes one vector, and the score is a dot product or cosine similarity.",
+     "A cross-encoder feeds the query and the document into one transformer as a single input. Every query token attends to every document token in every layer, and the model outputs one score.\nThis is the most accurate of the three, because the model sees both texts at once. It is also the most expensive. Nothing can be computed ahead of time, so you pay one full model pass for every pair you score.",
+     "ColBERT, from Omar Khattab and Matei Zaharia at Stanford, takes a middle path. Like a bi-encoder, it encodes the query and the document separately, so document work happens offline. Unlike a bi-encoder, it keeps one vector per token instead of one vector per text. The interaction between query and document happens late, after encoding, in a cheap step called MaxSim."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_cf1aa4265a",
+    "url": "https://mljourney.com/colbert-and-late-interaction-retrieval-how-it-works-and-when-to-use-it/",
+    "title": "ColBERT and Late Interaction Retrieval: How It Works and When to Use It",
+    "domain": "mljourney.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "ColBERT encodes the query to a matrix Q of shape (q_len \u00d7 d_model) and the document to a matrix D of shape (d_len \u00d7 d_model) \u2014 one embedding per token. Relevance is computed as the MaxSim operation: for each query token embedding, find its maximum cosine similarity across all document token embeddings, then sum these per-token maxima across all query tokens.",
+     "This allows each query token to independently find its best matching evidence in the document, which is much more flexible than forcing the entire query-document comparison through a single dot product."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_f4f26aacb3",
+    "url": "https://arxiv.org/abs/2004.12832",
+    "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+    "domain": "arxiv.org",
+    "credibility_label": "high",
+    "quotes": [
+     "By delaying and yet retaining this fine-granular interaction, ColBERT can leverage the expressiveness of deep LMs while simultaneously gaining the ability to pre-compute document representations offline, considerably speeding up query processing.",
+     "Results show that ColBERT's effectiveness is competitive with existing BERT-based models (and outperforms every non-BERT baseline), while executing two orders-of-magnitude faster and requiring four orders-of-magnitude fewer FLOPs per query.",
+     "Beyond reducing the cost of re-ranking the documents retrieved by a traditional model, ColBERT's pruning-friendly interaction mechanism enables leveraging vector-similarity indexes for end-to-end retrieval directly from a large document collection."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.95,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 17128,
+  "completion_tokens": 3100,
+  "llm_calls": 7,
+  "cost_usd": 0.012889
+ },
+ "tool_calls": 12,
+ "notes": [],
+ "latency_s": 36.48,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:22:48.651+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:22:53.689+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 279,
+    "completion_tokens": 204,
+    "llm_calls": 1,
+    "cost_usd": 0.000594
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:22:53.689+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 3
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:22:53.694+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is ColBERT and how does it differ from traditional bi-encoder and cross-encoder retrieval models?",
+      "rationale": "Establishes the definition of ColBERT and its architectural positioning in information retrieval."
+     },
+     {
+      "id": "q2",
+      "question": "How does ColBERT's late interaction mechanism (MaxSim operator) function during retrieval?",
+      "rationale": "Explains the core technical innovation of late interaction and token-level scoring."
+     },
+     {
+      "id": "q3",
+      "question": "What are the efficiency benefits of ColBERT, such as offline document encoding and pre-computing representations?",
+      "rationale": "Details how ColBERT achieves high retrieval speed while maintaining cross-encoder-like effectiveness."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:22:53.699+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is ColBERT and how does it differ from traditional bi-encoder and cross-encoder retrieval models?",
+     "rationale": "Establishes the definition of ColBERT and its architectural positioning in information retrieval."
+    },
+    "query": "What is ColBERT and how does it differ from traditional bi-encoder and cross-encoder retrieval models?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:22:53.699+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "How does ColBERT's late interaction mechanism (MaxSim operator) function during retrieval?",
+     "rationale": "Explains the core technical innovation of late interaction and token-level scoring."
+    },
+    "query": "How does ColBERT's late interaction mechanism (MaxSim operator) function during retrieval?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:22:53.699+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What are the efficiency benefits of ColBERT, such as offline document encoding and pre-computing representations?",
+     "rationale": "Details how ColBERT achieves high retrieval speed while maintaining cross-encoder-like effectiveness."
+    },
+    "query": "What are the efficiency benefits of ColBERT, such as offline document encoding and pre-computing representations?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:22:56.881+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "How does ColBERT's late interaction mechanism (MaxSim operator) function during retrieval?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:22:58.613+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://dataaspirant.com/blog/colbert-explained/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:22:58.613+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_a68e3f93e2",
+     "url": "https://dataaspirant.com/blog/colbert-explained/",
+     "title": "ColBERT and Late Interaction Explained: MaxSim to ColPali (2026)",
+     "domain": "dataaspirant.com",
+     "snippet": "Sep 11, 2026 \u00b7 ColBERT's answer is to stop pooling. The spectrum is about when query and document first meet. Bi-encoders never let them interact, cross-encoders interact at every layer, and ColBERT delays a cheap interaction until the final scoring step, keeping documents precomputable.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:22:58.613+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://mljourney.com/colbert-and-late-interaction-retrieval-how-it-works-and-when-to-use-it/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:22:58.613+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_cf1aa4265a",
+     "url": "https://mljourney.com/colbert-and-late-interaction-retrieval-how-it-works-and-when-to-use-it/",
+     "title": "ColBERT and Late Interaction Retrieval: How It Works and When to Use It",
+     "domain": "mljourney.com",
+     "snippet": "May 10, 2026 \u00b7 This late interaction mechanism is significantly more expressive than single-vector retrieval, and ColBERT consistently outperforms bi-encoder retrieval on benchmarks while remaining much faster than full cross-encoder reranking.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:22:58.613+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.emergentmind.com/topics/colbert-model-architecture",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:22:58.613+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_40a111dd5b",
+     "url": "https://www.emergentmind.com/topics/colbert-model-architecture",
+     "title": "ColBERT: Late Interaction Neural Retrieval",
+     "domain": "emergentmind.com",
+     "snippet": "ColBERT's design\u2014contextualized token-level encodings, late-interaction via MaxSim, and efficient, modular indexing\u2014has established it as a foundational method for dense passage retrieval.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:23:04.232+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What are the efficiency benefits of ColBERT, such as offline document encoding and pre-computing representations?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:23:07.641+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/2004.12832",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:23:07.641+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_f4f26aacb3",
+     "url": "https://arxiv.org/abs/2004.12832",
+     "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+     "domain": "arxiv.org",
+     "snippet": "Apr 27, 2020 \u00b7 By delaying and yet retaining this fine-granular interaction, ColBERT can leverage the expressiveness of deep LMs while simultaneously gaining the ability to pre-compute document representations offline, considerably speeding up query processing. Jul 25, 2020 \u00b7 By delaying and yet ret",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:23:07.641+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://dl.acm.org/doi/10.1145/3397271.3401075",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:23:07.641+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_bf951653a8",
+     "url": "https://dl.acm.org/doi/10.1145/3397271.3401075",
+     "title": "ColBERT | Proceedings of the 43rd International ACM SIGIR ...",
+     "domain": "dl.acm.org",
+     "snippet": "Jul 25, 2020 \u00b7 By delaying and yet retaining this fine-granular interaction, ColBERT can leverage the expressiveness of deep LMs while simultaneously gaining the ability to pre-compute document representations offline, considerably speeding up query processing.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:23:07.641+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/sigir_colbert.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:23:07.641+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_0d0e40541f",
+     "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/sigir_colbert.pdf",
+     "title": "ColBERT: Efficient and Effective Passage Search via ...",
+     "domain": "people.eecs.berkeley.edu",
+     "snippet": "By delaying and yet retaining this fine-granular interaction, ColBERT can leverage the expressiveness of deep LMs while simultaneously gaining the ability to pre-compute document representations offline, considerably speeding up query processing.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:23:09.044+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is ColBERT and how does it differ from traditional bi-encoder and cross-encoder retrieval models?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:23:10.145+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "ColBERT can pre-compute document representations offline, which considerably speeds up query processing.",
+     "quote": "By delaying and yet retaining this fine-granular interaction, ColBERT can leverage the expressiveness of deep LMs while simultaneously gaining the ability to pre-compute document representations offline, considerably speeding up query processing.",
+     "source_id": "s_f4f26aacb3",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:23:10.145+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "ColBERT executes two orders-of-magnitude faster and requires four orders-of-magnitude fewer FLOPs per query compared to existing BERT-based models.",
+     "quote": "Results show that ColBERT's effectiveness is competitive with existing BERT-based models (and outperforms every non-BERT baseline), while executing two orders-of-magnitude faster and requiring four orders-of-magnitude fewer FLOPs per query.",
+     "source_id": "s_f4f26aacb3",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:23:10.145+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.3",
+     "subquestion_id": "q3",
+     "claim": "ColBERT's pruning-friendly interaction mechanism enables leveraging vector-similarity indexes for end-to-end retrieval directly from a large document collection.",
+     "quote": "Beyond reducing the cost of re-ranking the documents retrieved by a traditional model, ColBERT's pruning-friendly interaction mechanism enables leveraging vector-similarity indexes for end-to-end retrieval directly from a large document collection.",
+     "source_id": "s_f4f26aacb3",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:23:10.145+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 863,
+    "completion_tokens": 336,
+    "llm_calls": 1,
+    "cost_usd": 0.001099
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:23:10.145+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 16.45
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:23:10.765+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://sachinsharma.dev/blogs/colbertv2-late-interaction-vs-cross-encoders-rag-reranking-2026",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:23:10.765+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_514520e187",
+     "url": "https://sachinsharma.dev/blogs/colbertv2-late-interaction-vs-cross-encoders-rag-reranking-2026",
+     "title": "ColBERTv2 Late Interaction vs Cross-Encoders: Millisecond RAG Reranking (2026)",
+     "domain": "sachinsharma.dev",
+     "snippet": "5 days ago \u00b7 To solve this, production search systems deploy Two-Stage Retrieval: a fast first-stage candidate retrieval followed by a Neural Reranker. This guide breaks down the architectural showdown between ColBERTv2 Late Interaction (MaxSim), Cross-Encoders (Cohere / BGE), and Bi-Encoder embeddi",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:23:10.765+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://developer.ibm.com/articles/how-colbert-works/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:23:10.765+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_589ec0af05",
+     "url": "https://developer.ibm.com/articles/how-colbert-works/",
+     "title": "How the ColBERT re-ranker model in a RAG system works",
+     "domain": "developer.ibm.com",
+     "snippet": "Sep 3, 2026 \u00b7 Learn how ColBERT uses late interaction and MaxSim scoring to re-rank documents in RAG pipelines, balancing retrieval speed with the deep semantic accuracy of BERT.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:23:10.765+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://ragmehta.substack.com/p/bi-encoder-vs-cross-encoder-vs-colbert",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:23:10.765+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_84ffb785aa",
+     "url": "https://ragmehta.substack.com/p/bi-encoder-vs-cross-encoder-vs-colbert",
+     "title": "Bi-Encoder vs Cross-Encoder vs ColBERT and How RAG Decides What Your LLM Reads",
+     "domain": "ragmehta.substack.com",
+     "snippet": "Nov 19, 2026 \u00b7 Like a bi-encoder, it encodes the query and the document separately, so document work happens offline. Unlike a bi-encoder, it keeps one vector per token instead of one vector per text.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:23:15.264+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "ColBERT computes the relevance score between a query and a document using the MaxSim operator, which finds the maximum similarity for each query token across all document tokens and then sums these per-token maxima.",
+     "quote": "ColBERT encodes the query to a matrix Q of shape (q_len \u00d7 d_model) and the document to a matrix D of shape (d_len \u00d7 d_model) \u2014 one embedding per token. Relevance is computed as the MaxSim operation: for each query token embedding, find its maximum cosine similarity across all document token embeddings, then sum these per-token maxima across all query tokens.",
+     "source_id": "s_cf1aa4265a",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:23:15.264+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "The MaxSim operator allows each query token to independently find its best-matching evidence in the document.",
+     "quote": "This allows each query token to independently find its best matching evidence in the document, which is much more flexible than forcing the entire query-document comparison through a single dot product.",
+     "source_id": "s_cf1aa4265a",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:23:15.264+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 10392,
+    "completion_tokens": 747,
+    "llm_calls": 2,
+    "cost_usd": 0.004985
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:23:15.264+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 21.57
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:23:17.745+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "ColBERT stands for Contextualized Late Interaction over BERT and is a retrieval model balancing the speed of traditional methods with the semantic accuracy of BERT.",
+     "quote": "ColBERT (Contextualized Late Interaction over BERT) is a retrieval model that balances the speed of traditional methods like BM25 (Best Matching 25) with the semantic accuracy of BERT (Bidirectional Encoder Representations from Transformers), an open source deep learning model for natural language understanding.",
+     "source_id": "s_589ec0af05",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:23:17.745+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "Bi-encoders encode the query and document separately into a single vector each, allowing document embeddings to be pre-computed offline, but suffer from compression loss since a whole chunk's meaning must fit into one vector.",
+     "quote": "A bi-encoder runs the query and the document through an encoder separately. Each side becomes one vector, and the score is a dot product or cosine similarity.",
+     "source_id": "s_84ffb785aa",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:23:17.745+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "Cross-encoders feed the query and document together into a transformer as a single input for deep interaction across all layers, making them highly accurate but computationally expensive because nothing can be pre-computed.",
+     "quote": "A cross-encoder feeds the query and the document into one transformer as a single input. Every query token attends to every document token in every layer, and the model outputs one score.\nThis is the most accurate of the three, because the model sees both texts at once. It is also the most expensive. Nothing can be computed ahead of time, so you pay one full model pass for every pair you score.",
+     "source_id": "s_84ffb785aa",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:23:17.745+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.4",
+     "subquestion_id": "q1",
+     "claim": "Unlike bi-encoders and cross-encoders, ColBERT uses late interaction by encoding the query and document separately to keep one vector per token, performing the interaction later during scoring via MaxSim.",
+     "quote": "ColBERT, from Omar Khattab and Matei Zaharia at Stanford, takes a middle path. Like a bi-encoder, it encodes the query and the document separately, so document work happens offline. Unlike a bi-encoder, it keeps one vector per token instead of one vector per text. The interaction between query and document happens late, after encoding, in a cheap step called MaxSim.",
+     "source_id": "s_84ffb785aa",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:23:17.745+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 2877,
+    "completion_tokens": 562,
+    "llm_calls": 1,
+    "cost_usd": 0.002268
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:23:17.745+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 4,
+    "sources": 3,
+    "seconds": 24.05
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:23:17.747+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:23:19.960+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states the acronym meaning and the balance between traditional speed and BERT accuracy."
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:23:19.960+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "partial",
+    "verdict_reason": "The quote confirms bi-encoders run query/document separately into one vector each and allow offline computation, but it does not mention compression loss."
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:23:19.960+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly supports all aspects of the claim regarding cross-encoders."
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:23:19.960+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports that ColBERT encodes separately keeping one vector per token and performs late interaction via MaxSim."
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:23:19.960+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim regarding the MaxSim operator calculation for ColBERT."
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:23:19.960+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that MaxSim allows each query token to independently find its best matching evidence."
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:23:19.960+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports that ColBERT pre-computes document representations offline, speeding up query processing."
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:23:19.960+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the exact performance metrics and comparisons stated in the claim."
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:23:19.960+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly matches the claim about leveraging vector-similarity indexes for end-to-end retrieval."
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:23:19.960+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1381,
+    "completion_tokens": 513,
+    "llm_calls": 1,
+    "cost_usd": 0.001697
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:23:19.960+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 8,
+    "partial": 1,
+    "unsupported": 0,
+    "requeries": [],
+    "notes": []
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:23:19.966+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:23:25.124+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# ColBERT and Late Interaction Retrieval\n\nColBERT, which stands for Contextualized Late Interaction over BERT, is a retrieval model designed to balance the speed of traditional methods with the semantic accuracy of BERT [1]. By encoding queries and documents separately to retain individual token vectors, it uses a late interaction mechanism called MaxSim to compute relevance scores efficiently [2][3].\n\n## Key findings\n- ColBERT stands for Contextualized Late Interaction over BERT, balancing traditional retrieval speed with BERT's semantic accuracy [1].\n- Unlike bi-encoders that use a single vector per text, ColBERT maintains one vector per token for queries and documents [2].\n- Unlike expensive cross-encoders, ColBERT encodes query and document text separately so document representations can be computed offline [2][4].\n- The MaxSim operator calculates relevance by finding the maximum cosine similarity for each query token across document tokens and summing the maxima [3].\n- ColBERT executes two orders of magnitude faster and requires four orders of magnitude fewer FLOPs per query compared to other BERT-based models [4].\n\n## What is ColBERT and how does it differ from traditional models?\nColBERT is a retrieval model that aims to bridge the gap between the speed of traditional methods like BM25 and the semantic accuracy of BERT [1]. Traditional bi-encoders encode the query and document separately into a single vector each, allowing document embeddings to be pre-computed offline, but they suffer from compression loss because an entire text's meaning must be squeezed into one vector [2]. Cross-encoders feed the query and document into a transformer as a single input for deep interaction across all layers, making them highly accurate but computationally expensive because nothing can be pre-computed ahead of time [2]. ColBERT takes a middle path by encoding the query and document separately to keep one vector per token, pushing the interaction step to a later stage [2].\n\n## How the MaxSim operator functions during retrieval\nColBERT encodes the query into a matrix of shape (q_len x d_model) and the document into a matrix of shape (d_len x d_model), resulting in one embedding per token [3]. The relevance score is then computed using the MaxSim operation [3]. For each query token embedding, the operator finds its maximum cosine similarity across all document token embeddings, and then sums these per-token maxima across all query tokens [3]. This mechanism provides flexibility by allowing each query token to independently find its best-matching evidence within the document, rather than forcing the entire comparison through a single dot product [3].\n\n## Efficiency benefits and pre-computing representations\nBecause ColBERT delays fine-granular interaction while still retaining it, it can leverage the expressiveness of deep language models while pre-computing document representations offline to significantly speed up query processing [4]. It achieves performance that is competitive with existing BERT-based models while executing two orders-of-magnitude faster and requiring four orders-of-magnitude fewer FLOPs per query [4]. Additionally, ColBERT features a pruning-friendly interaction mechanism that enables the use of vector-similarity indexes for end-to-end retrieval directly from a large document collection [4].\n\n## Gaps and caveats\nThe provided evidence does not detail the exact hardware requirements or indexing steps needed to perform offline document encoding, nor does it discuss specific failure modes or limitations of the MaxSim operator on highly ambiguous queries. Additionally, the texts do not provide direct comparative statistics regarding retrieval accuracy against cross-encoders, only noting that ColBERT is competitive with existing BERT-based models and outperforms non-BERT baselines [4]."
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:23:25.124+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1336,
+    "completion_tokens": 738,
+    "llm_calls": 1,
+    "cost_usd": 0.002246
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:23:25.124+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.95,
+    "dropped_citations": 0,
+    "sources": 4
+   }
+  }
+ ]
+}

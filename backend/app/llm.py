@@ -37,6 +37,21 @@ class LLMClient(Protocol):
     ) -> tuple[str, Usage]: ...
 
 
+def _is_daily_quota(body: str) -> bool:
+    return bool(re.search(r"per ?day|PerDay|RPD", body, re.I))
+
+
+def _retry_delay(body: str, default: float, cap: float = 30.0) -> float:
+    """Honour the provider's RetryInfo (e.g. "retryDelay": "23s") for per-minute limits."""
+    m = re.search(r'"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"', body)
+    return min(float(m.group(1)) + 1, cap) if m else default
+
+
+def _quota_message(body: str) -> str:
+    m = re.search(r'"message"\s*:\s*"([^"]{0,300})', body)
+    return m.group(1) if m else body[:200]
+
+
 def _estimate_tokens(text: str) -> int:
     return max(1, len(text) // 4)
 
@@ -75,14 +90,21 @@ class OpenAICompatLLM:
             raise LLMError("LLM_API_KEY / GEMINI_API_KEY is not configured")
         last: Exception | None = None
         for base, key, model in self._endpoints(fast):
-            for attempt in range(2):
+            for attempt in range(3):
                 try:
                     r = await self._client.post(
                         f"{base.rstrip('/')}/chat/completions",
                         headers={"Authorization": f"Bearer {key}"},
                         json={**body, "model": model},
                     )
-                    if r.status_code in (429, 500, 502, 503, 504):
+                    if r.status_code == 429:
+                        last = LLMError(f"429: {_quota_message(r.text)}")
+                        if _is_daily_quota(r.text):  # waiting won't help: try the fallback model
+                            log.warning("llm_daily_quota", model=model)
+                            break
+                        await asyncio.sleep(_retry_delay(r.text, default=5 * (attempt + 1)))
+                        continue
+                    if r.status_code in (500, 502, 503, 504):
                         last = LLMError(f"{r.status_code}: {r.text[:200]}")
                         await asyncio.sleep(2 * (attempt + 1))
                         continue

@@ -1,0 +1,1550 @@
+{
+ "question": "What is chain-of-thought prompting and what did Wei et al. find?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is chain-of-thought prompting in large language models?",
+   "rationale": "To define the core concepts and mechanisms behind chain-of-thought prompting."
+  },
+  {
+   "id": "q2",
+   "question": "What did Wei et al. find in their foundational paper on chain-of-thought prompting?",
+   "rationale": "To directly address the specific findings and conclusions of Wei et al.'s research."
+  },
+  {
+   "id": "q3",
+   "question": "What specific models and tasks did Wei et al. evaluate in their chain-of-thought prompting study?",
+   "rationale": "To understand the experimental setup and scope of the evaluation conducted by Wei et al."
+  }
+ ],
+ "sources": {
+  "s_39292655a8": {
+   "id": "s_39292655a8",
+   "url": "https://arxiv.org/abs/2210.03493",
+   "title": "Automatic Chain of Thought Prompting in Large Language Models",
+   "domain": "arxiv.org",
+   "snippet": "Oct 7, 2022 \u00b7 Large language models (LLMs) can perform complex reasoning by generating intermediate reasoning steps. Providing these steps for prompting demonstrations is called chain-of-thought (CoT) prompting. Chain-of-thought prompting is a technique used to guide large language models (LLMs) to ",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_5bd403a2f3": {
+   "id": "s_5bd403a2f3",
+   "url": "https://arxiv.org/abs/2201.11903",
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "domain": "arxiv.org",
+   "snippet": "Jan 28, 2022 \u00b7 Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_e44dd6f25d": {
+   "id": "s_e44dd6f25d",
+   "url": "https://www.ibm.com/think/topics/chain-of-thoughts",
+   "title": "What is chain of thought (CoT) prompting?",
+   "domain": "ibm.com",
+   "snippet": "Chain of thought (CoT) is a prompt engineering technique that enhances the output of large language models (LLMs), particularly for complex tasks involving multistep reasoning.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_022fef39cf": {
+   "id": "s_022fef39cf",
+   "url": "https://arxiv.org/pdf/2201.11903",
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large ...Chain-of-Thought Prompting Elicits Reasoning in Large ...Chain of Thought Prompting Elicits Reasoning in Large ...Chain-of-thought prompting: w",
+   "domain": "arxiv.org",
+   "snippet": "Google Research, Brain Team {jasonwei,dennyzhou}@google.com See full list on arxiv.org The observed benefits of using chain-of-thought prompting raises the natural question of whether the same performance improvements can be conferred via other types of prompting. Figure 5 shows an ablation study wi",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_cb3240f125": {
+   "id": "s_cb3240f125",
+   "url": "https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html",
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "domain": "proceedings.neurips.cc",
+   "snippet": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empirical gains can be striking.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_5adb3224d4": {
+   "id": "s_5adb3224d4",
+   "url": "https://arxiv.org/pdf/2201.11903v4",
+   "title": "Chain of Thought Prompting Elicits Reasoning in Large ...",
+   "domain": "arxiv.org",
+   "snippet": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empirical gains can be striking.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_f4bbdc5f3d": {
+   "id": "s_f4bbdc5f3d",
+   "url": "https://dlnext.acm.org/doi/10.5555/3600270.3602070",
+   "title": "Chain-of-thought prompting elicits reasoning in large ...",
+   "domain": "dlnext.acm.org",
+   "snippet": "Nov 28, 2022 \u00b7 Experiments on three large language models show that chain-of-thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_a39e4e664b": {
+   "id": "s_a39e4e664b",
+   "url": "https://arxiv.org/pdf/2201.11903v6",
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large ...Chain-of-thought prompting elicits reasoning in large ...Chain-of-Thought Prompting Elicits Reasoning in Large ...Chain of Thought Prompting El",
+   "domain": "arxiv.org",
+   "snippet": "Google Research, Brain Team {jasonwei,dennyzhou}@google.com See full list on arxiv.org The observed benefits of using chain-of-thought prompting raises the natural question of whether the same performance improvements can be conferred via other types of prompting. Figure 5 shows an ablation study wi",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_9afdcfb9d8": {
+   "id": "s_9afdcfb9d8",
+   "url": "https://dl.acm.org/doi/10.5555/3600270.3602070",
+   "title": "Chain-of-thought prompting elicits reasoning in large ...",
+   "domain": "dl.acm.org",
+   "snippet": "Nov 28, 2022 \u00b7 Experiments on three large language models show that chain-of-thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_a49a8588b6": {
+   "id": "s_a49a8588b6",
+   "url": "https://openreview.net/forum?id=_VjQlMeSB_J",
+   "title": "Verifying your browser",
+   "domain": "openreview.net",
+   "snippet": "Oct 31, 2022 \u00b7 Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empirical gains can be striking.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_975b488fb5": {
+   "id": "s_975b488fb5",
+   "url": "https://www.researchgate.net/publication/358232899_Chain_of_Thought_Prompting_Elicits_Reasoning_in_Large_Language_Models",
+   "title": "Chain of Thought Prompting Elicits Reasoning in Large ...",
+   "domain": "researchgate.net",
+   "snippet": "Jan 27, 2022 \u00b7 This paper explores the ability of language models to generate a coherent chain of thought -- a series of short sentences that mimic the reasoning process a person might have when...",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_8e4950f24c": {
+   "id": "s_8e4950f24c",
+   "url": "https://neurips.cc/virtual/2022/poster/54087",
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "domain": "neurips.cc",
+   "snippet": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "Chain-of-thought prompting involves generating a series of intermediate reasoning steps to help large language models perform complex reasoning.",
+   "quote": "Large language models (LLMs) can perform complex reasoning by generating intermediate reasoning steps. Providing these steps for prompting demonstrations is called chain-of-thought (CoT) prompting.",
+   "source_id": "s_39292655a8",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that LLMs perform complex reasoning by generating intermediate steps, which is called CoT prompting."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "Chain of thought prompting can be implemented using a simple prompt like 'Let's think step by step' or by providing a few manual demonstrations consisting of a question and a reasoning chain.",
+   "quote": "CoT prompting has two major paradigms. One leverages a simple prompt like \"Let's think step by step\" to facilitate step-by-step thinking before answering a question. The other uses a few manual demonstrations one by one, each composed of a question and a reasoning chain that leads to an answer.",
+   "source_id": "s_39292655a8",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly describes the two paradigms matching the implementations mentioned in the claim."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "Chain of thought prompting is a prompt engineering technique that improves large language model performance on complex tasks involving multistep reasoning, such as arithmetic, commonsense, and symbolic reasoning.",
+   "quote": "Chain of thought (CoT) is a prompt engineering technique that enhances the output of large language models (LLMs), particularly for complex tasks involving multistep reasoning. It facilitates problem-solving by guiding the model through a step-by-step reasoning process by using a coherent series of logical steps.",
+   "source_id": "s_e44dd6f25d",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote supports that CoT is a prompt engineering technique for multistep reasoning, but does not explicitly mention 'arithmetic, commonsense, and symbolic reasoning'."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "Wei et al. found that chain-of-thought prompting significantly improves the ability of large language models to perform complex reasoning across arithmetic, commonsense, and symbolic reasoning tasks.",
+   "quote": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+   "source_id": "s_5bd403a2f3",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote confirms that experiments show chain of thought prompting improves performance on arithmetic, commonsense, and symbolic reasoning tasks, but does not explicitly mention Wei et al. (though implied by source)."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "Prompting a 540B-parameter language model with eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K benchmark of math word problems, outperforming finetuned GPT-3 with a verifier.",
+   "quote": "For instance, prompting a 540B-parameter language model with just eight chain of thought exemplars achieves state of the art accuracy on the GSM8K benchmark of math word problems, surpassing even finetuned GPT-3 with a verifier.",
+   "source_id": "s_5bd403a2f3",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the claim regarding the 540B-parameter model, eight exemplars, GSM8K benchmark, and outperforming finetuned GPT-3 with a verifier."
+  },
+  {
+   "id": "q2.r0.3",
+   "subquestion_id": "q2",
+   "claim": "Wei et al. demonstrated that reasoning abilities emerge naturally in sufficiently large language models through chain-of-thought prompting.",
+   "quote": "In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting.",
+   "source_id": "s_cb3240f125",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports that reasoning abilities emerge naturally in sufficiently large language models via chain of thought prompting."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "Wei et al. evaluated three large language models in their study on chain-of-thought prompting.",
+   "quote": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+   "source_id": "s_5bd403a2f3",
+   "quote_found": true,
+   "verdict": "unsupported",
+   "verdict_reason": "duplicate of q2.r0.1",
+   "duplicate": true
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "The tasks evaluated by Wei et al. included arithmetic, commonsense, and symbolic reasoning tasks.",
+   "quote": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+   "source_id": "s_5bd403a2f3",
+   "quote_found": true,
+   "verdict": "unsupported",
+   "verdict_reason": "duplicate of q2.r0.1",
+   "duplicate": true
+  },
+  {
+   "id": "q3.r2.1",
+   "subquestion_id": "q3",
+   "claim": "Wei et al. experimented on three large language models in their study.",
+   "quote": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+   "source_id": "s_8e4950f24c",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly states that experiments were conducted on three large language models."
+  },
+  {
+   "id": "q3.r2.2",
+   "subquestion_id": "q3",
+   "claim": "The tasks evaluated included arithmetic, commonsense, and symbolic reasoning tasks.",
+   "quote": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+   "source_id": "s_8e4950f24c",
+   "quote_found": true,
+   "verdict": "unsupported",
+   "verdict_reason": "duplicate of q3.r2.1",
+   "duplicate": true
+  }
+ ],
+ "report": {
+  "markdown": "# Research Report: Chain-of-Thought Prompting and Findings by Wei et al.\n\nChain-of-thought prompting is a prompt engineering technique that improves large language model performance on complex tasks by generating intermediate reasoning steps [1][2]. In their foundational study, Wei et al. found that this technique significantly enhances performance across arithmetic, commonsense, and symbolic reasoning tasks, and demonstrated that these reasoning abilities emerge naturally in sufficiently large models [3][4].\n\n## Key findings\n- Chain-of-thought prompting generates a series of intermediate reasoning steps to guide large language models through complex problem-solving [1][2].\n- The technique can be implemented using a simple phrase like \"Let's think step by step\" or through manual demonstrations containing a question and a reasoning chain [1].\n- Wei et al. found that chain-of-thought prompting significantly improves large language model performance on arithmetic, commonsense, and symbolic reasoning tasks [3].\n- Prompting a 540B-parameter language model with eight chain-of-thought exemplars achieved state-of-the-art accuracy on the GSM8K math word problems benchmark, outperforming a finetuned GPT-3 with a verifier [3].\n- Wei et al. demonstrated that reasoning abilities emerge naturally in sufficiently large language models via chain-of-thought exemplars [4].\n\n## What is chain-of-thought prompting?\nChain-of-thought prompting is a prompt engineering technique designed to help large language models handle complex tasks involving multistep reasoning, such as arithmetic, commonsense, and symbolic reasoning [1][2]. It works by guiding the model through a coherent series of logical, step-by-step reasoning processes before arriving at an answer [1][2]. There are two major paradigms for implementing chain-of-thought prompting: using a simple prompt such as \"Let's think step by step,\" or providing a few manual demonstrations where each demonstration consists of a question followed by a reasoning chain leading to an answer [1].\n\n## Findings by Wei et al.\nWei et al. conducted experiments showing that chain-of-thought prompting significantly improves performance on various arithmetic, commonsense, and symbolic reasoning tasks [3]. They demonstrated that reasoning abilities emerge naturally in sufficiently large language models when a few chain-of-thought demonstrations are provided as exemplars in the prompts [4]. For example, prompting a 540B-parameter language model with just eight chain-of-thought exemplars achieved state-of-the-art accuracy on the GSM8K benchmark of math word problems, surpassing a finetuned GPT-3 model that used a verifier [3]. Regarding the specific scope of their study, Wei et al. performed their experiments on three large language models [5].\n\n## Gaps and caveats\nThe provided evidence does not specify the names or exact architectures of the three large language models evaluated in the study by Wei et al., nor does it detail all the specific tasks beyond the general categories of arithmetic, commonsense, and symbolic reasoning.",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_39292655a8",
+    "url": "https://arxiv.org/abs/2210.03493",
+    "title": "Automatic Chain of Thought Prompting in Large Language Models",
+    "domain": "arxiv.org",
+    "credibility_label": "high",
+    "quotes": [
+     "Large language models (LLMs) can perform complex reasoning by generating intermediate reasoning steps. Providing these steps for prompting demonstrations is called chain-of-thought (CoT) prompting.",
+     "CoT prompting has two major paradigms. One leverages a simple prompt like \"Let's think step by step\" to facilitate step-by-step thinking before answering a question. The other uses a few manual demonstrations one by one, each composed of a question and a reasoning chain that leads to an answer."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_e44dd6f25d",
+    "url": "https://www.ibm.com/think/topics/chain-of-thoughts",
+    "title": "What is chain of thought (CoT) prompting?",
+    "domain": "ibm.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Chain of thought (CoT) is a prompt engineering technique that enhances the output of large language models (LLMs), particularly for complex tasks involving multistep reasoning. It facilitates problem-solving by guiding the model through a step-by-step reasoning process by using a coherent series of logical steps."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_5bd403a2f3",
+    "url": "https://arxiv.org/abs/2201.11903",
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "domain": "arxiv.org",
+    "credibility_label": "high",
+    "quotes": [
+     "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+     "For instance, prompting a 540B-parameter language model with just eight chain of thought exemplars achieves state of the art accuracy on the GSM8K benchmark of math word problems, surpassing even finetuned GPT-3 with a verifier."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_cb3240f125",
+    "url": "https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html",
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "domain": "proceedings.neurips.cc",
+    "credibility_label": "medium",
+    "quotes": [
+     "In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting."
+    ]
+   },
+   {
+    "n": 5,
+    "source_id": "s_8e4950f24c",
+    "url": "https://neurips.cc/virtual/2022/poster/54087",
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "domain": "neurips.cc",
+    "credibility_label": "medium",
+    "quotes": [
+     "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.933,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 8262,
+  "completion_tokens": 2437,
+  "llm_calls": 10,
+  "cost_usd": 0.008571
+ },
+ "tool_calls": 19,
+ "notes": [
+  "q3: no readable pages for query '\"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\" Wei et al. models evaluated tasks'",
+  "re-research loop limit (2) reached"
+ ],
+ "latency_s": 46.3,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:19:21.241+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:19:22.278+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 283,
+    "completion_tokens": 197,
+    "llm_calls": 1,
+    "cost_usd": 0.000577
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:19:22.278+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 3
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:19:22.283+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is chain-of-thought prompting in large language models?",
+      "rationale": "To define the core concepts and mechanisms behind chain-of-thought prompting."
+     },
+     {
+      "id": "q2",
+      "question": "What did Wei et al. find in their foundational paper on chain-of-thought prompting?",
+      "rationale": "To directly address the specific findings and conclusions of Wei et al.'s research."
+     },
+     {
+      "id": "q3",
+      "question": "What specific models and tasks did Wei et al. evaluate in their chain-of-thought prompting study?",
+      "rationale": "To understand the experimental setup and scope of the evaluation conducted by Wei et al."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:19:22.290+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is chain-of-thought prompting in large language models?",
+     "rationale": "To define the core concepts and mechanisms behind chain-of-thought prompting."
+    },
+    "query": "What is chain-of-thought prompting in large language models?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:19:22.290+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "What did Wei et al. find in their foundational paper on chain-of-thought prompting?",
+     "rationale": "To directly address the specific findings and conclusions of Wei et al.'s research."
+    },
+    "query": "What did Wei et al. find in their foundational paper on chain-of-thought prompting?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:19:22.290+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What specific models and tasks did Wei et al. evaluate in their chain-of-thought prompting study?",
+     "rationale": "To understand the experimental setup and scope of the evaluation conducted by Wei et al."
+    },
+    "query": "What specific models and tasks did Wei et al. evaluate in their chain-of-thought prompting study?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:19:24.983+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is chain-of-thought prompting in large language models?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:19:25.511+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/2210.03493",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:19:25.511+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_39292655a8",
+     "url": "https://arxiv.org/abs/2210.03493",
+     "title": "Automatic Chain of Thought Prompting in Large Language Models",
+     "domain": "arxiv.org",
+     "snippet": "Oct 7, 2022 \u00b7 Large language models (LLMs) can perform complex reasoning by generating intermediate reasoning steps. Providing these steps for prompting demonstrations is called chain-of-thought (CoT) prompting. Chain-of-thought prompting is a technique used to guide large language models (LLMs) to ",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:19:25.511+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/2201.11903",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:19:25.511+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_5bd403a2f3",
+     "url": "https://arxiv.org/abs/2201.11903",
+     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "domain": "arxiv.org",
+     "snippet": "Jan 28, 2022 \u00b7 In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:19:25.511+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.ibm.com/think/topics/chain-of-thoughts",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:19:25.511+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_e44dd6f25d",
+     "url": "https://www.ibm.com/think/topics/chain-of-thoughts",
+     "title": "What is chain of thought (CoT) prompting?",
+     "domain": "ibm.com",
+     "snippet": "Chain of thought (CoT) is a prompt engineering technique that enhances the output of large language models (LLMs), particularly for complex tasks involving multistep reasoning.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:19:26.961+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "What did Wei et al. find in their foundational paper on chain-of-thought prompting?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:19:27.677+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "Chain-of-thought prompting involves generating a series of intermediate reasoning steps to help large language models perform complex reasoning.",
+     "quote": "Large language models (LLMs) can perform complex reasoning by generating intermediate reasoning steps. Providing these steps for prompting demonstrations is called chain-of-thought (CoT) prompting.",
+     "source_id": "s_39292655a8",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:19:27.677+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "Chain of thought prompting can be implemented using a simple prompt like 'Let's think step by step' or by providing a few manual demonstrations consisting of a question and a reasoning chain.",
+     "quote": "CoT prompting has two major paradigms. One leverages a simple prompt like \"Let's think step by step\" to facilitate step-by-step thinking before answering a question. The other uses a few manual demonstrations one by one, each composed of a question and a reasoning chain that leads to an answer.",
+     "source_id": "s_39292655a8",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:19:27.678+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "Chain of thought prompting is a prompt engineering technique that improves large language model performance on complex tasks involving multistep reasoning, such as arithmetic, commonsense, and symbolic reasoning.",
+     "quote": "Chain of thought (CoT) is a prompt engineering technique that enhances the output of large language models (LLMs), particularly for complex tasks involving multistep reasoning. It facilitates problem-solving by guiding the model through a step-by-step reasoning process by using a coherent series of logical steps.",
+     "source_id": "s_e44dd6f25d",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:19:27.678+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 2587,
+    "completion_tokens": 380,
+    "llm_calls": 1,
+    "cost_usd": 0.001726
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:19:27.678+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 5.39
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:19:28.158+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/2201.11903",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:19:28.158+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_5bd403a2f3",
+     "url": "https://arxiv.org/abs/2201.11903",
+     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "domain": "arxiv.org",
+     "snippet": "Jan 28, 2022 \u00b7 Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:19:28.158+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/pdf/2201.11903",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:19:28.158+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_022fef39cf",
+     "url": "https://arxiv.org/pdf/2201.11903",
+     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large ...Chain-of-Thought Prompting Elicits Reasoning in Large ...Chain of Thought Prompting Elicits Reasoning in Large ...Chain-of-thought prompting: w",
+     "domain": "arxiv.org",
+     "snippet": "Google Research, Brain Team {jasonwei,dennyzhou}@google.com See full list on arxiv.org The observed benefits of using chain-of-thought prompting raises the natural question of whether the same performance improvements can be conferred via other types of prompting. Figure 5 shows an ablation study wi",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:19:28.158+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:19:28.158+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_cb3240f125",
+     "url": "https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html",
+     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "domain": "proceedings.neurips.cc",
+     "snippet": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empirical gains can be striking.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:19:29.386+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What specific models and tasks did Wei et al. evaluate in their chain-of-thought prompting study?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:19:29.640+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/2201.11903",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:19:29.640+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_5bd403a2f3",
+     "url": "https://arxiv.org/abs/2201.11903",
+     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "domain": "arxiv.org",
+     "snippet": "Jan 28, 2022 \u00b7 Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:19:29.640+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/pdf/2201.11903v4",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:19:29.640+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_5adb3224d4",
+     "url": "https://arxiv.org/pdf/2201.11903v4",
+     "title": "Chain of Thought Prompting Elicits Reasoning in Large ...",
+     "domain": "arxiv.org",
+     "snippet": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empirical gains can be striking.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:19:29.640+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://dlnext.acm.org/doi/10.5555/3600270.3602070",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:19:29.640+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_f4bbdc5f3d",
+     "url": "https://dlnext.acm.org/doi/10.5555/3600270.3602070",
+     "title": "Chain-of-thought prompting elicits reasoning in large ...",
+     "domain": "dlnext.acm.org",
+     "snippet": "Nov 28, 2022 \u00b7 Experiments on three large language models show that chain-of-thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:19:30.152+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "Wei et al. found that chain-of-thought prompting significantly improves the ability of large language models to perform complex reasoning across arithmetic, commonsense, and symbolic reasoning tasks.",
+     "quote": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+     "source_id": "s_5bd403a2f3",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:19:30.152+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "Prompting a 540B-parameter language model with eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K benchmark of math word problems, outperforming finetuned GPT-3 with a verifier.",
+     "quote": "For instance, prompting a 540B-parameter language model with just eight chain of thought exemplars achieves state of the art accuracy on the GSM8K benchmark of math word problems, surpassing even finetuned GPT-3 with a verifier.",
+     "source_id": "s_5bd403a2f3",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:19:30.152+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.3",
+     "subquestion_id": "q2",
+     "claim": "Wei et al. demonstrated that reasoning abilities emerge naturally in sufficiently large language models through chain-of-thought prompting.",
+     "quote": "In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting.",
+     "source_id": "s_cb3240f125",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:19:30.152+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 1136,
+    "completion_tokens": 359,
+    "llm_calls": 1,
+    "cost_usd": 0.001238
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:19:30.152+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 3,
+    "sources": 3,
+    "seconds": 7.87
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:19:30.543+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "Wei et al. evaluated three large language models in their study on chain-of-thought prompting.",
+     "quote": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+     "source_id": "s_5bd403a2f3",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:19:30.543+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "The tasks evaluated by Wei et al. included arithmetic, commonsense, and symbolic reasoning tasks.",
+     "quote": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+     "source_id": "s_5bd403a2f3",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:19:30.543+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 934,
+    "completion_tokens": 183,
+    "llm_calls": 1,
+    "cost_usd": 0.000738
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:19:30.543+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 8.25
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:19:30.547+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:19:32.085+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that LLMs perform complex reasoning by generating intermediate steps, which is called CoT prompting."
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:19:32.085+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly describes the two paradigms matching the implementations mentioned in the claim."
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:19:32.085+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "partial",
+    "verdict_reason": "The quote supports that CoT is a prompt engineering technique for multistep reasoning, but does not explicitly mention 'arithmetic, commonsense, and symbolic reasoning'."
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:19:32.085+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "partial",
+    "verdict_reason": "The quote confirms that experiments show chain of thought prompting improves performance on arithmetic, commonsense, and symbolic reasoning tasks, but does not explicitly mention Wei et al. (though implied by source)."
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:19:32.085+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the claim regarding the 540B-parameter model, eight exemplars, GSM8K benchmark, and outperforming finetuned GPT-3 with a verifier."
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:19:32.085+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports that reasoning abilities emerge naturally in sufficiently large language models via chain of thought prompting."
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:19:33.136+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1163,
+    "completion_tokens": 386,
+    "llm_calls": 2,
+    "cost_usd": 0.001314
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:19:33.136+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 4,
+    "partial": 2,
+    "unsupported": 2,
+    "requeries": [
+     "\"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\" Wei et al. models evaluated tasks"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:19:33.139+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What specific models and tasks did Wei et al. evaluate in their chain-of-thought prompting study?",
+     "rationale": "To understand the experimental setup and scope of the evaluation conducted by Wei et al."
+    },
+    "query": "\"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\" Wei et al. models evaluated tasks",
+    "round": 1
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:19:40.895+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "\"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\" Wei et al. models evaluated tasks",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:19:41.589+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/pdf/2201.11903v6",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:19:41.589+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_a39e4e664b",
+     "url": "https://arxiv.org/pdf/2201.11903v6",
+     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large ...Chain-of-thought prompting elicits reasoning in large ...Chain-of-Thought Prompting Elicits Reasoning in Large ...Chain of Thought Prompting El",
+     "domain": "arxiv.org",
+     "snippet": "Google Research, Brain Team {jasonwei,dennyzhou}@google.com See full list on arxiv.org The observed benefits of using chain-of-thought prompting raises the natural question of whether the same performance improvements can be conferred via other types of prompting. Figure 5 shows an ablation study wi",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:19:41.589+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://dl.acm.org/doi/10.5555/3600270.3602070",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:19:41.589+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_9afdcfb9d8",
+     "url": "https://dl.acm.org/doi/10.5555/3600270.3602070",
+     "title": "Chain-of-thought prompting elicits reasoning in large ...",
+     "domain": "dl.acm.org",
+     "snippet": "Nov 28, 2022 \u00b7 Experiments on three large language models show that chain-of-thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:19:41.589+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://openreview.net/forum?id=_VjQlMeSB_J",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:19:41.589+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_a49a8588b6",
+     "url": "https://openreview.net/forum?id=_VjQlMeSB_J",
+     "title": "Verifying your browser",
+     "domain": "openreview.net",
+     "snippet": "Oct 31, 2022 \u00b7 Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empirical gains can be striking.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:19:41.589+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 8.45
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:19:41.592+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 1
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:19:42.867+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 197,
+    "completion_tokens": 67,
+    "llm_calls": 1,
+    "cost_usd": 0.000227
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:19:42.867+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 2,
+    "supported": 4,
+    "partial": 2,
+    "unsupported": 2,
+    "requeries": [
+     "\"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\" Wei et al. evaluated models tasks arithmetic commonsense symbolic"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:19:42.870+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What specific models and tasks did Wei et al. evaluate in their chain-of-thought prompting study?",
+     "rationale": "To understand the experimental setup and scope of the evaluation conducted by Wei et al."
+    },
+    "query": "\"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\" Wei et al. evaluated models tasks arithmetic commonsense symbolic",
+    "round": 2
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:19:52.926+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "\"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\" Wei et al. evaluated models tasks arithmetic commonsense symbolic",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:19:54.568+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.researchgate.net/publication/358232899_Chain_of_Thought_Prompting_Elicits_Reasoning_in_Large_Language_Models",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:19:54.568+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_975b488fb5",
+     "url": "https://www.researchgate.net/publication/358232899_Chain_of_Thought_Prompting_Elicits_Reasoning_in_Large_Language_Models",
+     "title": "Chain of Thought Prompting Elicits Reasoning in Large ...",
+     "domain": "researchgate.net",
+     "snippet": "Jan 27, 2022 \u00b7 This paper explores the ability of language models to generate a coherent chain of thought -- a series of short sentences that mimic the reasoning process a person might have when...",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:19:54.568+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://neurips.cc/virtual/2022/poster/54087",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:19:54.568+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_8e4950f24c",
+     "url": "https://neurips.cc/virtual/2022/poster/54087",
+     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "domain": "neurips.cc",
+     "snippet": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:19:55.777+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r2.1",
+     "subquestion_id": "q3",
+     "claim": "Wei et al. experimented on three large language models in their study.",
+     "quote": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+     "source_id": "s_8e4950f24c",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:19:55.777+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r2.2",
+     "subquestion_id": "q3",
+     "claim": "The tasks evaluated included arithmetic, commonsense, and symbolic reasoning tasks.",
+     "quote": "Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks.",
+     "source_id": "s_8e4950f24c",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:19:55.777+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 590,
+    "completion_tokens": 174,
+    "llm_calls": 1,
+    "cost_usd": 0.000612
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:19:55.777+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 2,
+    "sources": 2,
+    "seconds": 12.91
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:19:55.781+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 2
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:20:02.949+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r2.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly states that experiments were conducted on three large language models."
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:20:02.949+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 343,
+    "completion_tokens": 63,
+    "llm_calls": 1,
+    "cost_usd": 0.00026
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:20:02.949+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 3,
+    "supported": 5,
+    "partial": 2,
+    "unsupported": 3,
+    "requeries": [],
+    "notes": [
+     "re-research loop limit (2) reached"
+    ]
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:20:02.955+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:20:07.525+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# Research Report: Chain-of-Thought Prompting and Findings by Wei et al.\n\nChain-of-thought prompting is a prompt engineering technique that improves large language model performance on complex tasks by generating intermediate reasoning steps [1][2]. In their foundational study, Wei et al. found that this technique significantly enhances performance across arithmetic, commonsense, and symbolic reasoning tasks, and demonstrated that these reasoning abilities emerge naturally in sufficiently large models [3][4].\n\n## Key findings\n- Chain-of-thought prompting generates a series of intermediate reasoning steps to guide large language models through complex problem-solving [1][2].\n- The technique can be implemented using a simple phrase like \"Let's think step by step\" or through manual demonstrations containing a question and a reasoning chain [1].\n- Wei et al. found that chain-of-thought prompting significantly improves large language model performance on arithmetic, commonsense, and symbolic reasoning tasks [3].\n- Prompting a 540B-parameter language model with eight chain-of-thought exemplars achieved state-of-the-art accuracy on the GSM8K math word problems benchmark, outperforming a finetuned GPT-3 with a verifier [3].\n- Wei et al. demonstrated that reasoning abilities emerge naturally in sufficiently large language models via chain-of-thought exemplars [4].\n\n## What is chain-of-thought prompting?\nChain-of-thought prompting is a prompt engineering technique designed to help large language models handle complex tasks involving multistep reasoning, such as arithmetic, commonsense, and symbolic reasoning [1][2]. It works by guiding the model through a coherent series of logical, step-by-step reasoning processes before arriving at an answer [1][2]. There are two major paradigms for implementing chain-of-thought prompting: using a simple prompt such as \"Let's think step by step,\" or providing a few manual demonstrations where each demonstration consists of a question followed by a reasoning chain leading to an answer [1].\n\n## Findings by Wei et al.\nWei et al. conducted experiments showing that chain-of-thought prompting significantly improves performance on various arithmetic, commonsense, and symbolic reasoning tasks [3]. They demonstrated that reasoning abilities emerge naturally in sufficiently large language models when a few chain-of-thought demonstrations are provided as exemplars in the prompts [4]. For example, prompting a 540B-parameter language model with just eight chain-of-thought exemplars achieved state-of-the-art accuracy on the GSM8K benchmark of math word problems, surpassing a finetuned GPT-3 model that used a verifier [3]. Regarding the specific scope of their study, Wei et al. performed their experiments on three large language models [5].\n\n## Gaps and caveats\nThe provided evidence does not specify the names or exact architectures of the three large language models evaluated in the study by Wei et al., nor does it detail all the specific tasks beyond the general categories of arithmetic, commonsense, and symbolic reasoning."
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:20:07.525+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1029,
+    "completion_tokens": 628,
+    "llm_calls": 1,
+    "cost_usd": 0.001879
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:20:07.525+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.933,
+    "dropped_citations": 0,
+    "sources": 5
+   }
+  }
+ ]
+}

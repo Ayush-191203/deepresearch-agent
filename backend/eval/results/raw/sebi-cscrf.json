@@ -1,0 +1,2173 @@
+{
+ "question": "What is SEBI's Cybersecurity and Cyber Resilience Framework (CSCRF)?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is SEBI's Cybersecurity and Cyber Resilience Framework (CSCRF) and when was it introduced?",
+   "rationale": "To understand the core definition, objectives, and official launch timeline of the framework."
+  },
+  {
+   "id": "q2",
+   "question": "Which entities and market participants are regulated under SEBI's CSCRF?",
+   "rationale": "To identify the scope and applicability of the framework across different financial market institutions."
+  },
+  {
+   "id": "q3",
+   "question": "What are the key standards, pillars, and compliance requirements mandated by SEBI's CSCRF?",
+   "rationale": "To detail the technical requirements, governance structures, and reporting mandates imposed on regulated entities."
+  }
+ ],
+ "sources": {
+  "s_6899d13a55": {
+   "id": "s_6899d13a55",
+   "url": "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html",
+   "title": "Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs)",
+   "domain": "sebi.gov.in",
+   "snippet": "Aug 20, 2024 \u00b7 Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs) Aug 20, 2024 | Circular No.: SEBI/HO/ ITD-1/ITD_CSC_EXT/P/CIR/2024/113 of 0",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_7b8075af04": {
+   "id": "s_7b8075af04",
+   "url": "https://cpl.thalesgroup.com/sites/default/files/content/compliance_brief/2024-in-cscrf-by-sebi-cb.pdf",
+   "title": "Addressing The Requirements of Cybersecurity and Cyber ...",
+   "domain": "cpl.thalesgroup.com",
+   "snippet": "The Cybersecurity and Cyber Resilience Framework (CSCRF) aims to provide standards and guidelines for strengthening cyber resilience and maintaining robust cybersecurity of SEBI REs.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_57969e6664": {
+   "id": "s_57969e6664",
+   "url": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2024/09/sebi-cscrf-our-point-of-view.pdf",
+   "title": "CSCRF \u2013 Our Point of View - KPMG",
+   "domain": "assets.kpmg.com",
+   "snippet": "\u2022 The Securities and Exchange Board of India (SEBI) has announced a new Cybersecurity and Cyber Resilience Framework (CSCRF) on 20th August 2024 which aims to address cybersecurity challenges and enhance cyber resilience of SEBI regulated entities across the Indian financial markets.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_667c7591e9": {
+   "id": "s_667c7591e9",
+   "url": "https://peltatech.com/resources/sebi-cscrf-applicability",
+   "title": "SEBI CSCRF Applicability: Which Regulated Entities Must Comply",
+   "domain": "peltatech.com",
+   "snippet": "Aug 27, 2026 \u00b7 CSCRF applies to SEBI-regulated entities in the securities market, including stock exchanges, clearing corporations, depositories, stock brokers, depository participants, mutual funds and AMCs, KRAs, RTAs, investment advisers, research analysts, portfolio managers, AIFs and more.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_853fe198b6": {
+   "id": "s_853fe198b6",
+   "url": "https://www.adayptus.com/blog/sebi-cscrf-compliance-guide",
+   "title": "SEBI CSCRF Compliance Guide (2026)",
+   "domain": "adayptus.com",
+   "snippet": "Jul 9, 2026 \u00b7 The Cybersecurity and Cyber Resilience Framework (CSCRF), issued by the Securities and Exchange Board of India (SEBI), is now the definitive rulebook for every SEBI-regulated entity \u2014 from national exchanges to individual research analysts.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_76efb4dcc1": {
+   "id": "s_76efb4dcc1",
+   "url": "https://www.sebi.gov.in/sebi_data/faqfiles/jun-2025/1749647139924.pdf",
+   "title": "Frequently Asked Questions (FAQs) on Cybersecurity and Cyber ...",
+   "domain": "sebi.gov.in",
+   "snippet": "objective of CSCRF is to address evolving cyber threats, to align with the industry standards, to encourage efficient audits, and to ensure compliance by SEBI REs. 2. In light of the queries and sugg. ti. ns received and consultation held with REs, Frequently Asked Questions (FAQs) have been prep.",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_5e55adeff8": {
+   "id": "s_5e55adeff8",
+   "url": "https://qualysec.com/sebi-cscrf-compliance/",
+   "title": "SEBI CSCRF Compliance : Requirements & Checklist",
+   "domain": "qualysec.com",
+   "snippet": "Sep 5, 2026 \u00b7 Explore SEBI CSCRF requirements, deadlines, VAPT checklist, and how to choose a CERT-In auditor for effective cybersecurity compliance.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_66fb142e40": {
+   "id": "s_66fb142e40",
+   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2024/1724326790365.pdf",
+   "title": "\u092a\u0930\u093f\u092a\u0924\u094d\u0930CIRCULAR SEBI/HO/ ITD-1/ITD CSC EXT/P/CIR/2024/113 ...",
+   "domain": "sebi.gov.in",
+   "snippet": "Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI REs has been formulated. CSCRF is a result of coordinated efforts after an extensive consultations and discussions with the stakeholders including Market Infrastructure Institutions (MIIs), REs, industry associations, government organizat",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_eb22a47076": {
+   "id": "s_eb22a47076",
+   "url": "https://www.dsci.in/resource/content/explanatory-note-sebi-notified-cyber-security-and-cyber-resilience-framework",
+   "title": "Explanatory note on SEBI notified Cyber Security and Cyber Resilience Framework",
+   "domain": "dsci.in",
+   "snippet": "Sep 5, 2024 \u00b7 On August 20, 2024, the Securities Exchange Board of India (SEBI) introduced the Cyber Security and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs) under section 11 (1) of the SEBI Act.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_50fc3582a0": {
+   "id": "s_50fc3582a0",
+   "url": "https://www.lexology.com/library/detail.aspx?g=5434d986-8483-4e59-90a2-2e01f0c05a2d",
+   "title": "Cybersecurity and Cyber Resilience Framework for SEBI ...",
+   "domain": "lexology.com",
+   "snippet": "Nov 11, 2024 \u00b7 On August 20, 2024, the Securities and Exchange Board of India (SEBI) issued a Cybersecurity and Cyber Resilience Framework (CSCRF) for various entities regulated by SEBI (Regulated...",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_95103f66bf": {
+   "id": "s_95103f66bf",
+   "url": "https://www.sebi.gov.in/legal/circulars/apr-2025/clarifications-to-cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_93734.html",
+   "title": "Clarifications to Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs)",
+   "domain": "sebi.gov.in",
+   "snippet": "Apr 30, 2025 \u00b7 Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+   "credibility": 1.0,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain",
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": false
+  },
+  "s_9618338292": {
+   "id": "s_9618338292",
+   "url": "https://www.ampcuscyber.com/knowledge-hub/what-is-sebi-cscrf-scope-controls-who-must-comply/",
+   "title": "SEBI CSCRF for Regulated Entities Explained",
+   "domain": "ampcuscyber.com",
+   "snippet": "Oct 7, 2026 \u00b7 SEBI CSCRF is a mandatory cyber resilience framework for regulated entities. Learn its scope, key controls, categories, deadlines and how to prepare for compliance. In 2024, a mid-size stockbroker in Mumbai received a routine email from its exchange with a new SEBI circular attached.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_b09b93501a": {
+   "id": "s_b09b93501a",
+   "url": "https://vcisodesk.com/sebi-cscrf-implementation-guide-regulated-entities-india/",
+   "title": "SEBI CSCRF Compliance Guide for Regulated Entities (2026): Categories, Deadlines, Controls",
+   "domain": "vcisodesk.com",
+   "snippet": "May 30, 2026 \u00b7 The framework replaces the older patchwork of entity-specific cyber circulars with a single, graded model that scales SEBI CSCRF compliance requirements to your size and operational footprint.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "SEBI's CSCRF applies broadly to regulated entities in India's securities market, including stock exchanges, clearing corporations, depositories, stock brokers, depository participants, mutual funds, asset management companies, KRAs, RTAs, investment advisers, research analysts, portfolio managers, AIFs, merchant bankers, debenture trustees, and credit rating agencies.",
+   "quote": "Entity types typically covered include:\n- Stock exchanges, clearing corporations and depositories (the market infrastructure institutions)\n- Stock brokers and depository participants\n- Mutual funds and asset management companies (AMCs)\n- KYC Registration Agencies (KRAs) and Registrars to an Issue / Share Transfer Agents (RTAs)\n- Investment advisers, research analysts and portfolio managers\n- Alternative Investment Funds (AIFs), merchant bankers and debenture trustees\n- Credit rating agencies and other registered intermediaries",
+   "source_id": "s_667c7591e9",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote lists the entity types covered by SEBI's CSCRF which match the claim."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "Regulated entities under SEBI's CSCRF are sorted into five graded categories based on size and systemic importance: Market Infrastructure Institutions (MIIs), Qualified REs, Mid-size REs, Small-size REs, and Self-certification REs.",
+   "quote": "Rather than a one-size-fits-all rulebook, SEBI grades entities into five categories, with obligations increasing with systemic importance and scale:\nFirst action for every RE: determine your category. Thresholds (based on factors such as number of clients, assets, and trading volumes) decide which obligations apply \u2014 and getting this wrong means either over-spending or under-complying.",
+   "source_id": "s_853fe198b6",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote mentions SEBI grades entities into five categories based on systemic importance and scale, but does not explicitly name all five specific categories mentioned in the claim."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "SEBI's CSCRF is mapped onto the NIST Cybersecurity Framework 2.0 and operates across six functions: Govern, Identify, Protect, Detect, Respond, and Recover.",
+   "quote": "Rather than invent something from scratch, SEBI mapped the SEBI cybersecurity framework onto NIST Cybersecurity Framework 2.0. It runs across six familiar functions: Govern, Identify, Protect, Detect, Respond, and Recover, with an added emphasis on anticipating threats before they land.",
+   "source_id": "s_5e55adeff8",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly confirms SEBI's framework is mapped onto NIST Cybersecurity Framework 2.0 and operates across the six listed functions."
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "Obligations under the CSCRF scale across a five-tier classification: MIIs, Qualified REs, Mid-size REs, Small-size REs, and Self-certification REs.",
+   "quote": "Obligations scale with a five-tier classification, and your tier is re-fixed each April using the prior financial year\u2019s data.",
+   "source_id": "s_5e55adeff8",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote mentions a five-tier classification and re-fixing each April, but does not explicitly list the five tier names."
+  },
+  {
+   "id": "q3.r0.3",
+   "subquestion_id": "q3",
+   "claim": "Core compliance domains of the CSCRF include governance and policy, asset inventory and classification, access control and identity, SOC monitoring, VAPT and cyber audits, incident response with 6-hour reporting, data protection, and resilience and recovery.",
+   "quote": "Across the tiers, SEBI CSCRF Compliance pulls together a broad set of obligations. Higher tiers carry more of them, but the core list is worth knowing in full. In practice, these are the domains an auditor will expect to see addressed:\n- Governance and policy. A board-approved cybersecurity policy, defined roles, and a designated senior officer accountable for security.\n- Asset inventory and classification. A complete, current register of hardware, software, and data, including internet-facing assets. SEBI fined CDSL \u20b91 crore over exactly this gap.\n- Access control and identity. Least-privilege access, multi-factor authentication, and disciplined management of privileged accounts.\n- SOC or Market-SOC monitoring. Continuous security monitoring, either in-house or via a Market-SOC, depending",
+   "source_id": "s_5e55adeff8",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote lists several core domains (governance, asset inventory, access control, SOC), but cuts off before covering all domains listed in the claim (like VAPT, incident response, data protection, and resilience)."
+  },
+  {
+   "id": "q3.r0.4",
+   "subquestion_id": "q3",
+   "claim": "VAPT and cyber audits under the CSCRF must be conducted by a CERT-In empanelled organization.",
+   "quote": "This is the non-negotiable part. VAPT and cyber audits under CSCRF must be carried out by a CERT-In empanelled organisation (CERT-In).",
+   "source_id": "s_5e55adeff8",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly states that VAPT and cyber audits under CSCRF must be carried out by a CERT-In empanelled organisation."
+  },
+  {
+   "id": "q3.r0.5",
+   "subquestion_id": "q3",
+   "claim": "Vulnerabilities identified during VAPT must be remediated within three months of the report.",
+   "quote": "Vulnerabilities identified during VAPT must be remediated within three months of the report, and anything still open is escalated to the entity\u2019s IT committee.",
+   "source_id": "s_5e55adeff8",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states vulnerabilities identified during VAPT must be remediated within three months of the report."
+  },
+  {
+   "id": "q1.r1.1",
+   "subquestion_id": "q1",
+   "claim": "SEBI introduced the Cyber Security and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs) on August 20, 2024.",
+   "quote": "On August 20, 2024, the Securities Exchange Board of India (SEBI) introduced the Cyber Security and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs) under section 11(1) of the SEBI Act.",
+   "source_id": "s_eb22a47076",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly and fully supports the claim."
+  },
+  {
+   "id": "q1.r1.2",
+   "subquestion_id": "q1",
+   "claim": "The CSCRF is designed to establish standards and guidelines that improve cyber resilience and ensure robust cybersecurity across entities regulated by SEBI.",
+   "quote": "This framework sets forth standards and guidelines designed to enhance cyber resilience and ensure robust cyber security across SEBI-regulated entities (REs).",
+   "source_id": "s_eb22a47076",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim with trivial rewording."
+  },
+  {
+   "id": "q2.r1.1",
+   "subquestion_id": "q2",
+   "claim": "SEBI's CSCRF applies to every SEBI Regulated Entity, encompassing categories such as Market Infrastructure Institutions, stockbrokers, depository participants, mutual fund asset management companies, portfolio managers, alternative investment funds, corporate investment advisers and research analysts, credit rating agencies, debenture trustees, KRAs, and RTAs.",
+   "quote": "CSCRF applies to a broad pool of SEBI-regulated entities, including:\n- Stock exchanges, clearing corporations, and depositories (MIIs)\n- Stock brokers and depository participants\n- Mutual fund asset management companies (AMCs)\n- Portfolio managers\n- Alternative Investment Funds (AIFs)\n- Investment advisers (corporate)\n- Research analysts (corporate)\n- Credit rating agencies and debenture trustees\n- KRAs, RTAs, and QRTAs",
+   "source_id": "s_b09b93501a",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the list of entities included in the scope of CSCRF."
+  },
+  {
+   "id": "q2.r1.2",
+   "subquestion_id": "q2",
+   "claim": "SEBI has explicitly excluded several entities from the scope of CSCRF, including Foreign Portfolio Investors (FPIs), Foreign Venture Capital Investors (FVCI), individual investment advisers, Limited Purpose Clearing Corporations (LPCC), Qualified Depository Participants (QDPs), Vault Managers, REITs, and InvITs.",
+   "quote": "Who is out of scope. SEBI has explicitly carved out: Foreign Portfolio Investors (FPIs), Foreign Venture Capital Investors (FVCI), individual investment advisers, Limited Purpose Clearing Corporations (LPCC), Qualified Depository Participants (QDPs), Vault Managers, REITs, and InvITs.",
+   "source_id": "s_b09b93501a",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly lists the entities that are out of scope."
+  },
+  {
+   "id": "q2.r1.3",
+   "subquestion_id": "q2",
+   "claim": "CSCRF defines five specific categories for regulated entities based on metrics like registered clients, trading volume, assets under management, and folios serviced: Market Infrastructure Institutions, Qualified REs, Mid-size REs, Small-size REs, and Self-certification REs.",
+   "quote": "SEBI assigns the category using thresholds such as registered clients, trading volume, assets under management and folios serviced. CSCRF defines five categories:\n- Market Infrastructure Institutions: stock exchanges, clearing corporations and depositories.\n- Qualified REs: for example, stockbrokers with more than 10 lakh clients or mutual funds with AUM of Rs. 1 lakh crore and above.\n- Mid-size REs: for example, stockbrokers with 1 lakh to 10 lakh clients.\n- Small-size REs: for example, stockbrokers with 10,000 to 1 lakh clients.\n- Self-certification REs: for example, stockbrokers with 1,000 to 10,000 clients.",
+   "source_id": "s_9618338292",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote outlines the categorization and metrics matching the claim."
+  },
+  {
+   "id": "q2.r1.4",
+   "subquestion_id": "q2",
+   "claim": "Stockbrokers with fewer than 1,000 clients and under Rs. 1,000 crores in annual trading volume are exempt from SEBI's CSCRF.",
+   "quote": "Stockbrokers with fewer than 1,000 clients and under Rs. 1,000 crores in annual trading volume are exempt.",
+   "source_id": "s_9618338292",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote states the exact exemption criteria for stockbrokers."
+  }
+ ],
+ "report": {
+  "markdown": "# SEBI's Cybersecurity and Cyber Resilience Framework (CSCRF)\n\nSEBI's Cybersecurity and Cyber Resilience Framework (CSCRF) is a regulatory initiative introduced on August 20, 2024, to establish mandatory standards and guidelines that enhance cyber resilience and ensure robust cybersecurity across India's securities market [1]. The framework applies to a wide range of regulated entities and is structured around five graded categories and six core functions mapped to the NIST Cybersecurity Framework 2.0 [3][6]. \n\n## Key findings\n- Introduced on August 20, 2024, under section 11(1) of the SEBI Act for SEBI Regulated Entities [1].\n- Applies broadly to institutions such as stock exchanges, clearing corporations, depositories, mutual funds, asset management companies, stock brokers, and various other intermediaries [2][4].\n- Sorts regulated entities into five graded categories based on size and systemic importance: Market Infrastructure Institutions, Qualified REs, Mid-size REs, Small-size REs, and Self-certification REs [3][5].\n- Mapped onto the NIST Cybersecurity Framework 2.0 and operates across six functions: Govern, Identify, Protect, Detect, Respond, and Recover [6].\n- Mandates core compliance domains including governance and policy, asset inventory, access control, SOC monitoring, and vulnerability assessments [6].\n- Requires Vulnerability Assessment and Penetration Testing (VAPT) and cyber audits to be performed by a CERT-In empanelled organization, with identified vulnerabilities to be remediated within three months [6].\n\n## Introduction and Objectives of the CSCRF\nSEBI introduced the Cyber Security and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs) on August 20, 2024, under section 11(1) of the SEBI Act [1]. The framework was designed to establish formal standards and guidelines aimed at improving cyber resilience and ensuring robust cybersecurity across all regulated entities [1].\n\n## Regulated Entities and Scope\nThe CSCRF applies broadly to a variety of participants in India's securities market [2][4]. Covered entities include market infrastructure institutions (stock exchanges, clearing corporations, and depositories), stock brokers, depository participants, mutual funds, asset management companies, KYC Registration Agencies (KRAs), Registrars to an Issue / Share Transfer Agents (RTAs), investment advisers, research analysts, portfolio managers, Alternative Investment Funds (AIFs), merchant bankers, debenture trustees, and credit rating agencies [2][4]. \n\nRather than enforcing a single set of rules for all participants, SEBI divides regulated entities into five graded categories where obligations scale with systemic importance and scale: Market Infrastructure Institutions (MIIs), Qualified REs, Mid-size REs, Small-size REs, and Self-certification REs [3][5]. Categories are assigned using metrics such as registered clients, trading volume, assets under management, and folios serviced [5]. For example, Qualified REs include stockbrokers with more than 10 lakh clients or mutual funds with assets under management of Rs. 1 lakh crore and above, while Mid-size REs include stockbrokers with 1 lakh to 10 lakh clients, Small-size REs cover stockbrokers with 10,000 to 1 lakh clients, and Self-certification REs cover stockbrokers with 1,000 to 10,000 clients [5]. \n\nAt the same time, SEBI has explicitly excluded several participants from the scope of the CSCRF [4]. These excluded entities include Foreign Portfolio Investors (FPIs), Foreign Venture Capital Investors (FVCIs), individual investment advisers, Limited Purpose Clearing Corporations (LPCC), Qualified Depository Participants (QDPs), Vault Managers, REITs, and InvITs [4]. Furthermore, stockbrokers with fewer than 1,000 clients and under Rs. 1,000 crores in annual trading volume are exempt [5].\n\n## Standards, Pillars, and Compliance Requirements\nSEBI's CSCRF is mapped onto the NIST Cybersecurity Framework 2.0 and functions across six main areas: Govern, Identify, Protect, Detect, Respond, and Recover, with an added emphasis on anticipating threats [6]. Compliance obligations scale across the five tiers and are re-fixed each April based on prior financial year data [3][6]. \n\nThe core compliance domains expected by auditors under the framework include:\n- Governance and policy, requiring a board-approved cybersecurity policy, defined roles, and a designated senior officer accountable for security [6].\n- Asset inventory and classification, requiring a complete and current register of hardware, software, data, and internet-facing assets [6].\n- Access control and identity, incorporating least-privilege access, multi-faceted authentication, and disciplined management of privileged accounts [6].\n- Security operations, requiring continuous security monitoring via in-house setups or a Market-SOC [6].\n- Incident response and data protection, which features specific protocols such as a 6-hour reporting window for incidents [6].\n\nAdditionally, VAPT and cyber audits mandated by the CSCRF must be performed by a CERT-In empanelled organization [6]. Any vulnerabilities identified during these assessments must be remediated within three months of the report, and any remaining open items must be escalated to the entity's IT committee [6].\n\n## Gaps and caveats\nThe provided evidence contains minor discrepancies regarding the precise list of corporate versus individual registrations for investment advisers and research analysts, as some sources mention them broadly while others specify corporate investment advisers and corporate research analysts [2][4]. Additionally, while the framework categorizes entities into five tiers [3][5], the exact threshold boundaries for every single tier across all distinct asset classes and intermediary types are not exhaustively detailed in the text beyond selected examples for stockbrokers and mutual funds [5].",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_eb22a47076",
+    "url": "https://www.dsci.in/resource/content/explanatory-note-sebi-notified-cyber-security-and-cyber-resilience-framework",
+    "title": "Explanatory note on SEBI notified Cyber Security and Cyber Resilience Framework",
+    "domain": "dsci.in",
+    "credibility_label": "medium",
+    "quotes": [
+     "On August 20, 2024, the Securities Exchange Board of India (SEBI) introduced the Cyber Security and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs) under section 11(1) of the SEBI Act.",
+     "This framework sets forth standards and guidelines designed to enhance cyber resilience and ensure robust cyber security across SEBI-regulated entities (REs)."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_667c7591e9",
+    "url": "https://peltatech.com/resources/sebi-cscrf-applicability",
+    "title": "SEBI CSCRF Applicability: Which Regulated Entities Must Comply",
+    "domain": "peltatech.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Entity types typically covered include:\n- Stock exchanges, clearing corporations and depositories (the market infrastructure institutions)\n- Stock brokers and depository participants\n- Mutual funds and asset management companies (AMCs)\n- KYC Registration Agencies (KRAs) and Registrars to an Issue / Share Transfer Agents (RTAs)\n- Investment advisers, research analysts and portfolio managers\n- Alternative Investment Funds (AIFs), merchant bankers and debenture trustees\n- Credit rating agencies and other registered intermediaries"
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_853fe198b6",
+    "url": "https://www.adayptus.com/blog/sebi-cscrf-compliance-guide",
+    "title": "SEBI CSCRF Compliance Guide (2026)",
+    "domain": "adayptus.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Rather than a one-size-fits-all rulebook, SEBI grades entities into five categories, with obligations increasing with systemic importance and scale:\nFirst action for every RE: determine your category. Thresholds (based on factors such as number of clients, assets, and trading volumes) decide which obligations apply \u2014 and getting this wrong means either over-spending or under-complying."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_b09b93501a",
+    "url": "https://vcisodesk.com/sebi-cscrf-implementation-guide-regulated-entities-india/",
+    "title": "SEBI CSCRF Compliance Guide for Regulated Entities (2026): Categories, Deadlines, Controls",
+    "domain": "vcisodesk.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "CSCRF applies to a broad pool of SEBI-regulated entities, including:\n- Stock exchanges, clearing corporations, and depositories (MIIs)\n- Stock brokers and depository participants\n- Mutual fund asset management companies (AMCs)\n- Portfolio managers\n- Alternative Investment Funds (AIFs)\n- Investment advisers (corporate)\n- Research analysts (corporate)\n- Credit rating agencies and debenture trustees\n- KRAs, RTAs, and QRTAs",
+     "Who is out of scope. SEBI has explicitly carved out: Foreign Portfolio Investors (FPIs), Foreign Venture Capital Investors (FVCI), individual investment advisers, Limited Purpose Clearing Corporations (LPCC), Qualified Depository Participants (QDPs), Vault Managers, REITs, and InvITs."
+    ]
+   },
+   {
+    "n": 5,
+    "source_id": "s_9618338292",
+    "url": "https://www.ampcuscyber.com/knowledge-hub/what-is-sebi-cscrf-scope-controls-who-must-comply/",
+    "title": "SEBI CSCRF for Regulated Entities Explained",
+    "domain": "ampcuscyber.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "SEBI assigns the category using thresholds such as registered clients, trading volume, assets under management and folios serviced. CSCRF defines five categories:\n- Market Infrastructure Institutions: stock exchanges, clearing corporations and depositories.\n- Qualified REs: for example, stockbrokers with more than 10 lakh clients or mutual funds with AUM of Rs. 1 lakh crore and above.\n- Mid-size REs: for example, stockbrokers with 1 lakh to 10 lakh clients.\n- Small-size REs: for example, stockbrokers with 10,000 to 1 lakh clients.\n- Self-certification REs: for example, stockbrokers with 1,000 to 10,000 clients.",
+     "Stockbrokers with fewer than 1,000 clients and under Rs. 1,000 crores in annual trading volume are exempt."
+    ]
+   },
+   {
+    "n": 6,
+    "source_id": "s_5e55adeff8",
+    "url": "https://qualysec.com/sebi-cscrf-compliance/",
+    "title": "SEBI CSCRF Compliance : Requirements & Checklist",
+    "domain": "qualysec.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Rather than invent something from scratch, SEBI mapped the SEBI cybersecurity framework onto NIST Cybersecurity Framework 2.0. It runs across six familiar functions: Govern, Identify, Protect, Detect, Respond, and Recover, with an added emphasis on anticipating threats before they land.",
+     "Obligations scale with a five-tier classification, and your tier is re-fixed each April using the prior financial year\u2019s data.",
+     "Across the tiers, SEBI CSCRF Compliance pulls together a broad set of obligations. Higher tiers carry more of them, but the core list is worth knowing in full. In practice, these are the domains an auditor will expect to see addressed:\n- Governance and policy. A board-approved cybersecurity policy, defined roles, and a designated senior officer accountable for security.\n- Asset inventory and classification. A complete, current register of hardware, software, and data, including internet-facing assets. SEBI fined CDSL \u20b91 crore over exactly this gap.\n- Access control and identity. Least-privilege access, multi-factor authentication, and disciplined management of privileged accounts.\n- SOC or Market-SOC monitoring. Continuous security monitoring, either in-house or via a Market-SOC, depending",
+     "This is the non-negotiable part. VAPT and cyber audits under CSCRF must be carried out by a CERT-In empanelled organisation (CERT-In).",
+     "Vulnerabilities identified during VAPT must be remediated within three months of the report, and anything still open is escalated to the entity\u2019s IT committee."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.906,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 13712,
+  "completion_tokens": 4309,
+  "llm_calls": 9,
+  "cost_usd": 0.014887
+ },
+ "tool_calls": 20,
+ "notes": [
+  "q1: no readable pages for query 'What is SEBI's Cybersecurity and Cyber Resilience Framework (CSCRF) and when was it introduced?'"
+ ],
+ "latency_s": 43.1,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:22:59.280+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:23:06.066+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 282,
+    "completion_tokens": 204,
+    "llm_calls": 1,
+    "cost_usd": 0.000595
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:23:06.066+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 3
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:23:06.070+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is SEBI's Cybersecurity and Cyber Resilience Framework (CSCRF) and when was it introduced?",
+      "rationale": "To understand the core definition, objectives, and official launch timeline of the framework."
+     },
+     {
+      "id": "q2",
+      "question": "Which entities and market participants are regulated under SEBI's CSCRF?",
+      "rationale": "To identify the scope and applicability of the framework across different financial market institutions."
+     },
+     {
+      "id": "q3",
+      "question": "What are the key standards, pillars, and compliance requirements mandated by SEBI's CSCRF?",
+      "rationale": "To detail the technical requirements, governance structures, and reporting mandates imposed on regulated entities."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:23:06.073+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is SEBI's Cybersecurity and Cyber Resilience Framework (CSCRF) and when was it introduced?",
+     "rationale": "To understand the core definition, objectives, and official launch timeline of the framework."
+    },
+    "query": "What is SEBI's Cybersecurity and Cyber Resilience Framework (CSCRF) and when was it introduced?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:23:06.073+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "Which entities and market participants are regulated under SEBI's CSCRF?",
+     "rationale": "To identify the scope and applicability of the framework across different financial market institutions."
+    },
+    "query": "Which entities and market participants are regulated under SEBI's CSCRF?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:23:06.073+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What are the key standards, pillars, and compliance requirements mandated by SEBI's CSCRF?",
+     "rationale": "To detail the technical requirements, governance structures, and reporting mandates imposed on regulated entities."
+    },
+    "query": "What are the key standards, pillars, and compliance requirements mandated by SEBI's CSCRF?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:23:16.827+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is SEBI's Cybersecurity and Cyber Resilience Framework (CSCRF) and when was it introduced?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:23:17.831+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "Which entities and market participants are regulated under SEBI's CSCRF?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:23:18.305+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:23:18.305+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_6899d13a55",
+     "url": "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html",
+     "title": "Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs)",
+     "domain": "sebi.gov.in",
+     "snippet": "Aug 20, 2024 \u00b7 Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:23:18.305+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://peltatech.com/resources/sebi-cscrf-applicability",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:23:18.305+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_667c7591e9",
+     "url": "https://peltatech.com/resources/sebi-cscrf-applicability",
+     "title": "SEBI CSCRF Applicability: Which Regulated Entities Must Comply",
+     "domain": "peltatech.com",
+     "snippet": "Aug 27, 2026 \u00b7 CSCRF applies to SEBI-regulated entities in the securities market, including stock exchanges, clearing corporations, depositories, stock brokers, depository participants, mutual funds and AMCs, KRAs, RTAs, investment advisers, research analysts, portfolio managers, AIFs and more.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:23:18.305+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.adayptus.com/blog/sebi-cscrf-compliance-guide",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:23:18.305+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_853fe198b6",
+     "url": "https://www.adayptus.com/blog/sebi-cscrf-compliance-guide",
+     "title": "SEBI CSCRF Compliance Guide (2026)",
+     "domain": "adayptus.com",
+     "snippet": "Jul 9, 2026 \u00b7 The Cybersecurity and Cyber Resilience Framework (CSCRF), issued by the Securities and Exchange Board of India (SEBI), is now the definitive rulebook for every SEBI-regulated entity \u2014 from national exchanges to individual research analysts.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:23:18.913+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:23:18.913+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_6899d13a55",
+     "url": "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html",
+     "title": "Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs)",
+     "domain": "sebi.gov.in",
+     "snippet": "Aug 20, 2024 \u00b7 Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs) Aug 20, 2024 | Circular No.: SEBI/HO/ ITD-1/ITD_CSC_EXT/P/CIR/2024/113 of 0",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:23:18.913+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://cpl.thalesgroup.com/sites/default/files/content/compliance_brief/2024-in-cscrf-by-sebi-cb.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:23:18.913+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_7b8075af04",
+     "url": "https://cpl.thalesgroup.com/sites/default/files/content/compliance_brief/2024-in-cscrf-by-sebi-cb.pdf",
+     "title": "Addressing The Requirements of Cybersecurity and Cyber ...",
+     "domain": "cpl.thalesgroup.com",
+     "snippet": "The Cybersecurity and Cyber Resilience Framework (CSCRF) aims to provide standards and guidelines for strengthening cyber resilience and maintaining robust cybersecurity of SEBI REs.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:23:18.913+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2024/09/sebi-cscrf-our-point-of-view.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:23:18.913+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_57969e6664",
+     "url": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2024/09/sebi-cscrf-our-point-of-view.pdf",
+     "title": "CSCRF \u2013 Our Point of View - KPMG",
+     "domain": "assets.kpmg.com",
+     "snippet": "\u2022 The Securities and Exchange Board of India (SEBI) has announced a new Cybersecurity and Cyber Resilience Framework (CSCRF) on 20th August 2024 which aims to address cybersecurity challenges and enhance cyber resilience of SEBI regulated entities across the Indian financial markets.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:23:18.913+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 12.84
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:23:19.240+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What are the key standards, pillars, and compliance requirements mandated by SEBI's CSCRF?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:23:20.092+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "SEBI's CSCRF applies broadly to regulated entities in India's securities market, including stock exchanges, clearing corporations, depositories, stock brokers, depository participants, mutual funds, asset management companies, KRAs, RTAs, investment advisers, research analysts, portfolio managers, AIFs, merchant bankers, debenture trustees, and credit rating agencies.",
+     "quote": "Entity types typically covered include:\n- Stock exchanges, clearing corporations and depositories (the market infrastructure institutions)\n- Stock brokers and depository participants\n- Mutual funds and asset management companies (AMCs)\n- KYC Registration Agencies (KRAs) and Registrars to an Issue / Share Transfer Agents (RTAs)\n- Investment advisers, research analysts and portfolio managers\n- Alternative Investment Funds (AIFs), merchant bankers and debenture trustees\n- Credit rating agencies and other registered intermediaries",
+     "source_id": "s_667c7591e9",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:23:20.092+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "Regulated entities under SEBI's CSCRF are sorted into five graded categories based on size and systemic importance: Market Infrastructure Institutions (MIIs), Qualified REs, Mid-size REs, Small-size REs, and Self-certification REs.",
+     "quote": "Rather than a one-size-fits-all rulebook, SEBI grades entities into five categories, with obligations increasing with systemic importance and scale:\nFirst action for every RE: determine your category. Thresholds (based on factors such as number of clients, assets, and trading volumes) decide which obligations apply \u2014 and getting this wrong means either over-spending or under-complying.",
+     "source_id": "s_853fe198b6",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:23:20.092+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 3016,
+    "completion_tokens": 406,
+    "llm_calls": 1,
+    "cost_usd": 0.00192
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:23:20.092+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 14.02
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:23:20.324+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:23:20.324+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_6899d13a55",
+     "url": "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html",
+     "title": "Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs)",
+     "domain": "sebi.gov.in",
+     "snippet": "Aug 20, 2024 \u00b7 Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs) Aug 20, 2024 | Circular No.: SEBI/HO/ ITD-1/ITD_CSC_EXT/P/CIR/2024/113 of 0",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:23:20.324+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.sebi.gov.in/sebi_data/faqfiles/jun-2025/1749647139924.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:23:20.324+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_76efb4dcc1",
+     "url": "https://www.sebi.gov.in/sebi_data/faqfiles/jun-2025/1749647139924.pdf",
+     "title": "Frequently Asked Questions (FAQs) on Cybersecurity and Cyber ...",
+     "domain": "sebi.gov.in",
+     "snippet": "objective of CSCRF is to address evolving cyber threats, to align with the industry standards, to encourage efficient audits, and to ensure compliance by SEBI REs. 2. In light of the queries and sugg. ti. ns received and consultation held with REs, Frequently Asked Questions (FAQs) have been prep.",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:23:20.324+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://qualysec.com/sebi-cscrf-compliance/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:23:20.324+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_5e55adeff8",
+     "url": "https://qualysec.com/sebi-cscrf-compliance/",
+     "title": "SEBI CSCRF Compliance : Requirements & Checklist",
+     "domain": "qualysec.com",
+     "snippet": "Sep 5, 2026 \u00b7 Explore SEBI CSCRF requirements, deadlines, VAPT checklist, and how to choose a CERT-In auditor for effective cybersecurity compliance.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:23:22.755+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "SEBI's CSCRF is mapped onto the NIST Cybersecurity Framework 2.0 and operates across six functions: Govern, Identify, Protect, Detect, Respond, and Recover.",
+     "quote": "Rather than invent something from scratch, SEBI mapped the SEBI cybersecurity framework onto NIST Cybersecurity Framework 2.0. It runs across six familiar functions: Govern, Identify, Protect, Detect, Respond, and Recover, with an added emphasis on anticipating threats before they land.",
+     "source_id": "s_5e55adeff8",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:23:22.755+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "Obligations under the CSCRF scale across a five-tier classification: MIIs, Qualified REs, Mid-size REs, Small-size REs, and Self-certification REs.",
+     "quote": "Obligations scale with a five-tier classification, and your tier is re-fixed each April using the prior financial year\u2019s data.",
+     "source_id": "s_5e55adeff8",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:23:22.755+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.3",
+     "subquestion_id": "q3",
+     "claim": "Core compliance domains of the CSCRF include governance and policy, asset inventory and classification, access control and identity, SOC monitoring, VAPT and cyber audits, incident response with 6-hour reporting, data protection, and resilience and recovery.",
+     "quote": "Across the tiers, SEBI CSCRF Compliance pulls together a broad set of obligations. Higher tiers carry more of them, but the core list is worth knowing in full. In practice, these are the domains an auditor will expect to see addressed:\n- Governance and policy. A board-approved cybersecurity policy, defined roles, and a designated senior officer accountable for security.\n- Asset inventory and classification. A complete, current register of hardware, software, and data, including internet-facing assets. SEBI fined CDSL \u20b91 crore over exactly this gap.\n- Access control and identity. Least-privilege access, multi-factor authentication, and disciplined management of privileged accounts.\n- SOC or Market-SOC monitoring. Continuous security monitoring, either in-house or via a Market-SOC, depending",
+     "source_id": "s_5e55adeff8",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:23:22.755+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.4",
+     "subquestion_id": "q3",
+     "claim": "VAPT and cyber audits under the CSCRF must be conducted by a CERT-In empanelled organization.",
+     "quote": "This is the non-negotiable part. VAPT and cyber audits under CSCRF must be carried out by a CERT-In empanelled organisation (CERT-In).",
+     "source_id": "s_5e55adeff8",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:23:22.755+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.5",
+     "subquestion_id": "q3",
+     "claim": "Vulnerabilities identified during VAPT must be remediated within three months of the report.",
+     "quote": "Vulnerabilities identified during VAPT must be remediated within three months of the report, and anything still open is escalated to the entity\u2019s IT committee.",
+     "source_id": "s_5e55adeff8",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:23:22.755+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 1692,
+    "completion_tokens": 778,
+    "llm_calls": 1,
+    "cost_usd": 0.002453
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:23:22.755+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 5,
+    "sources": 3,
+    "seconds": 16.68
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:23:22.757+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:23:24.718+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote lists the entity types covered by SEBI's CSCRF which match the claim."
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:23:24.718+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.2",
+    "verdict": "partial",
+    "verdict_reason": "The quote mentions SEBI grades entities into five categories based on systemic importance and scale, but does not explicitly name all five specific categories mentioned in the claim."
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:23:24.718+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly confirms SEBI's framework is mapped onto NIST Cybersecurity Framework 2.0 and operates across the six listed functions."
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:23:24.718+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.2",
+    "verdict": "partial",
+    "verdict_reason": "The quote mentions a five-tier classification and re-fixing each April, but does not explicitly list the five tier names."
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:23:24.718+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.3",
+    "verdict": "partial",
+    "verdict_reason": "The quote lists several core domains (governance, asset inventory, access control, SOC), but cuts off before covering all domains listed in the claim (like VAPT, incident response, data protection, and resilience)."
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:23:24.718+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly states that VAPT and cyber audits under CSCRF must be carried out by a CERT-In empanelled organisation."
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:23:24.718+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote states vulnerabilities identified during VAPT must be remediated within three months of the report."
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:23:25.778+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1525,
+    "completion_tokens": 469,
+    "llm_calls": 2,
+    "cost_usd": 0.00163
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:23:25.778+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 4,
+    "partial": 3,
+    "unsupported": 0,
+    "requeries": [
+     "\"SEBI\" \"Cybersecurity and Cyber Resilience Framework\" CSCRF circular date introduced",
+     "\"SEBI CSCRF\" applicability regulated entities market participants circular"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:23:25.783+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is SEBI's Cybersecurity and Cyber Resilience Framework (CSCRF) and when was it introduced?",
+     "rationale": "To understand the core definition, objectives, and official launch timeline of the framework."
+    },
+    "query": "\"SEBI\" \"Cybersecurity and Cyber Resilience Framework\" CSCRF circular date introduced",
+    "round": 1
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:23:25.783+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "Which entities and market participants are regulated under SEBI's CSCRF?",
+     "rationale": "To identify the scope and applicability of the framework across different financial market institutions."
+    },
+    "query": "\"SEBI CSCRF\" applicability regulated entities market participants circular",
+    "round": 1
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:23:28.213+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "\"SEBI CSCRF\" applicability regulated entities market participants circular",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:23:29.540+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.sebi.gov.in/legal/circulars/apr-2025/clarifications-to-cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_93734.html",
+    "ok": false,
+    "cached": false,
+    "error": "no main content"
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:23:29.540+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_95103f66bf",
+     "url": "https://www.sebi.gov.in/legal/circulars/apr-2025/clarifications-to-cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_93734.html",
+     "title": "Clarifications to Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs)",
+     "domain": "sebi.gov.in",
+     "snippet": "Apr 30, 2025 \u00b7 Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:23:29.540+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.ampcuscyber.com/knowledge-hub/what-is-sebi-cscrf-scope-controls-who-must-comply/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:23:29.540+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_9618338292",
+     "url": "https://www.ampcuscyber.com/knowledge-hub/what-is-sebi-cscrf-scope-controls-who-must-comply/",
+     "title": "SEBI CSCRF for Regulated Entities Explained",
+     "domain": "ampcuscyber.com",
+     "snippet": "Oct 7, 2026 \u00b7 SEBI CSCRF is a mandatory cyber resilience framework for regulated entities. Learn its scope, key controls, categories, deadlines and how to prepare for compliance. In 2024, a mid-size stockbroker in Mumbai received a routine email from its exchange with a new SEBI circular attached.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:23:29.540+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://vcisodesk.com/sebi-cscrf-implementation-guide-regulated-entities-india/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:23:29.540+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_b09b93501a",
+     "url": "https://vcisodesk.com/sebi-cscrf-implementation-guide-regulated-entities-india/",
+     "title": "SEBI CSCRF Compliance Guide for Regulated Entities (2026): Categories, Deadlines, Controls",
+     "domain": "vcisodesk.com",
+     "snippet": "May 30, 2026 \u00b7 The framework replaces the older patchwork of entity-specific cyber circulars with a single, graded model that scales SEBI CSCRF compliance requirements to your size and operational footprint.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:23:30.138+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "\"SEBI\" \"Cybersecurity and Cyber Resilience Framework\" CSCRF circular date introduced",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:23:31.329+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2024/1724326790365.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:23:31.329+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_66fb142e40",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2024/1724326790365.pdf",
+     "title": "\u092a\u0930\u093f\u092a\u0924\u094d\u0930CIRCULAR SEBI/HO/ ITD-1/ITD CSC EXT/P/CIR/2024/113 ...",
+     "domain": "sebi.gov.in",
+     "snippet": "Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI REs has been formulated. CSCRF is a result of coordinated efforts after an extensive consultations and discussions with the stakeholders including Market Infrastructure Institutions (MIIs), REs, industry associations, government organizat",
+     "credibility": 1.0,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain",
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:23:31.329+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.dsci.in/resource/content/explanatory-note-sebi-notified-cyber-security-and-cyber-resilience-framework",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:23:31.329+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_eb22a47076",
+     "url": "https://www.dsci.in/resource/content/explanatory-note-sebi-notified-cyber-security-and-cyber-resilience-framework",
+     "title": "Explanatory note on SEBI notified Cyber Security and Cyber Resilience Framework",
+     "domain": "dsci.in",
+     "snippet": "Sep 5, 2024 \u00b7 On August 20, 2024, the Securities Exchange Board of India (SEBI) introduced the Cyber Security and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs) under section 11 (1) of the SEBI Act.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:23:31.329+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.lexology.com/library/detail.aspx?g=5434d986-8483-4e59-90a2-2e01f0c05a2d",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:23:31.329+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_50fc3582a0",
+     "url": "https://www.lexology.com/library/detail.aspx?g=5434d986-8483-4e59-90a2-2e01f0c05a2d",
+     "title": "Cybersecurity and Cyber Resilience Framework for SEBI ...",
+     "domain": "lexology.com",
+     "snippet": "Nov 11, 2024 \u00b7 On August 20, 2024, the Securities and Exchange Board of India (SEBI) issued a Cybersecurity and Cyber Resilience Framework (CSCRF) for various entities regulated by SEBI (Regulated...",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:23:31.946+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r1.1",
+     "subquestion_id": "q2",
+     "claim": "SEBI's CSCRF applies to every SEBI Regulated Entity, encompassing categories such as Market Infrastructure Institutions, stockbrokers, depository participants, mutual fund asset management companies, portfolio managers, alternative investment funds, corporate investment advisers and research analysts, credit rating agencies, debenture trustees, KRAs, and RTAs.",
+     "quote": "CSCRF applies to a broad pool of SEBI-regulated entities, including:\n- Stock exchanges, clearing corporations, and depositories (MIIs)\n- Stock brokers and depository participants\n- Mutual fund asset management companies (AMCs)\n- Portfolio managers\n- Alternative Investment Funds (AIFs)\n- Investment advisers (corporate)\n- Research analysts (corporate)\n- Credit rating agencies and debenture trustees\n- KRAs, RTAs, and QRTAs",
+     "source_id": "s_b09b93501a",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:23:31.946+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r1.2",
+     "subquestion_id": "q2",
+     "claim": "SEBI has explicitly excluded several entities from the scope of CSCRF, including Foreign Portfolio Investors (FPIs), Foreign Venture Capital Investors (FVCI), individual investment advisers, Limited Purpose Clearing Corporations (LPCC), Qualified Depository Participants (QDPs), Vault Managers, REITs, and InvITs.",
+     "quote": "Who is out of scope. SEBI has explicitly carved out: Foreign Portfolio Investors (FPIs), Foreign Venture Capital Investors (FVCI), individual investment advisers, Limited Purpose Clearing Corporations (LPCC), Qualified Depository Participants (QDPs), Vault Managers, REITs, and InvITs.",
+     "source_id": "s_b09b93501a",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:23:31.946+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r1.3",
+     "subquestion_id": "q2",
+     "claim": "CSCRF defines five specific categories for regulated entities based on metrics like registered clients, trading volume, assets under management, and folios serviced: Market Infrastructure Institutions, Qualified REs, Mid-size REs, Small-size REs, and Self-certification REs.",
+     "quote": "SEBI assigns the category using thresholds such as registered clients, trading volume, assets under management and folios serviced. CSCRF defines five categories:\n- Market Infrastructure Institutions: stock exchanges, clearing corporations and depositories.\n- Qualified REs: for example, stockbrokers with more than 10 lakh clients or mutual funds with AUM of Rs. 1 lakh crore and above.\n- Mid-size REs: for example, stockbrokers with 1 lakh to 10 lakh clients.\n- Small-size REs: for example, stockbrokers with 10,000 to 1 lakh clients.\n- Self-certification REs: for example, stockbrokers with 1,000 to 10,000 clients.",
+     "source_id": "s_9618338292",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:23:31.946+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r1.4",
+     "subquestion_id": "q2",
+     "claim": "Stockbrokers with fewer than 1,000 clients and under Rs. 1,000 crores in annual trading volume are exempt from SEBI's CSCRF.",
+     "quote": "Stockbrokers with fewer than 1,000 clients and under Rs. 1,000 crores in annual trading volume are exempt.",
+     "source_id": "s_9618338292",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:23:31.946+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 3277,
+    "completion_tokens": 747,
+    "llm_calls": 1,
+    "cost_usd": 0.002851
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:23:31.946+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 4,
+    "sources": 3,
+    "seconds": 6.16
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:23:33.765+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r1.1",
+     "subquestion_id": "q1",
+     "claim": "SEBI introduced the Cyber Security and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs) on August 20, 2024.",
+     "quote": "On August 20, 2024, the Securities Exchange Board of India (SEBI) introduced the Cyber Security and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs) under section 11(1) of the SEBI Act.",
+     "source_id": "s_eb22a47076",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:23:33.765+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r1.2",
+     "subquestion_id": "q1",
+     "claim": "The CSCRF is designed to establish standards and guidelines that improve cyber resilience and ensure robust cybersecurity across entities regulated by SEBI.",
+     "quote": "This framework sets forth standards and guidelines designed to enhance cyber resilience and ensure robust cyber security across SEBI-regulated entities (REs).",
+     "source_id": "s_eb22a47076",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:23:33.765+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 564,
+    "completion_tokens": 238,
+    "llm_calls": 1,
+    "cost_usd": 0.000764
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:23:33.765+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 7.98
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:23:33.770+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 1
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:23:34.944+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r1.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly and fully supports the claim."
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:23:34.944+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r1.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim with trivial rewording."
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:23:34.944+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r1.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the list of entities included in the scope of CSCRF."
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:23:34.944+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r1.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly lists the entities that are out of scope."
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:23:34.944+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r1.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote outlines the categorization and metrics matching the claim."
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:23:34.944+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r1.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote states the exact exemption criteria for stockbrokers."
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:23:34.944+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1206,
+    "completion_tokens": 223,
+    "llm_calls": 1,
+    "cost_usd": 0.000919
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:23:34.944+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 2,
+    "supported": 10,
+    "partial": 3,
+    "unsupported": 0,
+    "requeries": [],
+    "notes": []
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:23:34.948+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:23:39.135+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# SE"
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:23:39.135+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "BI's Cybersecurity and Cyber Resilience Framework (CSCRF)\n\nSEBI's"
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:23:39.135+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Cybersecurity and Cyber Resilience Framework (CSCRF) is a regulatory initiative introduced on August 20, 20"
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:23:39.135+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "24, to establish mandatory standards and guidelines that enhance cyber resilience and ensure robust cybersecurity across India's securities market ["
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:23:39.237+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "1]. The framework applies to a wide range of regulated entities and is structured around five graded categories and six core functions mapped to"
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:23:39.237+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the NIST Cybersecurity Framework 2.0 [3][6]. \n\n## Key findings\n- Introduced on August 20,"
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:23:39.307+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " 2024, under section 11(1) of the SEBI Act for SEBI Regulated Entities ["
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:23:39.378+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "1].\n- Applies broadly to institutions such as stock exchanges, clearing corporations, depositories, mutual funds, asset management companies,"
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:23:39.443+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " stock brokers, and various other intermediaries [2][4].\n- Sorts regulated entities into five graded categories based on size"
+   }
+  },
+  {
+   "seq": 95,
+   "ts": "2026-11-30T11:23:39.508+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " and systemic importance: Market Infrastructure Institutions, Qualified REs, Mid-size REs, Small-size REs, and"
+   }
+  },
+  {
+   "seq": 96,
+   "ts": "2026-11-30T11:23:39.576+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Self-certification REs [3][5].\n- Mapped onto the NIST Cybersecurity Framework 2.0 and"
+   }
+  },
+  {
+   "seq": 97,
+   "ts": "2026-11-30T11:23:39.636+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " operates across six functions: Govern, Identify, Protect, Detect, Respond, and Recover [6].\n- Mandates core"
+   }
+  },
+  {
+   "seq": 98,
+   "ts": "2026-11-30T11:23:39.719+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " compliance domains including governance and policy, asset inventory, access control, SOC monitoring, and vulnerability assessments [6].\n- Requires"
+   }
+  },
+  {
+   "seq": 99,
+   "ts": "2026-11-30T11:23:39.779+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Vulnerability Assessment and Penetration Testing (VAPT) and cyber audits to be performed by a CERT-In empanelled organization,"
+   }
+  },
+  {
+   "seq": 100,
+   "ts": "2026-11-30T11:23:39.953+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " with identified vulnerabilities to be remediated within three months [6].\n\n## Introduction and Objectives of the CSCRF\n"
+   }
+  },
+  {
+   "seq": 101,
+   "ts": "2026-11-30T11:23:39.953+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "SEBI introduced the Cyber Security and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs) on August 2"
+   }
+  },
+  {
+   "seq": 102,
+   "ts": "2026-11-30T11:23:40.056+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "0, 2024, under section 11(1) of the SEBI Act [1]."
+   }
+  },
+  {
+   "seq": 103,
+   "ts": "2026-11-30T11:23:40.071+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " The framework was designed to establish formal standards and guidelines aimed at improving cyber resilience and ensuring robust cybersecurity across all regulated entities [1].\n\n"
+   }
+  },
+  {
+   "seq": 104,
+   "ts": "2026-11-30T11:23:40.176+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "## Regulated Entities and Scope\nThe CSCRF applies broadly to a variety of participants in India's securities market ["
+   }
+  },
+  {
+   "seq": 105,
+   "ts": "2026-11-30T11:23:40.214+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "2][4]. Covered entities include market infrastructure institutions (stock exchanges, clearing corporations, and depositories), stock brokers,"
+   }
+  },
+  {
+   "seq": 106,
+   "ts": "2026-11-30T11:23:40.273+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " depository participants, mutual funds, asset management companies, KYC Registration Agencies (KRAs), Registrars to an Issue / Share Transfer Agents ("
+   }
+  },
+  {
+   "seq": 107,
+   "ts": "2026-11-30T11:23:40.337+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "RTAs), investment advisers, research analysts, portfolio managers, Alternative Investment Funds (AIFs), merchant bankers, deb"
+   }
+  },
+  {
+   "seq": 108,
+   "ts": "2026-11-30T11:23:40.396+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "enture trustees, and credit rating agencies [2][4]. \n\nRather than enforcing a single set of rules for all participants,"
+   }
+  },
+  {
+   "seq": 109,
+   "ts": "2026-11-30T11:23:40.486+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " SEBI divides regulated entities into five graded categories where obligations scale with systemic importance and scale: Market Infrastructure Institutions (MII"
+   }
+  },
+  {
+   "seq": 110,
+   "ts": "2026-11-30T11:23:40.587+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "s), Qualified REs, Mid-size REs, Small-size REs, and Self-certification REs"
+   }
+  },
+  {
+   "seq": 111,
+   "ts": "2026-11-30T11:23:40.610+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " [3][5]. Categories are assigned using metrics such as registered clients, trading volume, assets under management, and folios serviced [5"
+   }
+  },
+  {
+   "seq": 112,
+   "ts": "2026-11-30T11:23:40.691+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "]. For example, Qualified REs include stockbrokers with more than 10 lakh clients or mutual funds with assets under management of"
+   }
+  },
+  {
+   "seq": 113,
+   "ts": "2026-11-30T11:23:40.783+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Rs. 1 lakh crore and above, while Mid-size REs include stockbrokers with 1 lakh to 10 lakh clients"
+   }
+  },
+  {
+   "seq": 114,
+   "ts": "2026-11-30T11:23:40.848+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", Small-size REs cover stockbrokers with 10,000 to 1 lakh clients, and Self-"
+   }
+  },
+  {
+   "seq": 115,
+   "ts": "2026-11-30T11:23:40.909+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "certification REs cover stockbrokers with 1,000 to 10,000 clients [5"
+   }
+  },
+  {
+   "seq": 116,
+   "ts": "2026-11-30T11:23:40.984+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "]. \n\nAt the same time, SEBI has explicitly excluded several participants from the scope of the CSCRF [4"
+   }
+  },
+  {
+   "seq": 117,
+   "ts": "2026-11-30T11:23:41.046+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "]. These excluded entities include Foreign Portfolio Investors (FPIs), Foreign Venture Capital Investors (FVCIs), individual investment advisers"
+   }
+  },
+  {
+   "seq": 118,
+   "ts": "2026-11-30T11:23:41.105+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", Limited Purpose Clearing Corporations (LPCC), Qualified Depository Participants (QDPs), Vault Managers, REITs, and"
+   }
+  },
+  {
+   "seq": 119,
+   "ts": "2026-11-30T11:23:41.168+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " InvITs [4]. Furthermore, stockbrokers with fewer than 1,000 clients and under Rs."
+   }
+  },
+  {
+   "seq": 120,
+   "ts": "2026-11-30T11:23:41.234+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " 1,000 crores in annual trading volume are exempt [5].\n\n## Standards, Pillars, and Compliance Requirements\n"
+   }
+  },
+  {
+   "seq": 121,
+   "ts": "2026-11-30T11:23:41.295+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "SEBI's CSCRF is mapped onto the NIST Cybersecurity Framework 2.0 and functions across six main areas"
+   }
+  },
+  {
+   "seq": 122,
+   "ts": "2026-11-30T11:23:41.360+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ": Govern, Identify, Protect, Detect, Respond, and Recover, with an added emphasis on anticipating threats [6]. Compliance obligations scale across"
+   }
+  },
+  {
+   "seq": 123,
+   "ts": "2026-11-30T11:23:41.452+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the five tiers and are re-fixed each April based on prior financial year data [3][6]. \n\nThe"
+   }
+  },
+  {
+   "seq": 124,
+   "ts": "2026-11-30T11:23:41.546+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " core compliance domains expected by auditors under the framework include:\n- Governance and policy, requiring a board-approved cybersecurity policy"
+   }
+  },
+  {
+   "seq": 125,
+   "ts": "2026-11-30T11:23:41.653+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", defined roles, and a designated senior officer accountable for security [6].\n- Asset inventory and classification, requiring a complete and"
+   }
+  },
+  {
+   "seq": 126,
+   "ts": "2026-11-30T11:23:41.680+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " current register of hardware, software, data, and internet-facing assets [6].\n- Access control and identity, incorporating"
+   }
+  },
+  {
+   "seq": 127,
+   "ts": "2026-11-30T11:23:41.747+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " least-privilege access, multi-faceted authentication, and disciplined management of privileged accounts [6].\n- Security operations"
+   }
+  },
+  {
+   "seq": 128,
+   "ts": "2026-11-30T11:23:41.813+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", requiring continuous security monitoring via in-house setups or a Market-SOC [6].\n- Incident response and data"
+   }
+  },
+  {
+   "seq": 129,
+   "ts": "2026-11-30T11:23:41.895+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " protection, which features specific protocols such as a 6-hour reporting window for incidents [6].\n\nAdditionally, VAPT and cyber"
+   }
+  },
+  {
+   "seq": 130,
+   "ts": "2026-11-30T11:23:41.955+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " audits mandated by the CSCRF must be performed by a CERT-In empanelled organization [6]. Any vulnerabilities identified during these assessments"
+   }
+  },
+  {
+   "seq": 131,
+   "ts": "2026-11-30T11:23:42.030+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " must be remediated within three months of the report, and any remaining open items must be escalated to the entity's IT committee [6"
+   }
+  },
+  {
+   "seq": 132,
+   "ts": "2026-11-30T11:23:42.108+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "].\n\n## Gaps and caveats\nThe provided evidence contains minor discrepancies regarding the precise list of corporate versus individual registrations for investment advisers and research analysts"
+   }
+  },
+  {
+   "seq": 133,
+   "ts": "2026-11-30T11:23:42.195+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", as some sources mention them broadly while others specify corporate investment advisers and corporate research analysts [2][4]. Additionally, while"
+   }
+  },
+  {
+   "seq": 134,
+   "ts": "2026-11-30T11:23:42.277+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " the framework categorizes entities into five tiers [3][5], the exact threshold boundaries for every single tier across all distinct"
+   }
+  },
+  {
+   "seq": 135,
+   "ts": "2026-11-30T11:23:42.353+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " asset classes and intermediary types are not exhaustively detailed in the text beyond selected examples for stockbrokers and mutual funds [5]."
+   }
+  },
+  {
+   "seq": 136,
+   "ts": "2026-11-30T11:23:42.366+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 2150,
+    "completion_tokens": 1244,
+    "llm_calls": 1,
+    "cost_usd": 0.003755
+   }
+  },
+  {
+   "seq": 137,
+   "ts": "2026-11-30T11:23:42.366+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.906,
+    "dropped_citations": 0,
+    "sources": 6
+   }
+  }
+ ]
+}

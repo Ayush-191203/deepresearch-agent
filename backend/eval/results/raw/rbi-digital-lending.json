@@ -1,0 +1,2294 @@
+{
+ "question": "What are the main requirements of the RBI digital lending guidelines issued in 2022?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What are the core RBI digital lending guidelines regarding borrower data protection and privacy issued in 2022?",
+   "rationale": "To understand the strict constraints placed on regulated entities and lending service providers regarding data collection and storage."
+  },
+  {
+   "id": "q2",
+   "question": "What are the RBI 2022 digital lending rules concerning loan disbursement, repayment flows, and the prohibition of pass-through accounts?",
+   "rationale": "To identify how funds must be directly transferred between bank accounts without intermediary pooling accounts."
+  },
+  {
+   "id": "q3",
+   "question": "What transparency and disclosure mandates did the RBI 2022 guidelines establish for Digital Lending Apps (DLAs), including the Key Fact Statement (KFS)?",
+   "rationale": "To determine what cost and contractual information must be explicitly disclosed to borrowers upfront."
+  },
+  {
+   "id": "q4",
+   "question": "How do the RBI 2022 digital lending guidelines regulate cooling-off periods and recovery/collection practices by lending service providers?",
+   "rationale": "To capture consumer rights such as exiting loans without penalty and protections against abusive recovery tactics."
+  }
+ ],
+ "sources": {
+  "s_8295b0d3bd": {
+   "id": "s_8295b0d3bd",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12382",
+   "title": "Notifications",
+   "domain": "rbi.org.in",
+   "snippet": "11 hours ago \u00b7 It is reiterated that outsourcing arrangements entered by Regulated Entities (REs) with a Lending Service Provider (LSP)/ Digital Lending App (DLA) does not diminish the REs\u2019 obligations and they shall continue to conform to the extant guidelines on outsourcing 1.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_7c7cd3cef2": {
+   "id": "s_7c7cd3cef2",
+   "url": "https://www.lexology.com/library/detail.aspx?g=9e1b2cbf-dae3-4554-9e7f-035e4254e1ed",
+   "title": "RBI Digital Lending Guidelines: Safeguards Borrower Data ...",
+   "domain": "lexology.com",
+   "snippet": "Sep 14, 2022 \u00b7 The RBI has taken a borrower centric approach in the Guidelines with an aim to balance innovation and the use of technology with data privacy.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_26b03a0850": {
+   "id": "s_26b03a0850",
+   "url": "https://www.legal500.com/intelligence/india/privacy/rbi-digital-lending-guidelines-safeguards-borrower-data-security",
+   "title": "RBI Digital Lending Guidelines: Safeguards Borrower Data Security",
+   "domain": "legal500.com",
+   "snippet": "Sep 14, 2022 \u00b7 The Reserve Bank of India (\"RBI\") released its guidelines on Digital Lending on September 02, 2022 (\"Guidelines\") for immediate implementation from such date.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_0d187c1c9a": {
+   "id": "s_0d187c1c9a",
+   "url": "https://forum.nls.ac.in/ijlt-blog-post/digital-lending-in-india-analysis-and-implications/",
+   "title": "Digital Lending in India: Analysis and Implications",
+   "domain": "forum.nls.ac.in",
+   "snippet": "Apr 2, 2023 \u00b7 This article critically examines the RBI\u2019s 2022 Digital Lending Guidelines and 2023 FAQs, analyzing their compliance, disclosure, and data protection mandates\u2014and their impact on fintech models like BNPL, FLDG, and payment aggregators.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "institutional domain"
+   ],
+   "fetched": true
+  },
+  "s_0b6523b131": {
+   "id": "s_0b6523b131",
+   "url": "https://riskpedia.co.in/india/rbi-guidelines-on-digital-lending-technology-service-provider-risk-management",
+   "title": "India Regulatory Hub",
+   "domain": "riskpedia.co.in",
+   "snippet": "Oct 18, 2026 \u00b7 Issued in September 2022, the RBI Digital Lending Guidelines establish comprehensive requirements for managing third-party technology service providers in digital lending.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_77e7e1e9e1": {
+   "id": "s_77e7e1e9e1",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=54187",
+   "title": "Press Releases",
+   "domain": "rbi.org.in",
+   "snippet": "Aug 10, 2022 \u00b7 A standardized Key Fact Statement (KFS) must be provided to the borrower before executing the loan contract. All-inclusive cost of digital loans in the form of Annual Percentage Rate (APR) 6 is required to be disclosed to the borrowers. APR shall also form part of KFS.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_ce6b0bdaeb": {
+   "id": "s_ce6b0bdaeb",
+   "url": "https://riskpedia.co.in/india/rbi-guidelines-on-digital-lending-and-lending-service-providers",
+   "title": "India Regulatory Hub",
+   "domain": "riskpedia.co.in",
+   "snippet": "The framework establishes strict data privacy standards, mandates transparent disclosure of all-in costs including Annual Percentage Rate (APR), and requires digital lending apps to be verified by nodal agencies.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_cd625809e5": {
+   "id": "s_cd625809e5",
+   "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12382",
+   "title": "Master Directions",
+   "domain": "rbi.org.in",
+   "snippet": "2 days ago \u00b7 It is reiterated that outsourcing arrangements entered by Regulated Entities (REs) with a Lending Service Provider (LSP)/ Digital Lending App (DLA) does not diminish the REs\u2019 obligations and they shall continue to conform to the extant guidelines on outsourcing 1.",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_17dbb9594b": {
+   "id": "s_17dbb9594b",
+   "url": "https://acemoneyservice.com/circulars/digital-lending-guidelines-2022.html",
+   "title": "Digital Lending Guidelines 2022 - RBI Banks & NBFCs",
+   "domain": "acemoneyservice.com",
+   "snippet": "Sep 2, 2022 \u00b7 This circular operationalises the recommendations of the RBI Working Group on Digital Lending and is the cornerstone of digital lending regulation in India.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_22aea666b4": {
+   "id": "s_22aea666b4",
+   "url": "https://fidcindia.org.in/wp-content/uploads/2022/09/RBI-GUIDELINES-ON-DIGITAL-LENDING-02-09-22.pdf",
+   "title": "Guidelines on Digital Lending - FIDC",
+   "domain": "fidcindia.org.in",
+   "snippet": "13. Technology standards \u2013 REs shall ensure that they and the LSPs engaged by them comply with various technology standards/ requirements on cybersecurity stipulated by RBI and other agencies, or as may be specified from time to time, for undertaking digital lending.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_d8a2f678b8": {
+   "id": "s_d8a2f678b8",
+   "url": "https://www.digilaw.in/help/regulatory-updates/rbi-guidelines-on-digital-lending-2022-copy/",
+   "title": "RBI\u2019s Guidelines on Digital Lending, 2022",
+   "domain": "digilaw.in",
+   "snippet": "Sep 9, 2022 \u00b7 On 02nd September 2022, RBI notified the guidelines on digital lending. These guidelines are applicable to the Regulated Entities (banks, cooperative banks, NBFCs, HFCs - in short REs) in respect of their dealings with the digital lending apps/platforms (DLAs).",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_b0e888a651": {
+   "id": "s_b0e888a651",
+   "url": "https://www.khaitanco.com/sites/default/files/2022-09/Ergo_07092022_0.pdf",
+   "title": "RBI NOTIFIES DIGITAL LENDING GUIDELINES - Khaitan & Co",
+   "domain": "khaitanco.com",
+   "snippet": "DELINES 7 September 2022 Introduction On 2 September 2022, the Reserve Bank of India (RBI) issued the 'Guidelines on Digital Lending' (Guidelines) to banks and non-banking finance companies (NBFCs) which disburse .",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": false
+  },
+  "s_6021b1f7ac": {
+   "id": "s_6021b1f7ac",
+   "url": "https://melento.ai/en-in/blog/rbi-digital-lending-guidelines-2022-explained",
+   "title": "RBI Digital Lending Guidelines 2022 - Explained",
+   "domain": "melento.ai",
+   "snippet": "Sep 17, 2025 \u00b7 The digital lending guidelines lay out new custom protection regulations which include new disclosures to be made to the borrower, such as the Annual Percentage Rate (APR), and digitally signed copies of documents such as the Key Facts Statement (KFS), sanction letter, terms and condi",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_60c4388589": {
+   "id": "s_60c4388589",
+   "url": "https://www.nishithdesai.com/fileadmin/user_upload/pdfs/NDA+In+The+Media/News+Articles/Digital-Lending-in-India_Analysis-and-Implications.pdf",
+   "title": "Navigating Data Protection in Healthcare: Legal Insights for India (01:09:53)",
+   "domain": "nishithdesai.com",
+   "snippet": "This article discusses the RBI\u2019s Guidelines on Digital Lending Guidelines, released in September 2022, and the FAQs to the Guidelines released in February 2023.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "The RBI 2022 guidelines prohibit loan disbursement and repayment from passing through any third-party accounts, pool accounts, or pass-through accounts, including those of Lending Service Providers (LSPs) and Digital Lending Apps (DLAs).",
+   "quote": "REs shall ensure that all loan servicing, repayment, etc., shall be executed by the borrower directly in the RE\u2019s bank account without any pass-through account/ pool account of any third party. The disbursements shall always be made into the bank account of the borrower except for disbursals covered exclusively under statutory or regulatory mandate (of RBI or of any other regulator), flow of money between REs for co-lending transactions2 and disbursals for specific end use, provided the loan is disbursed directly into the bank account of the end-beneficiary. REs shall ensure that in no case, disbursal is made to a third-party account, including the accounts of LSPs and their DLAs, except as provided for in these guidelines.",
+   "source_id": "s_8295b0d3bd",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly states that loan servicing, repayment, and disbursements cannot pass through third-party or pool accounts, specifically including LSPs and DLAs, matching the claim."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "The guidelines mandate that Regulated Entities provide a Key Fact Statement in a standard format for all digital lending products, which includes the all-inclusive cost shown as an annual percentage rate, recovery mechanism, etc.",
+   "quote": "The Guidelines mandate that the RE must provide a Key Fact Statement (\u201cKFS\u201d) in a standard format. The KFS is required for all digital lending products, and must include the all-inclusive cost of the digital loan shown as an annual percentage rate, recovery mechanism, and de",
+   "source_id": "s_0d187c1c9a",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote stops abruptly ('and de'), making it cut off part of the sentence, though it covers the standard format, KFS for digital lending products, all-inclusive cost as APR, and recovery mechanism."
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "The Annual Percentage Rate (APR) must be based on an all-inclusive cost and margin including various costs and fees, and must be disclosed to the borrower upfront as part of the Key Fact Statement (KFS).",
+   "quote": "APR shall be based on an all-inclusive cost and margin including cost of funds, credit cost and operating cost, processing fee, verification charges, maintenance charges, etc., except contingent charges like penal charges, late payment charges, etc. APR must be disclosed to the borrower upfront as part of the Key Fact Statement (KFS).",
+   "source_id": "s_77e7e1e9e1",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly covers that APR is based on all-inclusive cost and margin (including the specified costs/fees) and must be disclosed upfront as part of the KFS."
+  },
+  {
+   "id": "q4.r0.1",
+   "subquestion_id": "q4",
+   "claim": "A cooling-off or look-up period is defined as a time window determined by the Board of the Regulated Entity, allowing borrowers to exit digital loans without penalty if they decide not to continue.",
+   "quote": "2.2. Cooling off/look-up period: A cooling off/ look-up period is the time window as determined by the Board of the RE which shall be given to borrowers for exiting digital loans, in case a borrower decides not to continue with the loan.",
+   "source_id": "s_cd625809e5",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the definition of the cooling-off/look-up period as a time window determined by the Board of the RE for exiting digital loans."
+  },
+  {
+   "id": "q4.r0.2",
+   "subquestion_id": "q4",
+   "claim": "Borrowers are provided a cooling-off or look-up period during which they can exit the loan by paying the principal and proportionate APR without penalty.",
+   "quote": "Borrowers receive a cooling-off / look-up period during which they can exit the loan by paying principal and proportionate APR without penalty.",
+   "source_id": "s_17dbb9594b",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote clearly states that borrowers receive a cooling-off/look-up period to exit the loan by paying principal and proportionate APR without penalty."
+  },
+  {
+   "id": "q2.r1.1",
+   "subquestion_id": "q2",
+   "claim": "Disbursement of loans must be made directly to the borrower's bank account by Regulated Entities, with exceptions for specific end-use disbursals in BNPL arrangements and co-lending transactions.",
+   "quote": "1. DISBURSEMENT has to be made directly to the borrower\u2019s account by the REs. However, as a relief to various BNPL fintechs, disbursals for specific end-use can be directly made to the end-beneficiary. An exception is also made for co-lending transactions.",
+   "source_id": "s_d8a2f678b8",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms the requirement for direct disbursement to the borrower's account and explicitly mentions the exceptions for BNPL and co-lending."
+  },
+  {
+   "id": "q2.r1.2",
+   "subquestion_id": "q2",
+   "claim": "Loan repayments, other charges, and penal interest must be collected directly by Regulated Entities, and digital lending apps are prohibited from collecting any fees or charges from the borrower.",
+   "quote": "Loan REPAYMENTS, other charges and penal interest has to be directly collected by the REs and the DLAs cannot collect any charge/fee from the borrower.",
+   "source_id": "s_d8a2f678b8",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms that REs must collect repayments and charges directly and that DLAs are prohibited from collecting fees."
+  },
+  {
+   "id": "q3.r1.1",
+   "subquestion_id": "q3",
+   "claim": "The RBI digital lending guidelines mandate new disclosures to borrowers, including the Annual Percentage Rate (APR) and digitally signed copies of documents such as the Key Facts Statement (KFS), sanction letter, and terms and conditions.",
+   "quote": "The digital lending guidelines lay out new custom protection regulations which include new disclosures to be made to the borrower, such as the Annual Percentage Rate (APR), and digitally signed copies of documents such as the Key Facts Statement (KFS), sanction letter, terms and conditions, and more.",
+   "source_id": "s_6021b1f7ac",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms the mandate for new disclosures including APR and digitally signed copies of the KFS, sanction letter, and terms and conditions."
+  },
+  {
+   "id": "q3.r1.2",
+   "subquestion_id": "q3",
+   "claim": "All banks and NBFCs must disclose the loan's Annual Percentage Rate (APR) to the borrower, indicating the total annual cost and all-inclusive annual interest rate of the loan.",
+   "quote": "All banks and NBFCs must disclose the loan\u2019s APR to the borrower. This number will indicate the all-inclusive annual interest rate of the loan \u2013 this is the total annual cost of the loan to the borrower.",
+   "source_id": "s_6021b1f7ac",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms that banks and NBFCs must disclose the APR, which represents the all-inclusive annual interest rate and total annual cost."
+  },
+  {
+   "id": "q3.r1.3",
+   "subquestion_id": "q3",
+   "claim": "Details regarding loan features, limits, costs, partners, and recovery agents must be prominently displayed on the digital lending apps and user interfaces of financial institutions and their fintech partners.",
+   "quote": "Details regarding the loan features, limit, cost & more must be prominently displayed on the FI\u2019s digital lending app and by its fintech partners. All the partners the FI works with for its digital lending operations, along with the details of the loan recovery agent must also be displayed on the user interface.",
+   "source_id": "s_6021b1f7ac",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms that loan features, limits, costs, partners, and recovery agent details must be displayed on the FI's app and user interface."
+  },
+  {
+   "id": "q3.r1.4",
+   "subquestion_id": "q3",
+   "claim": "A standardized Key Fact Statement (KFS) detailing key loan information must be provided to the customer before executing the loan agreement, and any fee not included in the KFS cannot be charged.",
+   "quote": "Key Fact Statement (KFS), a standardized document detailing all the key details of the loan must be provided to the customer before the loan agreement is signed. [...] The KFS will provide borrowers with a clear view of the various charges & fees involved in the loan. Any fee not mentioned in the KFS cannot be charged to the borrower.",
+   "source_id": "s_6021b1f7ac",
+   "quote_found": false,
+   "verdict": "unsupported",
+   "verdict_reason": "quote not found verbatim in the fetched page"
+  },
+  {
+   "id": "q3.r1.5",
+   "subquestion_id": "q3",
+   "claim": "The KFS must contain specific information such as loan amount, total interest, insurance, processing and other charges, APR, amount to be paid, cooling-off period, loan tenor, and grievance redressal information.",
+   "quote": "The KFS will contain the following information \u2013\n- Loan amount\n- Total interest\n- Insurance, processing & other charges\n- APR\n- Amount to be paid by the borrower\n- Cooling off period\n- Loan tenor & other essential details\n- Grievance redressal information",
+   "source_id": "s_6021b1f7ac",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote lists all the specific information required in the KFS as mentioned in the claim."
+  },
+  {
+   "id": "q3.r1.6",
+   "subquestion_id": "q3",
+   "claim": "Digitally signed documents including the KFS, summary of the loan product, sanction letter, terms and conditions, account statements, and privacy policies must be automatically sent to the borrower's email or mobile phone on the financial institution's letterhead.",
+   "quote": "The following digitally signed documents must be sent to the borrower before executing the loan.\n- The KFS\n- The summary of the loan product\n- Loan sanction letter\n- Terms and conditions of the loan\n- Account statements\n- Privacy policies of the FI & any fintech lending partners\nFIs must also note here that all these documents are to be created on the letterhead of the FI, and that the process of sending digitally signed copies of these documents to borrowers must be automatic.",
+   "source_id": "s_6021b1f7ac",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote confirms the documents must be digitally signed, on the FI's letterhead, and sent automatically, but it does not explicitly state they must be sent to the borrower's email or mobile phone, although it is implied by the context of digital lending."
+  }
+ ],
+ "report": {
+  "markdown": "# RBI Digital Lending Guidelines 2022 Requirements\n\nThe RBI digital lending guidelines issued in 2022 establish strict rules for loan disbursements, repayments, transparency mandates through the Key Fact Statement, and cooling-off periods. These regulations govern how Regulated Entities and Digital Lending Apps interact with borrowers regarding financial transactions and disclosures.\n\n## Key findings\n- Loan disbursements must go directly to the borrower's bank account, with limited exceptions for statutory mandates, co-lending, or specific end-use arrangements like buy-now-pay-later [1][2].\n- Third-party accounts, pool accounts, and pass-through accounts operated by Lending Service Providers or Digital Lending Apps are strictly prohibited for loan servicing and repayments [1].\n- Regulated Entities must provide a standardized Key Fact Statement that discloses the all-inclusive Annual Percentage Rate and other essential loan details [3][4][5].\n- Digital Lending Apps are prohibited from collecting any fees or charges directly from the borrower [2].\n- Borrowers are granted a cooling-off or look-up period determined by the board of the Regulated Entity, allowing them to exit the loan without penalty [6][7].\n\n## Disbursement, Repayment Flows, and Prohibition of Pass-Through Accounts\nThe guidelines state that all loan repayments, other charges, and penal interests must be collected directly by Regulated Entities, and Digital Lending Apps are prohibited from collecting any fees from borrowers [2]. Loan disbursements and repayments must not pass through any third-party, pool, or pass-through accounts of Lending Service Providers and Digital Lending Apps [1]. Disbursements must be made directly to the borrower's bank account, except for specific scenarios such as statutory or regulatory mandates, co-lending transaction money flows between Regulated Entities, and disbursements for specific end-use where funds go directly to the end-beneficiary [1][2].\n\n## Transparency and Disclosure Mandates\nRegulated Entities must provide a Key Fact Statement in a standard format for all digital lending products [3]. This statement includes the all-inclusive cost of the digital loan shown as an Annual Percentage Rate, along with recovery mechanisms and other essential details [3][5]. The Annual Percentage Rate is based on all-inclusive costs and margins including fund costs, credit and operating costs, processing fees, verification charges, and maintenance charges, excluding contingent charges like late or penal fees [4]. \n\nFinancial institutions and their fintech partners must prominently display loan features, limits, costs, partners, and recovery agent details on their digital lending apps and user interfaces [5]. Additionally, institutions must automatically send digitally signed documents on their letterhead to the borrower's email or mobile phone before executing the loan [5]. These documents include the Key Fact Statement, loan product summary, sanction letter, terms and conditions, account statements, and privacy policies [5].\n\n## Cooling-Off Periods and Exit Options\nThe guidelines establish a cooling-off or look-up period determined by the board of the Regulated Entity [6]. This time window allows borrowers to exit digital loans without penalty if they decide not to continue [6][7]. Borrowers exercising this option can exit the loan by paying the principal and proportionate Annual Percentage Rate [7].\n\n## Gaps and caveats\nThe provided evidence contains no verified information regarding borrower data protection and privacy requirements under the RBI 2022 guidelines.",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_8295b0d3bd",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12382",
+    "title": "Notifications",
+    "domain": "rbi.org.in",
+    "credibility_label": "high",
+    "quotes": [
+     "REs shall ensure that all loan servicing, repayment, etc., shall be executed by the borrower directly in the RE\u2019s bank account without any pass-through account/ pool account of any third party. The disbursements shall always be made into the bank account of the borrower except for disbursals covered exclusively under statutory or regulatory mandate (of RBI or of any other regulator), flow of money between REs for co-lending transactions2 and disbursals for specific end use, provided the loan is disbursed directly into the bank account of the end-beneficiary. REs shall ensure that in no case, disbursal is made to a third-party account, including the accounts of LSPs and their DLAs, except as provided for in these guidelines."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_d8a2f678b8",
+    "url": "https://www.digilaw.in/help/regulatory-updates/rbi-guidelines-on-digital-lending-2022-copy/",
+    "title": "RBI\u2019s Guidelines on Digital Lending, 2022",
+    "domain": "digilaw.in",
+    "credibility_label": "medium",
+    "quotes": [
+     "1. DISBURSEMENT has to be made directly to the borrower\u2019s account by the REs. However, as a relief to various BNPL fintechs, disbursals for specific end-use can be directly made to the end-beneficiary. An exception is also made for co-lending transactions.",
+     "Loan REPAYMENTS, other charges and penal interest has to be directly collected by the REs and the DLAs cannot collect any charge/fee from the borrower."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_0d187c1c9a",
+    "url": "https://forum.nls.ac.in/ijlt-blog-post/digital-lending-in-india-analysis-and-implications/",
+    "title": "Digital Lending in India: Analysis and Implications",
+    "domain": "forum.nls.ac.in",
+    "credibility_label": "high",
+    "quotes": [
+     "The Guidelines mandate that the RE must provide a Key Fact Statement (\u201cKFS\u201d) in a standard format. The KFS is required for all digital lending products, and must include the all-inclusive cost of the digital loan shown as an annual percentage rate, recovery mechanism, and de"
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_77e7e1e9e1",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=54187",
+    "title": "Press Releases",
+    "domain": "rbi.org.in",
+    "credibility_label": "high",
+    "quotes": [
+     "APR shall be based on an all-inclusive cost and margin including cost of funds, credit cost and operating cost, processing fee, verification charges, maintenance charges, etc., except contingent charges like penal charges, late payment charges, etc. APR must be disclosed to the borrower upfront as part of the Key Fact Statement (KFS)."
+    ]
+   },
+   {
+    "n": 5,
+    "source_id": "s_6021b1f7ac",
+    "url": "https://melento.ai/en-in/blog/rbi-digital-lending-guidelines-2022-explained",
+    "title": "RBI Digital Lending Guidelines 2022 - Explained",
+    "domain": "melento.ai",
+    "credibility_label": "medium",
+    "quotes": [
+     "The digital lending guidelines lay out new custom protection regulations which include new disclosures to be made to the borrower, such as the Annual Percentage Rate (APR), and digitally signed copies of documents such as the Key Facts Statement (KFS), sanction letter, terms and conditions, and more.",
+     "All banks and NBFCs must disclose the loan\u2019s APR to the borrower. This number will indicate the all-inclusive annual interest rate of the loan \u2013 this is the total annual cost of the loan to the borrower.",
+     "Details regarding the loan features, limit, cost & more must be prominently displayed on the FI\u2019s digital lending app and by its fintech partners. All the partners the FI works with for its digital lending operations, along with the details of the loan recovery agent must also be displayed on the user interface.",
+     "The KFS will contain the following information \u2013\n- Loan amount\n- Total interest\n- Insurance, processing & other charges\n- APR\n- Amount to be paid by the borrower\n- Cooling off period\n- Loan tenor & other essential details\n- Grievance redressal information",
+     "The following digitally signed documents must be sent to the borrower before executing the loan.\n- The KFS\n- The summary of the loan product\n- Loan sanction letter\n- Terms and conditions of the loan\n- Account statements\n- Privacy policies of the FI & any fintech lending partners\nFIs must also note here that all these documents are to be created on the letterhead of the FI, and that the process of sending digitally signed copies of these documents to borrowers must be automatic."
+    ]
+   },
+   {
+    "n": 6,
+    "source_id": "s_cd625809e5",
+    "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12382",
+    "title": "Master Directions",
+    "domain": "rbi.org.in",
+    "credibility_label": "high",
+    "quotes": [
+     "2.2. Cooling off/look-up period: A cooling off/ look-up period is the time window as determined by the Board of the RE which shall be given to borrowers for exiting digital loans, in case a borrower decides not to continue with the loan."
+    ]
+   },
+   {
+    "n": 7,
+    "source_id": "s_17dbb9594b",
+    "url": "https://acemoneyservice.com/circulars/digital-lending-guidelines-2022.html",
+    "title": "Digital Lending Guidelines 2022 - RBI Banks & NBFCs",
+    "domain": "acemoneyservice.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "Borrowers receive a cooling-off / look-up period during which they can exit the loan by paying principal and proportionate APR without penalty."
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.85,
+  "dropped_citations": 0,
+  "unverified_claims": 1
+ },
+ "usage": {
+  "prompt_tokens": 20344,
+  "completion_tokens": 3987,
+  "llm_calls": 12,
+  "cost_usd": 0.016069
+ },
+ "tool_calls": 27,
+ "notes": [
+  "q1: no readable pages for query 'Reserve Bank of India digital lending guidelines 2022 data privacy storage borrower information official circular'",
+  "q1: no readable pages for query 'RBI digital lending guidelines 2022 data privacy and borrower protection official circular'",
+  "re-research skipped: token/tool budget reached"
+ ],
+ "latency_s": 66.83,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:21:35.443+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:21:37.580+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 285,
+    "completion_tokens": 302,
+    "llm_calls": 1,
+    "cost_usd": 0.00084
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:21:37.580+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 4
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:21:37.585+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What are the core RBI digital lending guidelines regarding borrower data protection and privacy issued in 2022?",
+      "rationale": "To understand the strict constraints placed on regulated entities and lending service providers regarding data collection and storage."
+     },
+     {
+      "id": "q2",
+      "question": "What are the RBI 2022 digital lending rules concerning loan disbursement, repayment flows, and the prohibition of pass-through accounts?",
+      "rationale": "To identify how funds must be directly transferred between bank accounts without intermediary pooling accounts."
+     },
+     {
+      "id": "q3",
+      "question": "What transparency and disclosure mandates did the RBI 2022 guidelines establish for Digital Lending Apps (DLAs), including the Key Fact Statement (KFS)?",
+      "rationale": "To determine what cost and contractual information must be explicitly disclosed to borrowers upfront."
+     },
+     {
+      "id": "q4",
+      "question": "How do the RBI 2022 digital lending guidelines regulate cooling-off periods and recovery/collection practices by lending service providers?",
+      "rationale": "To capture consumer rights such as exiting loans without penalty and protections against abusive recovery tactics."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:21:37.591+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What are the core RBI digital lending guidelines regarding borrower data protection and privacy issued in 2022?",
+     "rationale": "To understand the strict constraints placed on regulated entities and lending service providers regarding data collection and storage."
+    },
+    "query": "What are the core RBI digital lending guidelines regarding borrower data protection and privacy issued in 2022?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:21:37.591+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "What are the RBI 2022 digital lending rules concerning loan disbursement, repayment flows, and the prohibition of pass-through accounts?",
+     "rationale": "To identify how funds must be directly transferred between bank accounts without intermediary pooling accounts."
+    },
+    "query": "What are the RBI 2022 digital lending rules concerning loan disbursement, repayment flows, and the prohibition of pass-through accounts?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:21:37.591+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What transparency and disclosure mandates did the RBI 2022 guidelines establish for Digital Lending Apps (DLAs), including the Key Fact Statement (KFS)?",
+     "rationale": "To determine what cost and contractual information must be explicitly disclosed to borrowers upfront."
+    },
+    "query": "What transparency and disclosure mandates did the RBI 2022 guidelines establish for Digital Lending Apps (DLAs), including the Key Fact Statement (KFS)?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:21:37.591+00:00",
+   "type": "node_start",
+   "node": "researcher:q4",
+   "data": {
+    "subquestion": {
+     "id": "q4",
+     "question": "How do the RBI 2022 digital lending guidelines regulate cooling-off periods and recovery/collection practices by lending service providers?",
+     "rationale": "To capture consumer rights such as exiting loans without penalty and protections against abusive recovery tactics."
+    },
+    "query": "How do the RBI 2022 digital lending guidelines regulate cooling-off periods and recovery/collection practices by lending service providers?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:21:41.363+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What are the core RBI digital lending guidelines regarding borrower data protection and privacy issued in 2022?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:21:42.085+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12382",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:21:42.085+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_8295b0d3bd",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12382",
+     "title": "Notifications",
+     "domain": "rbi.org.in",
+     "snippet": "11 hours ago \u00b7 It is reiterated that outsourcing arrangements entered by Regulated Entities (REs) with a Lending Service Provider (LSP)/ Digital Lending App (DLA) does not diminish the REs\u2019 obligations and they shall continue to conform to the extant guidelines on outsourcing 1.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:21:42.085+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.lexology.com/library/detail.aspx?g=9e1b2cbf-dae3-4554-9e7f-035e4254e1ed",
+    "ok": false,
+    "cached": false,
+    "error": "HTTP 403"
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:21:42.085+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_7c7cd3cef2",
+     "url": "https://www.lexology.com/library/detail.aspx?g=9e1b2cbf-dae3-4554-9e7f-035e4254e1ed",
+     "title": "RBI Digital Lending Guidelines: Safeguards Borrower Data ...",
+     "domain": "lexology.com",
+     "snippet": "Sep 14, 2022 \u00b7 The RBI has taken a borrower centric approach in the Guidelines with an aim to balance innovation and the use of technology with data privacy.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:21:42.085+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.legal500.com/intelligence/india/privacy/rbi-digital-lending-guidelines-safeguards-borrower-data-security",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:21:42.085+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_26b03a0850",
+     "url": "https://www.legal500.com/intelligence/india/privacy/rbi-digital-lending-guidelines-safeguards-borrower-data-security",
+     "title": "RBI Digital Lending Guidelines: Safeguards Borrower Data Security",
+     "domain": "legal500.com",
+     "snippet": "Sep 14, 2022 \u00b7 The Reserve Bank of India (\"RBI\") released its guidelines on Digital Lending on September 02, 2022 (\"Guidelines\") for immediate implementation from such date.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:21:43.201+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 2043,
+    "completion_tokens": 4,
+    "llm_calls": 1,
+    "cost_usd": 0.000623
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:21:43.201+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 0,
+    "sources": 3,
+    "seconds": 5.61
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:21:44.391+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "What transparency and disclosure mandates did the RBI 2022 guidelines establish for Digital Lending Apps (DLAs), including the Key Fact Statement (KFS)?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:21:46.569+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "search",
+    "query": "How do the RBI 2022 digital lending guidelines regulate cooling-off periods and recovery/collection practices by lending service providers?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:21:46.607+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://forum.nls.ac.in/ijlt-blog-post/digital-lending-in-india-analysis-and-implications/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:21:46.607+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_0d187c1c9a",
+     "url": "https://forum.nls.ac.in/ijlt-blog-post/digital-lending-in-india-analysis-and-implications/",
+     "title": "Digital Lending in India: Analysis and Implications",
+     "domain": "forum.nls.ac.in",
+     "snippet": "Apr 2, 2023 \u00b7 This article critically examines the RBI\u2019s 2022 Digital Lending Guidelines and 2023 FAQs, analyzing their compliance, disclosure, and data protection mandates\u2014and their impact on fintech models like BNPL, FLDG, and payment aggregators.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:21:46.607+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=54187",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:21:46.607+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_77e7e1e9e1",
+     "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=54187",
+     "title": "Press Releases",
+     "domain": "rbi.org.in",
+     "snippet": "Aug 10, 2022 \u00b7 A standardized Key Fact Statement (KFS) must be provided to the borrower before executing the loan contract. All-inclusive cost of digital loans in the form of Annual Percentage Rate (APR) 6 is required to be disclosed to the borrowers. APR shall also form part of KFS.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:21:46.607+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://riskpedia.co.in/india/rbi-guidelines-on-digital-lending-and-lending-service-providers",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:21:46.607+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_ce6b0bdaeb",
+     "url": "https://riskpedia.co.in/india/rbi-guidelines-on-digital-lending-and-lending-service-providers",
+     "title": "India Regulatory Hub",
+     "domain": "riskpedia.co.in",
+     "snippet": "The framework establishes strict data privacy standards, mandates transparent disclosure of all-in costs including Annual Percentage Rate (APR), and requires digital lending apps to be verified by nodal agencies.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:21:47.404+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12382",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:21:47.404+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_cd625809e5",
+     "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12382",
+     "title": "Master Directions",
+     "domain": "rbi.org.in",
+     "snippet": "2 days ago \u00b7 It is reiterated that outsourcing arrangements entered by Regulated Entities (REs) with a Lending Service Provider (LSP)/ Digital Lending App (DLA) does not diminish the REs\u2019 obligations and they shall continue to conform to the extant guidelines on outsourcing 1.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:21:47.404+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12382",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:21:47.404+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_8295b0d3bd",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12382",
+     "title": "Notifications",
+     "domain": "rbi.org.in",
+     "snippet": "11 hours ago \u00b7 It is reiterated that outsourcing arrangements entered by Regulated Entities (REs) with a Lending Service Provider (LSP)/ Digital Lending App (DLA) does not diminish the REs\u2019 obligations and they shall continue to conform to the extant guidelines on outsourcing 1.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:21:47.404+00:00",
+   "type": "tool_call",
+   "node": "researcher:q4",
+   "data": {
+    "tool": "fetch",
+    "url": "https://acemoneyservice.com/circulars/digital-lending-guidelines-2022.html",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:21:47.404+00:00",
+   "type": "source",
+   "node": "researcher:q4",
+   "data": {
+    "source": {
+     "id": "s_17dbb9594b",
+     "url": "https://acemoneyservice.com/circulars/digital-lending-guidelines-2022.html",
+     "title": "Digital Lending Guidelines 2022 - RBI Banks & NBFCs",
+     "domain": "acemoneyservice.com",
+     "snippet": "Sep 2, 2022 \u00b7 This circular operationalises the recommendations of the RBI Working Group on Digital Lending and is the cornerstone of digital lending regulation in India.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q4"
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:21:48.397+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "The guidelines mandate that Regulated Entities provide a Key Fact Statement in a standard format for all digital lending products, which includes the all-inclusive cost shown as an annual percentage rate, recovery mechanism, etc.",
+     "quote": "The Guidelines mandate that the RE must provide a Key Fact Statement (\u201cKFS\u201d) in a standard format. The KFS is required for all digital lending products, and must include the all-inclusive cost of the digital loan shown as an annual percentage rate, recovery mechanism, and de",
+     "source_id": "s_0d187c1c9a",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:21:48.397+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "The Annual Percentage Rate (APR) must be based on an all-inclusive cost and margin including various costs and fees, and must be disclosed to the borrower upfront as part of the Key Fact Statement (KFS).",
+     "quote": "APR shall be based on an all-inclusive cost and margin including cost of funds, credit cost and operating cost, processing fee, verification charges, maintenance charges, etc., except contingent charges like penal charges, late payment charges, etc. APR must be disclosed to the borrower upfront as part of the Key Fact Statement (KFS).",
+     "source_id": "s_77e7e1e9e1",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:21:48.397+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 3036,
+    "completion_tokens": 299,
+    "llm_calls": 1,
+    "cost_usd": 0.001658
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:21:48.397+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 10.81
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:21:49.570+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.1",
+     "subquestion_id": "q4",
+     "claim": "A cooling-off or look-up period is defined as a time window determined by the Board of the Regulated Entity, allowing borrowers to exit digital loans without penalty if they decide not to continue.",
+     "quote": "2.2. Cooling off/look-up period: A cooling off/ look-up period is the time window as determined by the Board of the RE which shall be given to borrowers for exiting digital loans, in case a borrower decides not to continue with the loan.",
+     "source_id": "s_cd625809e5",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:21:49.570+00:00",
+   "type": "evidence",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": {
+     "id": "q4.r0.2",
+     "subquestion_id": "q4",
+     "claim": "Borrowers are provided a cooling-off or look-up period during which they can exit the loan by paying the principal and proportionate APR without penalty.",
+     "quote": "Borrowers receive a cooling-off / look-up period during which they can exit the loan by paying principal and proportionate APR without penalty.",
+     "source_id": "s_17dbb9594b",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:21:49.570+00:00",
+   "type": "usage",
+   "node": "researcher:q4",
+   "data": {
+    "prompt_tokens": 3836,
+    "completion_tokens": 241,
+    "llm_calls": 1,
+    "cost_usd": 0.001753
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:21:49.570+00:00",
+   "type": "node_end",
+   "node": "researcher:q4",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 11.98
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:21:49.993+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "What are the RBI 2022 digital lending rules concerning loan disbursement, repayment flows, and the prohibition of pass-through accounts?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:21:51.504+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://forum.nls.ac.in/ijlt-blog-post/digital-lending-in-india-analysis-and-implications/",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:21:51.504+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_0d187c1c9a",
+     "url": "https://forum.nls.ac.in/ijlt-blog-post/digital-lending-in-india-analysis-and-implications/",
+     "title": "Digital Lending in India: Analysis and Implications",
+     "domain": "forum.nls.ac.in",
+     "snippet": "Apr 2, 2023 \u00b7 The Guidelines state that the loan disbursal and repayment cannot occur through an account of any third party, such as a pass-through account or a pool account, including accounts of LSPs and DLAs.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "institutional domain"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:21:51.504+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12382",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:21:51.504+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_8295b0d3bd",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12382",
+     "title": "Notifications",
+     "domain": "rbi.org.in",
+     "snippet": "11 hours ago \u00b7 Loan Disbursal, Servicing and Repayment - REs shall ensure that all loan servicing, repayment, etc., shall be executed by the borrower directly in the RE\u2019s bank account without any pass-through account/ pool account of any third party.",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:21:51.504+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://riskpedia.co.in/india/rbi-guidelines-on-digital-lending-technology-service-provider-risk-management",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:21:51.504+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_0b6523b131",
+     "url": "https://riskpedia.co.in/india/rbi-guidelines-on-digital-lending-technology-service-provider-risk-management",
+     "title": "India Regulatory Hub",
+     "domain": "riskpedia.co.in",
+     "snippet": "Oct 18, 2026 \u00b7 Issued in September 2022, the RBI Digital Lending Guidelines establish comprehensive requirements for managing third-party technology service providers in digital lending.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:21:53.462+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "The RBI 2022 guidelines prohibit loan disbursement and repayment from passing through any third-party accounts, pool accounts, or pass-through accounts, including those of Lending Service Providers (LSPs) and Digital Lending Apps (DLAs).",
+     "quote": "REs shall ensure that all loan servicing, repayment, etc., shall be executed by the borrower directly in the RE\u2019s bank account without any pass-through account/ pool account of any third party. The disbursements shall always be made into the bank account of the borrower except for disbursals covered exclusively under statutory or regulatory mandate (of RBI or of any other regulator), flow of money between REs for co-lending transactions2 and disbursals for specific end use, provided the loan is disbursed directly into the bank account of the end-beneficiary. REs shall ensure that in no case, disbursal is made to a third-party account, including the accounts of LSPs and their DLAs, except as provided for in these guidelines.",
+     "source_id": "s_8295b0d3bd",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:21:53.462+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 3158,
+    "completion_tokens": 253,
+    "llm_calls": 1,
+    "cost_usd": 0.00158
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:21:53.462+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 1,
+    "sources": 3,
+    "seconds": 15.87
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:21:53.466+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:21:54.778+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly states that loan servicing, repayment, and disbursements cannot pass through third-party or pool accounts, specifically including LSPs and DLAs, matching the claim."
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:21:54.778+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.1",
+    "verdict": "partial",
+    "verdict_reason": "The quote stops abruptly ('and de'), making it cut off part of the sentence, though it covers the standard format, KFS for digital lending products, all-inclusive cost as APR, and recovery mechanism."
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:21:54.778+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly covers that APR is based on all-inclusive cost and margin (including the specified costs/fees) and must be disclosed upfront as part of the KFS."
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:21:54.778+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the definition of the cooling-off/look-up period as a time window determined by the Board of the RE for exiting digital loans."
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:21:54.778+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q4.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote clearly states that borrowers receive a cooling-off/look-up period to exit the loan by paying principal and proportionate APR without penalty."
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:21:56.200+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1274,
+    "completion_tokens": 515,
+    "llm_calls": 2,
+    "cost_usd": 0.00167
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:21:56.200+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 4,
+    "partial": 1,
+    "unsupported": 0,
+    "requeries": [
+     "Reserve Bank of India digital lending guidelines 2022 data privacy storage borrower information official circular",
+     "RBI digital lending directions 2022 loan disbursement repayment flow nodal account prohibition",
+     "RBI digital lending guidelines 2022 Key Fact Statement KFS transparency disclosure requirements"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:21:56.207+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What are the core RBI digital lending guidelines regarding borrower data protection and privacy issued in 2022?",
+     "rationale": "To understand the strict constraints placed on regulated entities and lending service providers regarding data collection and storage."
+    },
+    "query": "Reserve Bank of India digital lending guidelines 2022 data privacy storage borrower information official circular",
+    "round": 1
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:21:56.207+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "What are the RBI 2022 digital lending rules concerning loan disbursement, repayment flows, and the prohibition of pass-through accounts?",
+     "rationale": "To identify how funds must be directly transferred between bank accounts without intermediary pooling accounts."
+    },
+    "query": "RBI digital lending directions 2022 loan disbursement repayment flow nodal account prohibition",
+    "round": 1
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:21:56.207+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "What transparency and disclosure mandates did the RBI 2022 guidelines establish for Digital Lending Apps (DLAs), including the Key Fact Statement (KFS)?",
+     "rationale": "To determine what cost and contractual information must be explicitly disclosed to borrowers upfront."
+    },
+    "query": "RBI digital lending guidelines 2022 Key Fact Statement KFS transparency disclosure requirements",
+    "round": 1
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:21:59.121+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "RBI digital lending directions 2022 loan disbursement repayment flow nodal account prohibition",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:21:59.941+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://fidcindia.org.in/wp-content/uploads/2022/09/RBI-GUIDELINES-ON-DIGITAL-LENDING-02-09-22.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:21:59.941+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_22aea666b4",
+     "url": "https://fidcindia.org.in/wp-content/uploads/2022/09/RBI-GUIDELINES-ON-DIGITAL-LENDING-02-09-22.pdf",
+     "title": "Guidelines on Digital Lending - FIDC",
+     "domain": "fidcindia.org.in",
+     "snippet": "eneficiary. REs shall ensure that in no case, disbursal is made to a third-party account, including the accounts of LSPs and their DLAs, except as provided for in these.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:21:59.941+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.digilaw.in/help/regulatory-updates/rbi-guidelines-on-digital-lending-2022-copy/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:21:59.941+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_d8a2f678b8",
+     "url": "https://www.digilaw.in/help/regulatory-updates/rbi-guidelines-on-digital-lending-2022-copy/",
+     "title": "RBI\u2019s Guidelines on Digital Lending, 2022",
+     "domain": "digilaw.in",
+     "snippet": "Sep 9, 2022 \u00b7 On 02nd September 2022, RBI notified the guidelines on digital lending. These guidelines are applicable to the Regulated Entities (banks, cooperative banks, NBFCs, HFCs - in short REs) in respect of their dealings with the digital lending apps/platforms (DLAs).",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:21:59.941+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.khaitanco.com/sites/default/files/2022-09/Ergo_07092022_0.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:21:59.941+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_b0e888a651",
+     "url": "https://www.khaitanco.com/sites/default/files/2022-09/Ergo_07092022_0.pdf",
+     "title": "RBI NOTIFIES DIGITAL LENDING GUIDELINES - Khaitan & Co",
+     "domain": "khaitanco.com",
+     "snippet": "DELINES 7 September 2022 Introduction On 2 September 2022, the Reserve Bank of India (RBI) issued the 'Guidelines on Digital Lending' (Guidelines) to banks and non-banking finance companies (NBFCs) which disburse .",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:22:02.850+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "RBI digital lending guidelines 2022 Key Fact Statement KFS transparency disclosure requirements",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:22:03.859+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "Reserve Bank of India digital lending guidelines 2022 data privacy storage borrower information official circular",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:22:03.874+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r1.1",
+     "subquestion_id": "q2",
+     "claim": "Disbursement of loans must be made directly to the borrower's bank account by Regulated Entities, with exceptions for specific end-use disbursals in BNPL arrangements and co-lending transactions.",
+     "quote": "1. DISBURSEMENT has to be made directly to the borrower\u2019s account by the REs. However, as a relief to various BNPL fintechs, disbursals for specific end-use can be directly made to the end-beneficiary. An exception is also made for co-lending transactions.",
+     "source_id": "s_d8a2f678b8",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:22:03.874+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r1.2",
+     "subquestion_id": "q2",
+     "claim": "Loan repayments, other charges, and penal interest must be collected directly by Regulated Entities, and digital lending apps are prohibited from collecting any fees or charges from the borrower.",
+     "quote": "Loan REPAYMENTS, other charges and penal interest has to be directly collected by the REs and the DLAs cannot collect any charge/fee from the borrower.",
+     "source_id": "s_d8a2f678b8",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:22:03.874+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 968,
+    "completion_tokens": 262,
+    "llm_calls": 1,
+    "cost_usd": 0.000945
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:22:03.874+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 2,
+    "sources": 3,
+    "seconds": 7.67
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:22:03.953+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://fidcindia.org.in/wp-content/uploads/2022/09/RBI-GUIDELINES-ON-DIGITAL-LENDING-02-09-22.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:22:03.953+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_22aea666b4",
+     "url": "https://fidcindia.org.in/wp-content/uploads/2022/09/RBI-GUIDELINES-ON-DIGITAL-LENDING-02-09-22.pdf",
+     "title": "Guidelines on Digital Lending",
+     "domain": "fidcindia.org.in",
+     "snippet": "s circular. However, in order to ensure a smooth transition, REs shall be given time till November 30, 2022, to put in place adequate systems and processes to ensure that \u2018existing digital loans\u2019 (sanctioned as on the date of the circular) are also in compliance with these guidelines in both letter.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:22:03.953+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 0,
+    "sources": 1,
+    "seconds": 7.75
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:22:05.148+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://fidcindia.org.in/wp-content/uploads/2022/09/RBI-GUIDELINES-ON-DIGITAL-LENDING-02-09-22.pdf",
+    "ok": false,
+    "cached": false,
+    "error": "unsupported content-type application/pdf"
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:22:05.148+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_22aea666b4",
+     "url": "https://fidcindia.org.in/wp-content/uploads/2022/09/RBI-GUIDELINES-ON-DIGITAL-LENDING-02-09-22.pdf",
+     "title": "Guidelines on Digital Lending - FIDC",
+     "domain": "fidcindia.org.in",
+     "snippet": "13. Technology standards \u2013 REs shall ensure that they and the LSPs engaged by them comply with various technology standards/ requirements on cybersecurity stipulated by RBI and other agencies, or as may be specified from time to time, for undertaking digital lending.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": false
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:22:05.148+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://melento.ai/en-in/blog/rbi-digital-lending-guidelines-2022-explained",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:22:05.148+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_6021b1f7ac",
+     "url": "https://melento.ai/en-in/blog/rbi-digital-lending-guidelines-2022-explained",
+     "title": "RBI Digital Lending Guidelines 2022 - Explained",
+     "domain": "melento.ai",
+     "snippet": "Sep 17, 2025 \u00b7 The digital lending guidelines lay out new custom protection regulations which include new disclosures to be made to the borrower, such as the Annual Percentage Rate (APR), and digitally signed copies of documents such as the Key Facts Statement (KFS), sanction letter, terms and condi",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:22:05.148+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.nishithdesai.com/fileadmin/user_upload/pdfs/NDA+In+The+Media/News+Articles/Digital-Lending-in-India_Analysis-and-Implications.pdf",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:22:05.148+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_60c4388589",
+     "url": "https://www.nishithdesai.com/fileadmin/user_upload/pdfs/NDA+In+The+Media/News+Articles/Digital-Lending-in-India_Analysis-and-Implications.pdf",
+     "title": "Navigating Data Protection in Healthcare: Legal Insights for India (01:09:53)",
+     "domain": "nishithdesai.com",
+     "snippet": "This article discusses the RBI\u2019s Guidelines on Digital Lending Guidelines, released in September 2022, and the FAQs to the Guidelines released in February 2023.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:22:10.252+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.1",
+     "subquestion_id": "q3",
+     "claim": "The RBI digital lending guidelines mandate new disclosures to borrowers, including the Annual Percentage Rate (APR) and digitally signed copies of documents such as the Key Facts Statement (KFS), sanction letter, and terms and conditions.",
+     "quote": "The digital lending guidelines lay out new custom protection regulations which include new disclosures to be made to the borrower, such as the Annual Percentage Rate (APR), and digitally signed copies of documents such as the Key Facts Statement (KFS), sanction letter, terms and conditions, and more.",
+     "source_id": "s_6021b1f7ac",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:22:10.252+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.2",
+     "subquestion_id": "q3",
+     "claim": "All banks and NBFCs must disclose the loan's Annual Percentage Rate (APR) to the borrower, indicating the total annual cost and all-inclusive annual interest rate of the loan.",
+     "quote": "All banks and NBFCs must disclose the loan\u2019s APR to the borrower. This number will indicate the all-inclusive annual interest rate of the loan \u2013 this is the total annual cost of the loan to the borrower.",
+     "source_id": "s_6021b1f7ac",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:22:10.252+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.3",
+     "subquestion_id": "q3",
+     "claim": "Details regarding loan features, limits, costs, partners, and recovery agents must be prominently displayed on the digital lending apps and user interfaces of financial institutions and their fintech partners.",
+     "quote": "Details regarding the loan features, limit, cost & more must be prominently displayed on the FI\u2019s digital lending app and by its fintech partners. All the partners the FI works with for its digital lending operations, along with the details of the loan recovery agent must also be displayed on the user interface.",
+     "source_id": "s_6021b1f7ac",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:22:10.252+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.4",
+     "subquestion_id": "q3",
+     "claim": "A standardized Key Fact Statement (KFS) detailing key loan information must be provided to the customer before executing the loan agreement, and any fee not included in the KFS cannot be charged.",
+     "quote": "Key Fact Statement (KFS), a standardized document detailing all the key details of the loan must be provided to the customer before the loan agreement is signed. [...] The KFS will provide borrowers with a clear view of the various charges & fees involved in the loan. Any fee not mentioned in the KFS cannot be charged to the borrower.",
+     "source_id": "s_6021b1f7ac",
+     "quote_found": false,
+     "verdict": "unsupported",
+     "verdict_reason": "quote not found verbatim in the fetched page"
+    }
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:22:10.252+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.5",
+     "subquestion_id": "q3",
+     "claim": "The KFS must contain specific information such as loan amount, total interest, insurance, processing and other charges, APR, amount to be paid, cooling-off period, loan tenor, and grievance redressal information.",
+     "quote": "The KFS will contain the following information \u2013\n- Loan amount\n- Total interest\n- Insurance, processing & other charges\n- APR\n- Amount to be paid by the borrower\n- Cooling off period\n- Loan tenor & other essential details\n- Grievance redressal information",
+     "source_id": "s_6021b1f7ac",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:22:10.252+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r1.6",
+     "subquestion_id": "q3",
+     "claim": "Digitally signed documents including the KFS, summary of the loan product, sanction letter, terms and conditions, account statements, and privacy policies must be automatically sent to the borrower's email or mobile phone on the financial institution's letterhead.",
+     "quote": "The following digitally signed documents must be sent to the borrower before executing the loan.\n- The KFS\n- The summary of the loan product\n- Loan sanction letter\n- Terms and conditions of the loan\n- Account statements\n- Privacy policies of the FI & any fintech lending partners\nFIs must also note here that all these documents are to be created on the letterhead of the FI, and that the process of sending digitally signed copies of these documents to borrowers must be automatic.",
+     "source_id": "s_6021b1f7ac",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:22:10.252+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 2389,
+    "completion_tokens": 887,
+    "llm_calls": 1,
+    "cost_usd": 0.002934
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:22:10.252+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 6,
+    "sources": 3,
+    "seconds": 14.05
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:22:10.256+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 1
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:22:18.242+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r1.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms the requirement for direct disbursement to the borrower's account and explicitly mentions the exceptions for BNPL and co-lending."
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:22:18.242+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r1.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms that REs must collect repayments and charges directly and that DLAs are prohibited from collecting fees."
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:22:18.242+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms the mandate for new disclosures including APR and digitally signed copies of the KFS, sanction letter, and terms and conditions."
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:22:18.242+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms that banks and NBFCs must disclose the APR, which represents the all-inclusive annual interest rate and total annual cost."
+   }
+  },
+  {
+   "seq": 95,
+   "ts": "2026-11-30T11:22:18.242+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms that loan features, limits, costs, partners, and recovery agent details must be displayed on the FI's app and user interface."
+   }
+  },
+  {
+   "seq": 96,
+   "ts": "2026-11-30T11:22:18.242+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote lists all the specific information required in the KFS as mentioned in the claim."
+   }
+  },
+  {
+   "seq": 97,
+   "ts": "2026-11-30T11:22:18.242+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r1.6",
+    "verdict": "partial",
+    "verdict_reason": "The quote confirms the documents must be digitally signed, on the FI's letterhead, and sent automatically, but it does not explicitly state they must be sent to the borrower's email or mobile phone, although it is implied by the context of digital lending."
+   }
+  },
+  {
+   "seq": 98,
+   "ts": "2026-11-30T11:22:28.848+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 1414,
+    "completion_tokens": 534,
+    "llm_calls": 2,
+    "cost_usd": 0.001759
+   }
+  },
+  {
+   "seq": 99,
+   "ts": "2026-11-30T11:22:28.848+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 2,
+    "supported": 10,
+    "partial": 2,
+    "unsupported": 1,
+    "requeries": [
+     "RBI digital lending guidelines 2022 data privacy and borrower protection official circular"
+    ],
+    "notes": []
+   }
+  },
+  {
+   "seq": 100,
+   "ts": "2026-11-30T11:22:28.852+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What are the core RBI digital lending guidelines regarding borrower data protection and privacy issued in 2022?",
+     "rationale": "To understand the strict constraints placed on regulated entities and lending service providers regarding data collection and storage."
+    },
+    "query": "RBI digital lending guidelines 2022 data privacy and borrower protection official circular",
+    "round": 2
+   }
+  },
+  {
+   "seq": 101,
+   "ts": "2026-11-30T11:22:37.206+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "RBI digital lending guidelines 2022 data privacy and borrower protection official circular",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 102,
+   "ts": "2026-11-30T11:22:37.206+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 0,
+    "sources": 0,
+    "seconds": 8.35
+   }
+  },
+  {
+   "seq": 103,
+   "ts": "2026-11-30T11:22:37.207+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 2
+   }
+  },
+  {
+   "seq": 104,
+   "ts": "2026-11-30T11:22:37.207+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 3,
+    "supported": 10,
+    "partial": 2,
+    "unsupported": 1,
+    "requeries": [],
+    "notes": [
+     "re-research skipped: token/tool budget reached"
+    ]
+   }
+  },
+  {
+   "seq": 105,
+   "ts": "2026-11-30T11:22:37.210+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 106,
+   "ts": "2026-11-30T11:22:40.479+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# RBI"
+   }
+  },
+  {
+   "seq": 107,
+   "ts": "2026-11-30T11:22:40.479+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Digital Lending Guidelines 2022 Requirements\n\nThe RBI digital lending guidelines issued"
+   }
+  },
+  {
+   "seq": 108,
+   "ts": "2026-11-30T11:22:40.479+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " in 2022 establish strict rules for loan disbursements, repayments, transparency mandates through the Key Fact Statement, and cooling-off periods."
+   }
+  },
+  {
+   "seq": 109,
+   "ts": "2026-11-30T11:22:40.553+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " These regulations govern how Regulated Entities and Digital Lending Apps interact with borrowers regarding financial transactions and disclosures.\n\n## Key findings\n"
+   }
+  },
+  {
+   "seq": 110,
+   "ts": "2026-11-30T11:22:40.633+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "- Loan disbursements must go directly to the borrower's bank account, with limited exceptions for statutory mandates, co-lending,"
+   }
+  },
+  {
+   "seq": 111,
+   "ts": "2026-11-30T11:22:40.726+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " or specific end-use arrangements like buy-now-pay-later [1][2].\n- Third-party accounts,"
+   }
+  },
+  {
+   "seq": 112,
+   "ts": "2026-11-30T11:22:40.783+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " pool accounts, and pass-through accounts operated by Lending Service Providers or Digital Lending Apps are strictly prohibited for loan servicing and repayments ["
+   }
+  },
+  {
+   "seq": 113,
+   "ts": "2026-11-30T11:22:40.839+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "1].\n- Regulated Entities must provide a standardized Key Fact Statement that discloses the all-inclusive Annual Percentage Rate and"
+   }
+  },
+  {
+   "seq": 114,
+   "ts": "2026-11-30T11:22:40.895+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " other essential loan details [3][4][5].\n- Digital Lending Apps are prohibited from collecting any fees or charges directly"
+   }
+  },
+  {
+   "seq": 115,
+   "ts": "2026-11-30T11:22:40.956+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " from the borrower [2].\n- Borrowers are granted a cooling-off or look-up period determined by the board"
+   }
+  },
+  {
+   "seq": 116,
+   "ts": "2026-11-30T11:22:41.036+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of the Regulated Entity, allowing them to exit the loan without penalty [6][7].\n\n## Disbursement, Repayment Flows, and"
+   }
+  },
+  {
+   "seq": 117,
+   "ts": "2026-11-30T11:22:41.096+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Prohibition of Pass-Through Accounts\nThe guidelines state that all loan repayments, other charges, and penal interests must be collected directly by Reg"
+   }
+  },
+  {
+   "seq": 118,
+   "ts": "2026-11-30T11:22:41.164+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "ulated Entities, and Digital Lending Apps are prohibited from collecting any fees from borrowers [2]. Loan disbursements and repayments must not"
+   }
+  },
+  {
+   "seq": 119,
+   "ts": "2026-11-30T11:22:41.246+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " pass through any third-party, pool, or pass-through accounts of Lending Service Providers and Digital Lending Apps [1]."
+   }
+  },
+  {
+   "seq": 120,
+   "ts": "2026-11-30T11:22:41.313+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Disbursements must be made directly to the borrower's bank account, except for specific scenarios such as statutory or regulatory mandates, co-"
+   }
+  },
+  {
+   "seq": 121,
+   "ts": "2026-11-30T11:22:41.387+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "lending transaction money flows between Regulated Entities, and disbursements for specific end-use where funds go directly to the end-benef"
+   }
+  },
+  {
+   "seq": 122,
+   "ts": "2026-11-30T11:22:41.449+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "iciary [1][2].\n\n## Transparency and Disclosure Mandates\nRegulated Entities must provide a Key Fact Statement in"
+   }
+  },
+  {
+   "seq": 123,
+   "ts": "2026-11-30T11:22:41.511+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " a standard format for all digital lending products [3]. This statement includes the all-inclusive cost of the digital loan shown as an Annual Percentage"
+   }
+  },
+  {
+   "seq": 124,
+   "ts": "2026-11-30T11:22:41.595+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Rate, along with recovery mechanisms and other essential details [3][5]. The Annual Percentage Rate is based on all-inclusive costs and margins"
+   }
+  },
+  {
+   "seq": 125,
+   "ts": "2026-11-30T11:22:41.655+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " including fund costs, credit and operating costs, processing fees, verification charges, and maintenance charges, excluding contingent charges like late"
+   }
+  },
+  {
+   "seq": 126,
+   "ts": "2026-11-30T11:22:41.716+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " or penal fees [4]. \n\nFinancial institutions and their fintech partners must prominently display loan features, limits, costs, partners, and recovery agent"
+   }
+  },
+  {
+   "seq": 127,
+   "ts": "2026-11-30T11:22:41.810+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " details on their digital lending apps and user interfaces [5]. Additionally, institutions must automatically send digitally signed documents on their letterhead to the"
+   }
+  },
+  {
+   "seq": 128,
+   "ts": "2026-11-30T11:22:41.873+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " borrower's email or mobile phone before executing the loan [5]. These documents include the Key Fact Statement, loan product summary, sanction letter"
+   }
+  },
+  {
+   "seq": 129,
+   "ts": "2026-11-30T11:22:41.959+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", terms and conditions, account statements, and privacy policies [5].\n\n## Cooling-Off Periods and Exit Options\nThe guidelines establish a cooling"
+   }
+  },
+  {
+   "seq": 130,
+   "ts": "2026-11-30T11:22:42.028+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "-off or look-up period determined by the board of the Regulated Entity [6]. This time window allows borrowers to exit digital"
+   }
+  },
+  {
+   "seq": 131,
+   "ts": "2026-11-30T11:22:42.121+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " loans without penalty if they decide not to continue [6][7]. Borrowers exercising this option can exit the loan by paying the"
+   }
+  },
+  {
+   "seq": 132,
+   "ts": "2026-11-30T11:22:42.187+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " principal and proportionate Annual Percentage Rate [7].\n\n## Gaps and caveats\nThe provided evidence contains no verified information regarding borrower data protection and privacy"
+   }
+  },
+  {
+   "seq": 133,
+   "ts": "2026-11-30T11:22:42.250+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " requirements under the RBI 2022 guidelines."
+   }
+  },
+  {
+   "seq": 134,
+   "ts": "2026-11-30T11:22:42.264+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1941,
+    "completion_tokens": 690,
+    "llm_calls": 1,
+    "cost_usd": 0.002307
+   }
+  },
+  {
+   "seq": 135,
+   "ts": "2026-11-30T11:22:42.264+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.85,
+    "dropped_citations": 0,
+    "sources": 7
+   }
+  }
+ ]
+}

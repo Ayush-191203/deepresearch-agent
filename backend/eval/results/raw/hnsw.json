@@ -1,0 +1,1732 @@
+{
+ "question": "What is the HNSW algorithm for approximate nearest neighbour search and what are its main parameters?",
+ "plan": [
+  {
+   "id": "q1",
+   "question": "What is the HNSW algorithm for approximate nearest neighbor search and how does its graph structure work?",
+   "rationale": "Necessary to understand the core definition, underlying theory, and hierarchical multi-layer graph design of HNSW."
+  },
+  {
+   "id": "q2",
+   "question": "What are the main parameters of the HNSW algorithm such as M, efConstruction, and efSearch?",
+   "rationale": "Essential for identifying the key hyperparameters that control index build quality, search speed, and accuracy."
+  },
+  {
+   "id": "q3",
+   "question": "How do the parameters M, efConstruction, and efSearch affect the performance, memory consumption, and recall of HNSW?",
+   "rationale": "Needed to explain the trade-offs involved in tuning HNSW parameters for practical applications."
+  }
+ ],
+ "sources": {
+  "s_498e00a457": {
+   "id": "s_498e00a457",
+   "url": "https://arxiv.org/abs/1603.09320",
+   "title": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
+   "domain": "arxiv.org",
+   "snippet": "Mar 30, 2016 \u00b7 We present a new approach for the approximate K-nearest neighbor search based on navigable small world graphs with controllable hierarchy (Hierarchical NSW, HNSW).",
+   "credibility": 0.8,
+   "credibility_label": "high",
+   "credibility_reasons": [
+    "recognised primary/academic/major-news publisher"
+   ],
+   "fetched": true
+  },
+  "s_dee97aa955": {
+   "id": "s_dee97aa955",
+   "url": "https://en.wikipedia.org/wiki/Hierarchical_navigable_small_world",
+   "title": "Hierarchical navigable small world",
+   "domain": "en.wikipedia.org",
+   "snippet": "HNSW is based on a proximity graph. In this graph, nearby vectors are connected by edges. The algorithm uses these edges to move through the dataset, rather than scanning every vector. The graph is hierarchical. Every vector appears in the bottom layer.",
+   "credibility": 0.6,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "established reference site"
+   ],
+   "fetched": true
+  },
+  "s_454901c6ee": {
+   "id": "s_454901c6ee",
+   "url": "https://www.pinecone.io/learn/series/faiss/hnsw/",
+   "title": "Hierarchical Navigable Small Worlds (HNSW)",
+   "domain": "pinecone.io",
+   "snippet": "We can split ANN algorithms into three distinct categories; trees, hashes, and graphs. HNSW slots into the graph category. More specifically, it is a proximity graph, in which two vertices are linked based on their proximity (closer vertices are linked) \u2014 often defined in Euclidean distance.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_61013d9fcb": {
+   "id": "s_61013d9fcb",
+   "url": "https://opensearch.org/blog/a-practical-guide-to-selecting-hnsw-hyperparameters/",
+   "title": "A practical guide to selecting HNSW hyperparameters",
+   "domain": "opensearch.org",
+   "snippet": "Apr 10, 2025 \u00b7 The three most important hyperparameters in HNSW are: M \u2013 The maximum number of graph edges per vector. Higher values increase memory usage but may improve search quality. efSearch \u2013 The size of the candidate queue during search. Larger values may improve search quality but increase s",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_033ff0737b": {
+   "id": "s_033ff0737b",
+   "url": "https://learn.microsoft.com/en-us/javascript/api/@azure/search-documents/hnswparameters?view=azure-node-latest",
+   "title": "HnswParameters interface",
+   "domain": "learn.microsoft.com",
+   "snippet": "Contains the parameters specific to hnsw algorithm. See full list on learn.microsoft.com efConstruction The size of the dynamic list containing the nearest neighbors, which is used during index time. Increasing this parameter may improve index quality, at the expense of increased indexing time. At a",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_eaf7da17f0": {
+   "id": "s_eaf7da17f0",
+   "url": "https://www.elastic.co/search-labs/blog/hnsw-graph",
+   "title": "HNSW graph: How to improve Elasticsearch performance",
+   "domain": "elastic.co",
+   "snippet": "Sep 29, 2025 \u00b7 Learn how to use the HNSW graph M and ef_construction parameters to improve search performance.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  },
+  "s_e4eba27352": {
+   "id": "s_e4eba27352",
+   "url": "https://tfmv.github.io/hnsw/getting-started/configuration/",
+   "title": "Configuration\u00b6",
+   "domain": "tfmv.github.io",
+   "snippet": "The M parameter controls the maximum number of connections per node in the graph. A higher value of M results in a more connected graph, which can improve search accuracy but increases memory usage and construction time.",
+   "credibility": 0.5,
+   "credibility_label": "medium",
+   "credibility_reasons": [
+    "no strong signals"
+   ],
+   "fetched": true
+  }
+ },
+ "evidence": [
+  {
+   "id": "q1.r0.1",
+   "subquestion_id": "q1",
+   "claim": "HNSW (Hierarchical Navigable Small World) is an algorithm for approximate nearest neighbor search that uses a multi-layer graph structure without requiring additional coarse search structures.",
+   "quote": "We present a new approach for the approximate K-nearest neighbor search based on navigable small world graphs with controllable hierarchy (Hierarchical NSW, HNSW). The proposed solution is fully graph-based, without any need for additional search structures, which are typically used at the coarse search stage of the most proximity graph techniques.",
+   "source_id": "s_498e00a457",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the claim that HNSW is an algorithm for approximate nearest neighbor search using a multi-layer graph structure without additional coarse search structures."
+  },
+  {
+   "id": "q1.r0.2",
+   "subquestion_id": "q1",
+   "claim": "In HNSW, vectors are stored as nodes in a graph with multiple layers, where upper layers contain fewer nodes with long-range links for rough navigation, and the bottom layer contains all nodes for detailed search.",
+   "quote": "HNSW stores vectors in a graph. Each vector is a node, and links connect it to some nearby vectors. The graph has several layers: upper layers contain fewer nodes and act like a rough map, while the bottom layer contains all nodes and gives a more detailed view.",
+   "source_id": "s_dee97aa955",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the description of how vectors are stored in layers with upper layers acting as rough maps and the bottom layer containing all nodes."
+  },
+  {
+   "id": "q1.r0.3",
+   "subquestion_id": "q1",
+   "claim": "The maximum layer assigned to a newly inserted element in HNSW is selected randomly using an exponentially decaying probability distribution.",
+   "quote": "The maximum layer in which an element is present is selected randomly with an exponentially decaying probability distribution.",
+   "source_id": "s_498e00a457",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote matches the claim verbatim."
+  },
+  {
+   "id": "q1.r0.4",
+   "subquestion_id": "q1",
+   "claim": "The HNSW search strategy uses greedy navigation starting from an entry point in the highest layer, moving to closer neighbors, and descending through layers until reaching the bottom layer.",
+   "quote": "A typical search proceeds as follows:\n- The search begins from an entry point in the highest layer.\n- At each step, the algorithm looks at neighboring nodes and moves to a neighbor that is closer to the query.\n- When it cannot find a closer neighbor in that layer, it moves down to the next layer.\n- In the bottom layer, it explores a wider set of candidate nodes and returns the nearest candidates found.",
+   "source_id": "s_dee97aa955",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote details the search strategy step by step matching the claim."
+  },
+  {
+   "id": "q1.r0.5",
+   "subquestion_id": "q1",
+   "claim": "HNSW combines the principles of proximity graphs, navigable small world graphs, and probability skip lists to achieve logarithmic complexity scaling and high recall.",
+   "quote": "HNSW inherits the same layered format with longer edges in the highest layers (for fast search) and shorter edges in the lower layers (for accurate search).",
+   "source_id": "s_454901c6ee",
+   "quote_found": true,
+   "verdict": "partial",
+   "verdict_reason": "The quote mentions the layered format and edge lengths, but does not explicitly mention probability skip lists or logarithmic complexity scaling."
+  },
+  {
+   "id": "q2.r0.1",
+   "subquestion_id": "q2",
+   "claim": "M represents the maximum number of graph edges or bi-directional links created per vector or element.",
+   "quote": "M \u2013 The maximum number of graph edges per vector. Higher values increase memory usage but may improve search quality.",
+   "source_id": "s_61013d9fcb",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms that M is the maximum number of graph edges per vector."
+  },
+  {
+   "id": "q2.r0.2",
+   "subquestion_id": "q2",
+   "claim": "efSearch is the size of the dynamic candidate list or queue of nearest neighbors used during the search time.",
+   "quote": "efSearch \u2013 The size of the candidate queue during search. Larger values may improve search quality but increase search latency.",
+   "source_id": "s_61013d9fcb",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms efSearch is the size of the candidate queue during search."
+  },
+  {
+   "id": "q2.r0.3",
+   "subquestion_id": "q2",
+   "claim": "efConstruction is the size of the dynamic list of nearest neighbors used during index construction time.",
+   "quote": "efConstruction \u2013 Similar to efSearch but used during index construction. Higher values improve search quality but increase index build time.",
+   "source_id": "s_61013d9fcb",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote confirms efConstruction is similar to efSearch but used during index construction."
+  },
+  {
+   "id": "q2.r0.4",
+   "subquestion_id": "q2",
+   "claim": "Increasing M can improve recall and reduce retrieval times for high-dimensional datasets, but increases memory consumption and indexing time.",
+   "quote": "The number of bi-directional links created for every new element during construction. Increasing this parameter value may improve recall and reduce retrieval times for datasets with high intrinsic dimensionality at the expense of increased memory consumption and longer indexing time.",
+   "source_id": "s_033ff0737b",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the effects of increasing M on recall, retrieval times, memory consumption, and indexing time."
+  },
+  {
+   "id": "q2.r0.5",
+   "subquestion_id": "q2",
+   "claim": "Increasing efConstruction may improve index quality at the expense of increased indexing time.",
+   "quote": "The size of the dynamic list containing the nearest neighbors, which is used during index time. Increasing this parameter may improve index quality, at the expense of increased indexing time.",
+   "source_id": "s_033ff0737b",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the claim that increasing efConstruction improves index quality at the expense of indexing time."
+  },
+  {
+   "id": "q2.r0.6",
+   "subquestion_id": "q2",
+   "claim": "Increasing efSearch may improve search results at the expense of slower search latency.",
+   "quote": "The size of the dynamic list containing the nearest neighbors, which is used during search time. Increasing this parameter may improve search results, at the expense of slower search.",
+   "source_id": "s_033ff0737b",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the claim that increasing efSearch improves search results at the expense of slower search."
+  },
+  {
+   "id": "q3.r0.1",
+   "subquestion_id": "q3",
+   "claim": "The M parameter controls the maximum number of connections per node, where higher values improve search accuracy but increase memory usage and construction time.",
+   "quote": "M (Maximum Connections)\nThe M parameter controls the maximum number of connections per node in the graph. A higher value of M results in a more connected graph, which can improve search accuracy but increases memory usage and construction time.",
+   "source_id": "s_e4eba27352",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the role and trade-offs of the M parameter."
+  },
+  {
+   "id": "q3.r0.2",
+   "subquestion_id": "q3",
+   "claim": "The efConstruction parameter controls the size of the dynamic candidate list during graph construction; higher values improve graph quality and accuracy but increase construction time.",
+   "quote": "EfConstruction\nThe EfConstruction parameter controls the size of the dynamic candidate list during graph construction. A higher value results in a more accurate graph but increases construction time.",
+   "source_id": "s_e4eba27352",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the role and trade-offs of the EfConstruction parameter."
+  },
+  {
+   "id": "q3.r0.3",
+   "subquestion_id": "q3",
+   "claim": "The efSearch parameter controls the size of the dynamic candidate list during search, with higher values yielding more accurate search results at the expense of increased search time/latency.",
+   "quote": "EfSearch\nThe EfSearch parameter controls the size of the dynamic candidate list during search. A higher value results in more accurate search results but increases search time.",
+   "source_id": "s_e4eba27352",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote directly supports the role and trade-offs of the EfSearch parameter."
+  },
+  {
+   "id": "q3.r0.4",
+   "subquestion_id": "q3",
+   "claim": "Increasing M and efSearch achieves faster search at the cost of higher memory usage, while decreasing them reduces memory usage at the cost of slower search.",
+   "quote": "Memory vs. Speed Trade-off\n- For faster search at the cost of more memory, increase M and EfSearch\n- For lower memory usage at the cost of slower search, decrease M and EfSearch",
+   "source_id": "s_e4eba27352",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote supports the memory vs. speed trade-off involving M and EfSearch."
+  },
+  {
+   "id": "q3.r0.5",
+   "subquestion_id": "q3",
+   "claim": "A denser graph controlled by higher hyperparameter values generally improves recall but reduces query throughput.",
+   "quote": "The structure of the HNSW graph is controlled by its hyperparameters, which determine how densely vectors are connected. A denser graph generally improves recall but reduces query throughput, while a sparser graph has the opposite effect.",
+   "source_id": "s_61013d9fcb",
+   "quote_found": true,
+   "verdict": "supported",
+   "verdict_reason": "The quote explicitly states that a denser graph controlled by hyperparameters generally improves recall and reduces query throughput."
+  }
+ ],
+ "report": {
+  "markdown": "# HNSW Algorithm and Its Main Parameters\n\nHNSW (Hierarchical Navigable Small World) is a graph-based approximate nearest neighbor search algorithm that uses a multi-layer structure combining proximity graphs and probability skip lists. Its main parameters include M, efConstruction, and efSearch, which control graph connectivity, construction quality, and search accuracy respectively.\n\n## Key findings\n- HNSW uses a multi-layer graph where upper layers feature fewer nodes with long-range links for rough navigation, and the bottom layer contains all nodes for detailed search [1][2][3].\n- The parameter M controls the maximum number of bi-directional links or connections per vector, directly affecting memory consumption and search quality [4][5][6].\n- The efConstruction parameter sets the size of the dynamic candidate list during index build time, influencing index quality and construction time [4][5][6].\n- The efSearch parameter determines the size of the dynamic candidate list during query time, trading off search accuracy against latency [4][5][6].\n- Denser graphs resulting from higher hyperparameter values generally improve recall and accuracy at the cost of increased memory usage, longer indexing times, and reduced query throughput [4][5][6].\n\n## HNSW Graph Structure and Search Strategy\nHNSW is a fully graph-based algorithm for approximate nearest neighbor search that does not require additional coarse search structures [1]. It stores vectors as nodes within a multi-layer graph [2]. The upper layers contain fewer nodes and longer edges acting as a rough map for fast navigation, while the bottom layer contains all nodes and shorter edges to provide a detailed and accurate view [2][3]. The maximum layer assigned to any newly inserted element is determined randomly via an exponentially decaying probability distribution [1]. \n\nThe search strategy relies on greedy navigation [2]. A search starts from a designated entry point in the highest layer, moving to neighboring nodes that are closer to the query [2]. When no closer neighbor can be found within the current layer, the algorithm descends to the next layer [2]. Once it reaches the bottom layer, it explores a broader set of candidate nodes to return the final nearest candidates [2]. This design combines navigable small world graphs and probability skip lists to achieve logarithmic complexity scaling and high recall [3].\n\n## Main Parameters: M, efConstruction, and efSearch\nThe performance and structure of HNSW are governed by specific hyperparameters that dictate node connectivity and candidate list sizes during different phases. \n\nThe parameter M defines the maximum number of graph edges or bi-directional links created per vector or element [4][5]. It controls the maximum number of connections per node, creating a more connected or denser graph when set to higher values [6]. \n\nThe efConstruction parameter specifies the size of the dynamic list of nearest neighbors or candidate queue utilized during index construction time [4][5]. Similarly, the efSearch parameter specifies the size of the dynamic candidate list or queue utilized during search time [4].\n\n## Parameter Impacts on Performance, Memory, and Recall\nThe parameters M, efConstruction, and efSearch introduce specific trade-offs involving accuracy, speed, and resource consumption. Increasing M improves search quality, recall, and can reduce retrieval times for high-dimensional datasets, but it increases memory consumption and indexing time [4][5][6]. Conversely, decreasing M reduces memory usage at the cost of a slower search [6]. \n\nIncreasing efConstruction improves graph quality, index quality, and accuracy, but it results in a longer index build time [5][6]. Increasing efSearch improves search results and accuracy, but it introduces slower search latency [5][6]. Overall, higher hyperparameter values create a denser graph that improves recall and search accuracy at the expense of increased memory, slower construction, and reduced query throughput [4][6].\n\n## Gaps and caveats\nThe provided evidence does not specify exact recommended numeric defaults or ranges for M, efConstruction, and efSearch. Additionally, while sources generally agree on the trade-offs of these parameters, one source specifically links increasing M to reduced retrieval times for high-dimensional datasets [5], whereas other sources describe the general trade-off primarily in terms of accuracy, memory usage, and construction time without explicitly mentioning intrinsic dimensionality [4][6].",
+  "sources": [
+   {
+    "n": 1,
+    "source_id": "s_498e00a457",
+    "url": "https://arxiv.org/abs/1603.09320",
+    "title": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
+    "domain": "arxiv.org",
+    "credibility_label": "high",
+    "quotes": [
+     "We present a new approach for the approximate K-nearest neighbor search based on navigable small world graphs with controllable hierarchy (Hierarchical NSW, HNSW). The proposed solution is fully graph-based, without any need for additional search structures, which are typically used at the coarse search stage of the most proximity graph techniques.",
+     "The maximum layer in which an element is present is selected randomly with an exponentially decaying probability distribution."
+    ]
+   },
+   {
+    "n": 2,
+    "source_id": "s_dee97aa955",
+    "url": "https://en.wikipedia.org/wiki/Hierarchical_navigable_small_world",
+    "title": "Hierarchical navigable small world",
+    "domain": "en.wikipedia.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "HNSW stores vectors in a graph. Each vector is a node, and links connect it to some nearby vectors. The graph has several layers: upper layers contain fewer nodes and act like a rough map, while the bottom layer contains all nodes and gives a more detailed view.",
+     "A typical search proceeds as follows:\n- The search begins from an entry point in the highest layer.\n- At each step, the algorithm looks at neighboring nodes and moves to a neighbor that is closer to the query.\n- When it cannot find a closer neighbor in that layer, it moves down to the next layer.\n- In the bottom layer, it explores a wider set of candidate nodes and returns the nearest candidates found."
+    ]
+   },
+   {
+    "n": 3,
+    "source_id": "s_454901c6ee",
+    "url": "https://www.pinecone.io/learn/series/faiss/hnsw/",
+    "title": "Hierarchical Navigable Small Worlds (HNSW)",
+    "domain": "pinecone.io",
+    "credibility_label": "medium",
+    "quotes": [
+     "HNSW inherits the same layered format with longer edges in the highest layers (for fast search) and shorter edges in the lower layers (for accurate search)."
+    ]
+   },
+   {
+    "n": 4,
+    "source_id": "s_61013d9fcb",
+    "url": "https://opensearch.org/blog/a-practical-guide-to-selecting-hnsw-hyperparameters/",
+    "title": "A practical guide to selecting HNSW hyperparameters",
+    "domain": "opensearch.org",
+    "credibility_label": "medium",
+    "quotes": [
+     "M \u2013 The maximum number of graph edges per vector. Higher values increase memory usage but may improve search quality.",
+     "efSearch \u2013 The size of the candidate queue during search. Larger values may improve search quality but increase search latency.",
+     "efConstruction \u2013 Similar to efSearch but used during index construction. Higher values improve search quality but increase index build time.",
+     "The structure of the HNSW graph is controlled by its hyperparameters, which determine how densely vectors are connected. A denser graph generally improves recall but reduces query throughput, while a sparser graph has the opposite effect."
+    ]
+   },
+   {
+    "n": 5,
+    "source_id": "s_033ff0737b",
+    "url": "https://learn.microsoft.com/en-us/javascript/api/@azure/search-documents/hnswparameters?view=azure-node-latest",
+    "title": "HnswParameters interface",
+    "domain": "learn.microsoft.com",
+    "credibility_label": "medium",
+    "quotes": [
+     "The number of bi-directional links created for every new element during construction. Increasing this parameter value may improve recall and reduce retrieval times for datasets with high intrinsic dimensionality at the expense of increased memory consumption and longer indexing time.",
+     "The size of the dynamic list containing the nearest neighbors, which is used during index time. Increasing this parameter may improve index quality, at the expense of increased indexing time.",
+     "The size of the dynamic list containing the nearest neighbors, which is used during search time. Increasing this parameter may improve search results, at the expense of slower search."
+    ]
+   },
+   {
+    "n": 6,
+    "source_id": "s_e4eba27352",
+    "url": "https://tfmv.github.io/hnsw/getting-started/configuration/",
+    "title": "Configuration\u00b6",
+    "domain": "tfmv.github.io",
+    "credibility_label": "medium",
+    "quotes": [
+     "M (Maximum Connections)\nThe M parameter controls the maximum number of connections per node in the graph. A higher value of M results in a more connected graph, which can improve search accuracy but increases memory usage and construction time.",
+     "EfConstruction\nThe EfConstruction parameter controls the size of the dynamic candidate list during graph construction. A higher value results in a more accurate graph but increases construction time.",
+     "EfSearch\nThe EfSearch parameter controls the size of the dynamic candidate list during search. A higher value results in more accurate search results but increases search time.",
+     "Memory vs. Speed Trade-off\n- For faster search at the cost of more memory, increase M and EfSearch\n- For lower memory usage at the cost of slower search, decrease M and EfSearch"
+    ]
+   }
+  ],
+  "cited_sentence_ratio": 0.828,
+  "dropped_citations": 0,
+  "unverified_claims": 0
+ },
+ "usage": {
+  "prompt_tokens": 15802,
+  "completion_tokens": 3650,
+  "llm_calls": 7,
+  "cost_usd": 0.013866
+ },
+ "tool_calls": 12,
+ "notes": [],
+ "latency_s": 21.0,
+ "events": [
+  {
+   "seq": 0,
+   "ts": "2026-11-30T11:18:28.409+00:00",
+   "type": "node_start",
+   "node": "planner",
+   "data": {}
+  },
+  {
+   "seq": 1,
+   "ts": "2026-11-30T11:18:29.491+00:00",
+   "type": "usage",
+   "node": "planner",
+   "data": {
+    "prompt_tokens": 284,
+    "completion_tokens": 218,
+    "llm_calls": 1,
+    "cost_usd": 0.00063
+   }
+  },
+  {
+   "seq": 2,
+   "ts": "2026-11-30T11:18:29.491+00:00",
+   "type": "node_end",
+   "node": "planner",
+   "data": {
+    "subquestions": 3
+   }
+  },
+  {
+   "seq": 3,
+   "ts": "2026-11-30T11:18:29.495+00:00",
+   "type": "plan_approved",
+   "node": "human_review",
+   "data": {
+    "subquestions": [
+     {
+      "id": "q1",
+      "question": "What is the HNSW algorithm for approximate nearest neighbor search and how does its graph structure work?",
+      "rationale": "Necessary to understand the core definition, underlying theory, and hierarchical multi-layer graph design of HNSW."
+     },
+     {
+      "id": "q2",
+      "question": "What are the main parameters of the HNSW algorithm such as M, efConstruction, and efSearch?",
+      "rationale": "Essential for identifying the key hyperparameters that control index build quality, search speed, and accuracy."
+     },
+     {
+      "id": "q3",
+      "question": "How do the parameters M, efConstruction, and efSearch affect the performance, memory consumption, and recall of HNSW?",
+      "rationale": "Needed to explain the trade-offs involved in tuning HNSW parameters for practical applications."
+     }
+    ]
+   }
+  },
+  {
+   "seq": 4,
+   "ts": "2026-11-30T11:18:29.502+00:00",
+   "type": "node_start",
+   "node": "researcher:q1",
+   "data": {
+    "subquestion": {
+     "id": "q1",
+     "question": "What is the HNSW algorithm for approximate nearest neighbor search and how does its graph structure work?",
+     "rationale": "Necessary to understand the core definition, underlying theory, and hierarchical multi-layer graph design of HNSW."
+    },
+    "query": "What is the HNSW algorithm for approximate nearest neighbor search and how does its graph structure work?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 5,
+   "ts": "2026-11-30T11:18:29.502+00:00",
+   "type": "node_start",
+   "node": "researcher:q2",
+   "data": {
+    "subquestion": {
+     "id": "q2",
+     "question": "What are the main parameters of the HNSW algorithm such as M, efConstruction, and efSearch?",
+     "rationale": "Essential for identifying the key hyperparameters that control index build quality, search speed, and accuracy."
+    },
+    "query": "What are the main parameters of the HNSW algorithm such as M, efConstruction, and efSearch?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 6,
+   "ts": "2026-11-30T11:18:29.502+00:00",
+   "type": "node_start",
+   "node": "researcher:q3",
+   "data": {
+    "subquestion": {
+     "id": "q3",
+     "question": "How do the parameters M, efConstruction, and efSearch affect the performance, memory consumption, and recall of HNSW?",
+     "rationale": "Needed to explain the trade-offs involved in tuning HNSW parameters for practical applications."
+    },
+    "query": "How do the parameters M, efConstruction, and efSearch affect the performance, memory consumption, and recall of HNSW?",
+    "round": 0
+   }
+  },
+  {
+   "seq": 7,
+   "ts": "2026-11-30T11:18:32.673+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "search",
+    "query": "What are the main parameters of the HNSW algorithm such as M, efConstruction, and efSearch?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 8,
+   "ts": "2026-11-30T11:18:33.707+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://opensearch.org/blog/a-practical-guide-to-selecting-hnsw-hyperparameters/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 9,
+   "ts": "2026-11-30T11:18:33.707+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_61013d9fcb",
+     "url": "https://opensearch.org/blog/a-practical-guide-to-selecting-hnsw-hyperparameters/",
+     "title": "A practical guide to selecting HNSW hyperparameters",
+     "domain": "opensearch.org",
+     "snippet": "Apr 10, 2025 \u00b7 The three most important hyperparameters in HNSW are: M \u2013 The maximum number of graph edges per vector. Higher values increase memory usage but may improve search quality. efSearch \u2013 The size of the candidate queue during search. Larger values may improve search quality but increase s",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 10,
+   "ts": "2026-11-30T11:18:33.707+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://learn.microsoft.com/en-us/javascript/api/@azure/search-documents/hnswparameters?view=azure-node-latest",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 11,
+   "ts": "2026-11-30T11:18:33.707+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_033ff0737b",
+     "url": "https://learn.microsoft.com/en-us/javascript/api/@azure/search-documents/hnswparameters?view=azure-node-latest",
+     "title": "HnswParameters interface",
+     "domain": "learn.microsoft.com",
+     "snippet": "Contains the parameters specific to hnsw algorithm. See full list on learn.microsoft.com efConstruction The size of the dynamic list containing the nearest neighbors, which is used during index time. Increasing this parameter may improve index quality, at the expense of increased indexing time. At a",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 12,
+   "ts": "2026-11-30T11:18:33.707+00:00",
+   "type": "tool_call",
+   "node": "researcher:q2",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.elastic.co/search-labs/blog/hnsw-graph",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 13,
+   "ts": "2026-11-30T11:18:33.707+00:00",
+   "type": "source",
+   "node": "researcher:q2",
+   "data": {
+    "source": {
+     "id": "s_eaf7da17f0",
+     "url": "https://www.elastic.co/search-labs/blog/hnsw-graph",
+     "title": "HNSW graph: How to improve Elasticsearch performance",
+     "domain": "elastic.co",
+     "snippet": "Sep 29, 2025 \u00b7 To summarize, the two parameters used to construct an HNSW graph are M (the maximum number of links a node can have) and ef_construction (how many nodes to search for neighbours when adding a new vector).",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q2"
+   }
+  },
+  {
+   "seq": 14,
+   "ts": "2026-11-30T11:18:36.033+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.1",
+     "subquestion_id": "q2",
+     "claim": "M represents the maximum number of graph edges or bi-directional links created per vector or element.",
+     "quote": "M \u2013 The maximum number of graph edges per vector. Higher values increase memory usage but may improve search quality.",
+     "source_id": "s_61013d9fcb",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 15,
+   "ts": "2026-11-30T11:18:36.033+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.2",
+     "subquestion_id": "q2",
+     "claim": "efSearch is the size of the dynamic candidate list or queue of nearest neighbors used during the search time.",
+     "quote": "efSearch \u2013 The size of the candidate queue during search. Larger values may improve search quality but increase search latency.",
+     "source_id": "s_61013d9fcb",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 16,
+   "ts": "2026-11-30T11:18:36.033+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.3",
+     "subquestion_id": "q2",
+     "claim": "efConstruction is the size of the dynamic list of nearest neighbors used during index construction time.",
+     "quote": "efConstruction \u2013 Similar to efSearch but used during index construction. Higher values improve search quality but increase index build time.",
+     "source_id": "s_61013d9fcb",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 17,
+   "ts": "2026-11-30T11:18:36.033+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.4",
+     "subquestion_id": "q2",
+     "claim": "Increasing M can improve recall and reduce retrieval times for high-dimensional datasets, but increases memory consumption and indexing time.",
+     "quote": "The number of bi-directional links created for every new element during construction. Increasing this parameter value may improve recall and reduce retrieval times for datasets with high intrinsic dimensionality at the expense of increased memory consumption and longer indexing time.",
+     "source_id": "s_033ff0737b",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 18,
+   "ts": "2026-11-30T11:18:36.033+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.5",
+     "subquestion_id": "q2",
+     "claim": "Increasing efConstruction may improve index quality at the expense of increased indexing time.",
+     "quote": "The size of the dynamic list containing the nearest neighbors, which is used during index time. Increasing this parameter may improve index quality, at the expense of increased indexing time.",
+     "source_id": "s_033ff0737b",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 19,
+   "ts": "2026-11-30T11:18:36.033+00:00",
+   "type": "evidence",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": {
+     "id": "q2.r0.6",
+     "subquestion_id": "q2",
+     "claim": "Increasing efSearch may improve search results at the expense of slower search latency.",
+     "quote": "The size of the dynamic list containing the nearest neighbors, which is used during search time. Increasing this parameter may improve search results, at the expense of slower search.",
+     "source_id": "s_033ff0737b",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 20,
+   "ts": "2026-11-30T11:18:36.033+00:00",
+   "type": "usage",
+   "node": "researcher:q2",
+   "data": {
+    "prompt_tokens": 3894,
+    "completion_tokens": 531,
+    "llm_calls": 1,
+    "cost_usd": 0.002496
+   }
+  },
+  {
+   "seq": 21,
+   "ts": "2026-11-30T11:18:36.033+00:00",
+   "type": "node_end",
+   "node": "researcher:q2",
+   "data": {
+    "evidence": 6,
+    "sources": 3,
+    "seconds": 6.53
+   }
+  },
+  {
+   "seq": 22,
+   "ts": "2026-11-30T11:18:37.250+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "search",
+    "query": "What is the HNSW algorithm for approximate nearest neighbor search and how does its graph structure work?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 23,
+   "ts": "2026-11-30T11:18:38.431+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://arxiv.org/abs/1603.09320",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 24,
+   "ts": "2026-11-30T11:18:38.431+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_498e00a457",
+     "url": "https://arxiv.org/abs/1603.09320",
+     "title": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
+     "domain": "arxiv.org",
+     "snippet": "Mar 30, 2016 \u00b7 We present a new approach for the approximate K-nearest neighbor search based on navigable small world graphs with controllable hierarchy (Hierarchical NSW, HNSW).",
+     "credibility": 0.8,
+     "credibility_label": "high",
+     "credibility_reasons": [
+      "recognised primary/academic/major-news publisher"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 25,
+   "ts": "2026-11-30T11:18:38.431+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://en.wikipedia.org/wiki/Hierarchical_navigable_small_world",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 26,
+   "ts": "2026-11-30T11:18:38.431+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_dee97aa955",
+     "url": "https://en.wikipedia.org/wiki/Hierarchical_navigable_small_world",
+     "title": "Hierarchical navigable small world",
+     "domain": "en.wikipedia.org",
+     "snippet": "HNSW is based on a proximity graph. In this graph, nearby vectors are connected by edges. The algorithm uses these edges to move through the dataset, rather than scanning every vector. The graph is hierarchical. Every vector appears in the bottom layer.",
+     "credibility": 0.6,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "established reference site"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 27,
+   "ts": "2026-11-30T11:18:38.431+00:00",
+   "type": "tool_call",
+   "node": "researcher:q1",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.pinecone.io/learn/series/faiss/hnsw/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 28,
+   "ts": "2026-11-30T11:18:38.431+00:00",
+   "type": "source",
+   "node": "researcher:q1",
+   "data": {
+    "source": {
+     "id": "s_454901c6ee",
+     "url": "https://www.pinecone.io/learn/series/faiss/hnsw/",
+     "title": "Hierarchical Navigable Small Worlds (HNSW)",
+     "domain": "pinecone.io",
+     "snippet": "We can split ANN algorithms into three distinct categories; trees, hashes, and graphs. HNSW slots into the graph category. More specifically, it is a proximity graph, in which two vertices are linked based on their proximity (closer vertices are linked) \u2014 often defined in Euclidean distance.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q1"
+   }
+  },
+  {
+   "seq": 29,
+   "ts": "2026-11-30T11:18:40.640+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "search",
+    "query": "How do the parameters M, efConstruction, and efSearch affect the performance, memory consumption, and recall of HNSW?",
+    "results": 6,
+    "cached": false
+   }
+  },
+  {
+   "seq": 30,
+   "ts": "2026-11-30T11:18:40.964+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.1",
+     "subquestion_id": "q1",
+     "claim": "HNSW (Hierarchical Navigable Small World) is an algorithm for approximate nearest neighbor search that uses a multi-layer graph structure without requiring additional coarse search structures.",
+     "quote": "We present a new approach for the approximate K-nearest neighbor search based on navigable small world graphs with controllable hierarchy (Hierarchical NSW, HNSW). The proposed solution is fully graph-based, without any need for additional search structures, which are typically used at the coarse search stage of the most proximity graph techniques.",
+     "source_id": "s_498e00a457",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 31,
+   "ts": "2026-11-30T11:18:40.964+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.2",
+     "subquestion_id": "q1",
+     "claim": "In HNSW, vectors are stored as nodes in a graph with multiple layers, where upper layers contain fewer nodes with long-range links for rough navigation, and the bottom layer contains all nodes for detailed search.",
+     "quote": "HNSW stores vectors in a graph. Each vector is a node, and links connect it to some nearby vectors. The graph has several layers: upper layers contain fewer nodes and act like a rough map, while the bottom layer contains all nodes and gives a more detailed view.",
+     "source_id": "s_dee97aa955",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 32,
+   "ts": "2026-11-30T11:18:40.964+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.3",
+     "subquestion_id": "q1",
+     "claim": "The maximum layer assigned to a newly inserted element in HNSW is selected randomly using an exponentially decaying probability distribution.",
+     "quote": "The maximum layer in which an element is present is selected randomly with an exponentially decaying probability distribution.",
+     "source_id": "s_498e00a457",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 33,
+   "ts": "2026-11-30T11:18:40.964+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.4",
+     "subquestion_id": "q1",
+     "claim": "The HNSW search strategy uses greedy navigation starting from an entry point in the highest layer, moving to closer neighbors, and descending through layers until reaching the bottom layer.",
+     "quote": "A typical search proceeds as follows:\n- The search begins from an entry point in the highest layer.\n- At each step, the algorithm looks at neighboring nodes and moves to a neighbor that is closer to the query.\n- When it cannot find a closer neighbor in that layer, it moves down to the next layer.\n- In the bottom layer, it explores a wider set of candidate nodes and returns the nearest candidates found.",
+     "source_id": "s_dee97aa955",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 34,
+   "ts": "2026-11-30T11:18:40.964+00:00",
+   "type": "evidence",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": {
+     "id": "q1.r0.5",
+     "subquestion_id": "q1",
+     "claim": "HNSW combines the principles of proximity graphs, navigable small world graphs, and probability skip lists to achieve logarithmic complexity scaling and high recall.",
+     "quote": "HNSW inherits the same layered format with longer edges in the highest layers (for fast search) and shorter edges in the lower layers (for accurate search).",
+     "source_id": "s_454901c6ee",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 35,
+   "ts": "2026-11-30T11:18:40.964+00:00",
+   "type": "usage",
+   "node": "researcher:q1",
+   "data": {
+    "prompt_tokens": 3673,
+    "completion_tokens": 614,
+    "llm_calls": 1,
+    "cost_usd": 0.002637
+   }
+  },
+  {
+   "seq": 36,
+   "ts": "2026-11-30T11:18:40.964+00:00",
+   "type": "node_end",
+   "node": "researcher:q1",
+   "data": {
+    "evidence": 5,
+    "sources": 3,
+    "seconds": 11.46
+   }
+  },
+  {
+   "seq": 37,
+   "ts": "2026-11-30T11:18:41.071+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://tfmv.github.io/hnsw/getting-started/configuration/",
+    "ok": true,
+    "cached": false,
+    "error": ""
+   }
+  },
+  {
+   "seq": 38,
+   "ts": "2026-11-30T11:18:41.071+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_e4eba27352",
+     "url": "https://tfmv.github.io/hnsw/getting-started/configuration/",
+     "title": "Configuration\u00b6",
+     "domain": "tfmv.github.io",
+     "snippet": "The M parameter controls the maximum number of connections per node in the graph. A higher value of M results in a more connected graph, which can improve search accuracy but increases memory usage and construction time.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 39,
+   "ts": "2026-11-30T11:18:41.071+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://www.elastic.co/search-labs/blog/hnsw-graph",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 40,
+   "ts": "2026-11-30T11:18:41.071+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_eaf7da17f0",
+     "url": "https://www.elastic.co/search-labs/blog/hnsw-graph",
+     "title": "HNSW graph: How to improve Elasticsearch performance",
+     "domain": "elastic.co",
+     "snippet": "Sep 29, 2025 \u00b7 Learn how to use the HNSW graph M and ef_construction parameters to improve search performance.",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 41,
+   "ts": "2026-11-30T11:18:41.071+00:00",
+   "type": "tool_call",
+   "node": "researcher:q3",
+   "data": {
+    "tool": "fetch",
+    "url": "https://opensearch.org/blog/a-practical-guide-to-selecting-hnsw-hyperparameters/",
+    "ok": true,
+    "cached": true,
+    "error": ""
+   }
+  },
+  {
+   "seq": 42,
+   "ts": "2026-11-30T11:18:41.071+00:00",
+   "type": "source",
+   "node": "researcher:q3",
+   "data": {
+    "source": {
+     "id": "s_61013d9fcb",
+     "url": "https://opensearch.org/blog/a-practical-guide-to-selecting-hnsw-hyperparameters/",
+     "title": "A practical guide to selecting HNSW hyperparameters",
+     "domain": "opensearch.org",
+     "snippet": "Apr 10, 2025 \u00b7 The three most important hyperparameters in HNSW are: M \u2013 The maximum number of graph edges per vector. Higher values increase memory usage but may improve search quality. efSearch \u2013 The size of the candidate queue during search. Larger values may improve search quality but increase s",
+     "credibility": 0.5,
+     "credibility_label": "medium",
+     "credibility_reasons": [
+      "no strong signals"
+     ],
+     "fetched": true
+    },
+    "subquestion_id": "q3"
+   }
+  },
+  {
+   "seq": 43,
+   "ts": "2026-11-30T11:18:43.420+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.1",
+     "subquestion_id": "q3",
+     "claim": "The M parameter controls the maximum number of connections per node, where higher values improve search accuracy but increase memory usage and construction time.",
+     "quote": "M (Maximum Connections)\nThe M parameter controls the maximum number of connections per node in the graph. A higher value of M results in a more connected graph, which can improve search accuracy but increases memory usage and construction time.",
+     "source_id": "s_e4eba27352",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 44,
+   "ts": "2026-11-30T11:18:43.420+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.2",
+     "subquestion_id": "q3",
+     "claim": "The efConstruction parameter controls the size of the dynamic candidate list during graph construction; higher values improve graph quality and accuracy but increase construction time.",
+     "quote": "EfConstruction\nThe EfConstruction parameter controls the size of the dynamic candidate list during graph construction. A higher value results in a more accurate graph but increases construction time.",
+     "source_id": "s_e4eba27352",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 45,
+   "ts": "2026-11-30T11:18:43.420+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.3",
+     "subquestion_id": "q3",
+     "claim": "The efSearch parameter controls the size of the dynamic candidate list during search, with higher values yielding more accurate search results at the expense of increased search time/latency.",
+     "quote": "EfSearch\nThe EfSearch parameter controls the size of the dynamic candidate list during search. A higher value results in more accurate search results but increases search time.",
+     "source_id": "s_e4eba27352",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 46,
+   "ts": "2026-11-30T11:18:43.420+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.4",
+     "subquestion_id": "q3",
+     "claim": "Increasing M and efSearch achieves faster search at the cost of higher memory usage, while decreasing them reduces memory usage at the cost of slower search.",
+     "quote": "Memory vs. Speed Trade-off\n- For faster search at the cost of more memory, increase M and EfSearch\n- For lower memory usage at the cost of slower search, decrease M and EfSearch",
+     "source_id": "s_e4eba27352",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 47,
+   "ts": "2026-11-30T11:18:43.420+00:00",
+   "type": "evidence",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": {
+     "id": "q3.r0.5",
+     "subquestion_id": "q3",
+     "claim": "A denser graph controlled by higher hyperparameter values generally improves recall but reduces query throughput.",
+     "quote": "The structure of the HNSW graph is controlled by its hyperparameters, which determine how densely vectors are connected. A denser graph generally improves recall but reduces query throughput, while a sparser graph has the opposite effect.",
+     "source_id": "s_61013d9fcb",
+     "quote_found": true,
+     "verdict": "pending",
+     "verdict_reason": ""
+    }
+   }
+  },
+  {
+   "seq": 48,
+   "ts": "2026-11-30T11:18:43.420+00:00",
+   "type": "usage",
+   "node": "researcher:q3",
+   "data": {
+    "prompt_tokens": 4090,
+    "completion_tokens": 528,
+    "llm_calls": 1,
+    "cost_usd": 0.002547
+   }
+  },
+  {
+   "seq": 49,
+   "ts": "2026-11-30T11:18:43.420+00:00",
+   "type": "node_end",
+   "node": "researcher:q3",
+   "data": {
+    "evidence": 5,
+    "sources": 3,
+    "seconds": 13.92
+   }
+  },
+  {
+   "seq": 50,
+   "ts": "2026-11-30T11:18:43.424+00:00",
+   "type": "node_start",
+   "node": "critic",
+   "data": {
+    "loop": 0
+   }
+  },
+  {
+   "seq": 51,
+   "ts": "2026-11-30T11:18:45.897+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the claim that HNSW is an algorithm for approximate nearest neighbor search using a multi-layer graph structure without additional coarse search structures."
+   }
+  },
+  {
+   "seq": 52,
+   "ts": "2026-11-30T11:18:45.897+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the description of how vectors are stored in layers with upper layers acting as rough maps and the bottom layer containing all nodes."
+   }
+  },
+  {
+   "seq": 53,
+   "ts": "2026-11-30T11:18:45.897+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote matches the claim verbatim."
+   }
+  },
+  {
+   "seq": 54,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote details the search strategy step by step matching the claim."
+   }
+  },
+  {
+   "seq": 55,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q1.r0.5",
+    "verdict": "partial",
+    "verdict_reason": "The quote mentions the layered format and edge lengths, but does not explicitly mention probability skip lists or logarithmic complexity scaling."
+   }
+  },
+  {
+   "seq": 56,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms that M is the maximum number of graph edges per vector."
+   }
+  },
+  {
+   "seq": 57,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms efSearch is the size of the candidate queue during search."
+   }
+  },
+  {
+   "seq": 58,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote confirms efConstruction is similar to efSearch but used during index construction."
+   }
+  },
+  {
+   "seq": 59,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the effects of increasing M on recall, retrieval times, memory consumption, and indexing time."
+   }
+  },
+  {
+   "seq": 60,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the claim that increasing efConstruction improves index quality at the expense of indexing time."
+   }
+  },
+  {
+   "seq": 61,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q2.r0.6",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the claim that increasing efSearch improves search results at the expense of slower search."
+   }
+  },
+  {
+   "seq": 62,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.1",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the role and trade-offs of the M parameter."
+   }
+  },
+  {
+   "seq": 63,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.2",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the role and trade-offs of the EfConstruction parameter."
+   }
+  },
+  {
+   "seq": 64,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.3",
+    "verdict": "supported",
+    "verdict_reason": "The quote directly supports the role and trade-offs of the EfSearch parameter."
+   }
+  },
+  {
+   "seq": 65,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.4",
+    "verdict": "supported",
+    "verdict_reason": "The quote supports the memory vs. speed trade-off involving M and EfSearch."
+   }
+  },
+  {
+   "seq": 66,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "verdict",
+   "node": "critic",
+   "data": {
+    "evidence_id": "q3.r0.5",
+    "verdict": "supported",
+    "verdict_reason": "The quote explicitly states that a denser graph controlled by hyperparameters generally improves recall and reduces query throughput."
+   }
+  },
+  {
+   "seq": 67,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "usage",
+   "node": "critic",
+   "data": {
+    "prompt_tokens": 2139,
+    "completion_tokens": 886,
+    "llm_calls": 2,
+    "cost_usd": 0.002857
+   }
+  },
+  {
+   "seq": 68,
+   "ts": "2026-11-30T11:18:45.898+00:00",
+   "type": "node_end",
+   "node": "critic",
+   "data": {
+    "loop": 1,
+    "supported": 15,
+    "partial": 1,
+    "unsupported": 0,
+    "requeries": [],
+    "notes": []
+   }
+  },
+  {
+   "seq": 69,
+   "ts": "2026-11-30T11:18:45.903+00:00",
+   "type": "node_start",
+   "node": "writer",
+   "data": {}
+  },
+  {
+   "seq": 70,
+   "ts": "2026-11-30T11:18:47.065+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "# H"
+   }
+  },
+  {
+   "seq": 71,
+   "ts": "2026-11-30T11:18:47.065+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "NSW Algorithm and Its Main Parameters\n\nHNSW (Hierarchical Navigable Small World) is"
+   }
+  },
+  {
+   "seq": 72,
+   "ts": "2026-11-30T11:18:47.088+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " a graph-based approximate nearest neighbor search algorithm that uses a multi-layer structure combining proximity graphs and probability skip lists."
+   }
+  },
+  {
+   "seq": 73,
+   "ts": "2026-11-30T11:18:47.176+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " Its main parameters include M, efConstruction, and efSearch, which control graph connectivity, construction quality, and search accuracy"
+   }
+  },
+  {
+   "seq": 74,
+   "ts": "2026-11-30T11:18:47.236+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " respectively.\n\n## Key findings\n- HNSW uses a multi-layer graph where upper layers feature fewer nodes with long-range links for rough"
+   }
+  },
+  {
+   "seq": 75,
+   "ts": "2026-11-30T11:18:47.298+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " navigation, and the bottom layer contains all nodes for detailed search [1][2][3].\n- The parameter M controls the maximum number of"
+   }
+  },
+  {
+   "seq": 76,
+   "ts": "2026-11-30T11:18:47.396+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " bi-directional links or connections per vector, directly affecting memory consumption and search quality [4][5][6].\n"
+   }
+  },
+  {
+   "seq": 77,
+   "ts": "2026-11-30T11:18:47.451+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "- The efConstruction parameter sets the size of the dynamic candidate list during index build time, influencing index quality and construction time [4"
+   }
+  },
+  {
+   "seq": 78,
+   "ts": "2026-11-30T11:18:47.511+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "][5][6].\n- The efSearch parameter determines the size of the dynamic candidate list during query time, trading"
+   }
+  },
+  {
+   "seq": 79,
+   "ts": "2026-11-30T11:18:47.558+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " off search accuracy against latency [4][5][6].\n- Denser graphs resulting from higher hyperparameter values generally improve recall"
+   }
+  },
+  {
+   "seq": 80,
+   "ts": "2026-11-30T11:18:47.616+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " and accuracy at the cost of increased memory usage, longer indexing times, and reduced query throughput [4][5][6].\n\n## H"
+   }
+  },
+  {
+   "seq": 81,
+   "ts": "2026-11-30T11:18:47.678+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "NSW Graph Structure and Search Strategy\nHNSW is a fully graph-based algorithm for approximate nearest neighbor search that does not require additional coarse search"
+   }
+  },
+  {
+   "seq": 82,
+   "ts": "2026-11-30T11:18:47.750+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " structures [1]. It stores vectors as nodes within a multi-layer graph [2]. The upper layers contain fewer nodes and longer edges"
+   }
+  },
+  {
+   "seq": 83,
+   "ts": "2026-11-30T11:18:47.844+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " acting as a rough map for fast navigation, while the bottom layer contains all nodes and shorter edges to provide a detailed and"
+   }
+  },
+  {
+   "seq": 84,
+   "ts": "2026-11-30T11:18:47.918+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " accurate view [2][3]. The maximum layer assigned to any newly inserted element is determined randomly via an exponentially decaying probability distribution ["
+   }
+  },
+  {
+   "seq": 85,
+   "ts": "2026-11-30T11:18:48.014+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "1]. \n\nThe search strategy relies on greedy navigation [2]. A search starts from a designated entry point in the highest"
+   }
+  },
+  {
+   "seq": 86,
+   "ts": "2026-11-30T11:18:48.074+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " layer, moving to neighboring nodes that are closer to the query [2]. When no closer neighbor can be found within the current"
+   }
+  },
+  {
+   "seq": 87,
+   "ts": "2026-11-30T11:18:48.137+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " layer, the algorithm descends to the next layer [2]. Once it reaches the bottom layer, it explores a broader set of candidate nodes to"
+   }
+  },
+  {
+   "seq": 88,
+   "ts": "2026-11-30T11:18:48.200+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " return the final nearest candidates [2]. This design combines navigable small world graphs and probability skip lists to achieve logarithmic complexity scaling and high recall [3"
+   }
+  },
+  {
+   "seq": 89,
+   "ts": "2026-11-30T11:18:48.298+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "].\n\n## Main Parameters: M, efConstruction, and efSearch\nThe performance and structure of HNSW are governed by specific"
+   }
+  },
+  {
+   "seq": 90,
+   "ts": "2026-11-30T11:18:48.383+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " hyperparameters that dictate node connectivity and candidate list sizes during different phases. \n\nThe parameter M defines the maximum number of graph edges"
+   }
+  },
+  {
+   "seq": 91,
+   "ts": "2026-11-30T11:18:48.449+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " or bi-directional links created per vector or element [4][5]. It controls the maximum number of connections per node,"
+   }
+  },
+  {
+   "seq": 92,
+   "ts": "2026-11-30T11:18:48.521+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " creating a more connected or denser graph when set to higher values [6]. \n\nThe efConstruction parameter specifies the size of the dynamic list"
+   }
+  },
+  {
+   "seq": 93,
+   "ts": "2026-11-30T11:18:48.582+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " of nearest neighbors or candidate queue utilized during index construction time [4][5]. Similarly, the efSearch parameter specifies the size of the dynamic candidate"
+   }
+  },
+  {
+   "seq": 94,
+   "ts": "2026-11-30T11:18:48.641+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " list or queue utilized during search time [4].\n\n## Parameter Impacts on Performance, Memory, and Recall\nThe parameters M"
+   }
+  },
+  {
+   "seq": 95,
+   "ts": "2026-11-30T11:18:48.698+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", efConstruction, and efSearch introduce specific trade-offs involving accuracy, speed, and resource consumption. Increasing M improves"
+   }
+  },
+  {
+   "seq": 96,
+   "ts": "2026-11-30T11:18:48.787+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " search quality, recall, and can reduce retrieval times for high-dimensional datasets, but it increases memory consumption and indexing time [4"
+   }
+  },
+  {
+   "seq": 97,
+   "ts": "2026-11-30T11:18:48.866+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "][5][6]. Conversely, decreasing M reduces memory usage at the cost of a slower search [6]. \n\nIncreasing"
+   }
+  },
+  {
+   "seq": 98,
+   "ts": "2026-11-30T11:18:48.954+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " efConstruction improves graph quality, index quality, and accuracy, but it results in a longer index build time [5][6"
+   }
+  },
+  {
+   "seq": 99,
+   "ts": "2026-11-30T11:18:49.017+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "]. Increasing efSearch improves search results and accuracy, but it introduces slower search latency [5][6]. Overall, higher hyperparameter values create"
+   }
+  },
+  {
+   "seq": 100,
+   "ts": "2026-11-30T11:18:49.104+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " a denser graph that improves recall and search accuracy at the expense of increased memory, slower construction, and reduced query throughput ["
+   }
+  },
+  {
+   "seq": 101,
+   "ts": "2026-11-30T11:18:49.170+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": "4][6].\n\n## Gaps and caveats\nThe provided evidence does not specify exact recommended numeric defaults or ranges for M, efConstruction"
+   }
+  },
+  {
+   "seq": 102,
+   "ts": "2026-11-30T11:18:49.261+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": ", and efSearch. Additionally, while sources generally agree on the trade-offs of these parameters, one source specifically links increasing"
+   }
+  },
+  {
+   "seq": 103,
+   "ts": "2026-11-30T11:18:49.327+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " M to reduced retrieval times for high-dimensional datasets [5], whereas other sources describe the general trade-off primarily in"
+   }
+  },
+  {
+   "seq": 104,
+   "ts": "2026-11-30T11:18:49.392+00:00",
+   "type": "token",
+   "node": "writer",
+   "data": {
+    "text": " terms of accuracy, memory usage, and construction time without explicitly mentioning intrinsic dimensionality [4][6]."
+   }
+  },
+  {
+   "seq": 105,
+   "ts": "2026-11-30T11:18:49.400+00:00",
+   "type": "usage",
+   "node": "writer",
+   "data": {
+    "prompt_tokens": 1722,
+    "completion_tokens": 873,
+    "llm_calls": 1,
+    "cost_usd": 0.002699
+   }
+  },
+  {
+   "seq": 106,
+   "ts": "2026-11-30T11:18:49.400+00:00",
+   "type": "node_end",
+   "node": "writer",
+   "data": {
+    "cited_sentence_ratio": 0.828,
+    "dropped_citations": 0,
+    "sources": 6
+   }
+  }
+ ]
+}

@@ -81,9 +81,12 @@ def judge_llm() -> OpenAICompatLLM:
     s = get_settings().model_copy()
     # A different (stronger) model judges than the one that wrote the report; no silent fallback,
     # so every score in a run comes from the same judge.
-    s.llm_model = os.getenv("EVAL_JUDGE_MODEL", "gemini-3-flash-preview")
+    # Default judge: gemini-3.1-flash-lite (fits the free tier's daily quota). For a stronger judge,
+    # e.g. EVAL_JUDGE_MODEL=gemini-3-flash-preview EVAL_JUDGE_PRICE_IN=0.5 EVAL_JUDGE_PRICE_OUT=3 make eval-rescore
+    s.llm_model = os.getenv("EVAL_JUDGE_MODEL", "gemini-3.1-flash-lite")
     s.llm_fallback_model = ""
-    s.llm_price_in, s.llm_price_out = 0.50, 3.00  # Gemini 3 Flash Preview list price (ai.google.dev/pricing)
+    s.llm_price_in = float(os.getenv("EVAL_JUDGE_PRICE_IN", "0.25"))
+    s.llm_price_out = float(os.getenv("EVAL_JUDGE_PRICE_OUT", "1.50"))
     return OpenAICompatLLM(s)
 
 
@@ -219,6 +222,7 @@ async def main() -> None:
     ap.add_argument("--only", default="")
     ap.add_argument("--concurrency", type=int, default=2)
     ap.add_argument("--rescore", action="store_true", help="re-judge saved raw runs without re-running the agent")
+    ap.add_argument("--retry-failed", action="store_true", help="redo only failed rows of latest.json")
     a = ap.parse_args()
     s = get_settings()
     items = json.loads((HERE / "dataset.json").read_text(encoding="utf-8"))["items"]
@@ -226,6 +230,11 @@ async def main() -> None:
         items = [i for i in items if i["id"] in a.only.split(",")]
     if a.limit:
         items = items[: a.limit]
+    kept: dict[str, dict] = {}
+    if a.retry_failed and (OUT / "latest.json").exists():
+        prev = json.loads((OUT / "latest.json").read_text(encoding="utf-8"))["rows"]
+        kept = {r["id"]: r for r in prev if r.get("ok")}
+        items = [i for i in items if i["id"] not in kept]
     judge = judge_llm()
     sem = asyncio.Semaphore(a.concurrency)
     (OUT / "raw").mkdir(parents=True, exist_ok=True)
@@ -249,7 +258,10 @@ async def main() -> None:
                   flush=True)
             return row
 
-    rows = await asyncio.gather(*(one(i) for i in items))
+    fresh = {r["id"]: r for r in await asyncio.gather(*(one(i) for i in items))}
+    order = [i["id"] for i in json.loads((HERE / "dataset.json").read_text(encoding="utf-8"))["items"]]
+    rows = [kept.get(i) or fresh[i] for i in order if i in kept or i in fresh]
+    items = rows
     agg = aggregate(rows, len(items))
     meta = {
         "date": datetime.now(UTC).strftime("%Y-%m-%d"),

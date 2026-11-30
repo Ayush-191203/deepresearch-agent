@@ -18,7 +18,7 @@ services:
       - key: LLM_FALLBACK_MODEL
         value: gemini-3.1-flash-lite
       - key: CORS_ORIGINS
-        value: https://deepresearch-agent.onrender.com
+        value: https://deepresearch-agent-3qiy.onrender.com
       - key: RUNS_PER_IP_PER_HOUR
         value: "5"
       - key: RUNS_PER_DAY_GLOBAL # ~10 LLM calls/run; keeps the public demo inside the free-tier daily quota
@@ -35,7 +35,7 @@ services:
     pullRequestPreviewsEnabled: false
     envVars:
       - key: VITE_API_URL
-        value: https://deepresearch-api.onrender.com
+        value: https://deepresearch-api-tw7o.onrender.com
     routes:
       - type: rewrite
         source: /*

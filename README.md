@@ -10,7 +10,7 @@
 ![SvelteKit](https://img.shields.io/badge/SvelteKit-3-FF3E00?logo=svelte&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-**[Live demo](https://deepresearch-agent.onrender.com)** · [Recorded run (no wait)](https://deepresearch-agent.onrender.com/run/demo) · [Eval results](#evaluation) · [Architecture](#architecture)
+**[Live demo](https://deepresearch-agent-3qiy.onrender.com)** · [Recorded run (no wait)](https://deepresearch-agent-3qiy.onrender.com/run/demo) · [Eval results](#evaluation) · [Architecture](#architecture)
 
 <img src="docs/demo.gif" alt="Demo: approve the plan, watch parallel researchers and the verifier stream live, then click citations in the report" width="860" />
 

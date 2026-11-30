@@ -19,4 +19,4 @@ frontend/build/
 # misc
 .DS_Store
 *.log
-eval/results/raw/
+backend/eval/results/raw/

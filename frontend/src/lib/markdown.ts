@@ -5,6 +5,22 @@ import type { Report } from './types';
 marked.setOptions({ gfm: true, breaks: false });
 
 /**
+ * LLM output may echo text from untrusted web pages (prompt injection). Beyond DOMPurify's
+ * script/handler stripping: no images or media (tracking pixels would leak viewers' IPs), no
+ * forms/iframes/styles, and links may only be http(s) or mailto.
+ */
+const PURIFY = {
+	FORBID_TAGS: ['img', 'picture', 'source', 'video', 'audio', 'iframe', 'form', 'input', 'style', 'svg', 'math'],
+	FORBID_ATTR: ['style', 'srcset'],
+	ALLOWED_URI_REGEXP: /^(?:https?:|mailto:)/i
+};
+
+/** Only http(s) URLs may become clickable links. */
+export function safeHref(url: string | undefined): string {
+	return url && /^https?:\/\//i.test(url) ? url : '#';
+}
+
+/**
  * Render LLM markdown safely and turn [n] markers into interactive citation buttons.
  * Order matters: markdown -> HTML, inject buttons on text only, then sanitise.
  */
@@ -16,12 +32,12 @@ export function renderReport(md: string, valid: Set<number>): string {
 		if (!valid.has(num)) return '';
 		return `<button type="button" class="cite" data-n="${num}" aria-label="Show source ${num}">${num}</button>`;
 	});
-	return DOMPurify.sanitize(withCites, { ADD_ATTR: ['data-n', 'aria-label', 'type'] });
+	return DOMPurify.sanitize(withCites, { ...PURIFY, ADD_ATTR: ['data-n', 'aria-label', 'type'] });
 }
 
 /** Strip a partial trailing citation while streaming, render loosely (no buttons yet). */
 export function renderDraft(md: string): string {
-	return DOMPurify.sanitize(marked.parse(md, { async: false }) as string);
+	return DOMPurify.sanitize(marked.parse(md, { async: false }) as string, PURIFY);
 }
 
 export function reportToMarkdown(question: string, report: Report): string {

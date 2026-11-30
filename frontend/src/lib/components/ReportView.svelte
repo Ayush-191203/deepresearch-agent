@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { download, renderReport, reportToMarkdown, slug } from '#lib/markdown.ts';
+	import { download, renderReport, reportToMarkdown, safeHref, slug } from '#lib/markdown.ts';
 	import type { Report, ReportSource } from '#lib/types.ts';
 	import CredBadge from './CredBadge.svelte';
 	import Icon from './Icon.svelte';
@@ -121,7 +121,7 @@
 									</blockquote>
 								{/each}
 								<a
-									href={s.url}
+									href={safeHref(s.url)}
 									target="_blank"
 									rel="noopener noreferrer"
 									class="inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
@@ -189,7 +189,7 @@
 						<blockquote class="border-l-2 border-accent/60 pl-3 font-mono text-xs leading-relaxed text-fg-2">{q}</blockquote>
 					{/each}
 				</div>
-				<a href={s.url} target="_blank" rel="noopener noreferrer" class="btn-secondary mt-4 w-full">
+				<a href={safeHref(s.url)} target="_blank" rel="noopener noreferrer" class="btn-secondary mt-4 w-full">
 					Open source <Icon name="external" size={14} />
 				</a>
 			</div>

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { RunState } from '#lib/run.svelte.ts';
 	import type { NodeStatus, Verdict } from '#lib/types.ts';
-	import { renderDraft } from '#lib/markdown.ts';
+	import { renderDraft, safeHref } from '#lib/markdown.ts';
 	import CredBadge from './CredBadge.svelte';
 	import Icon from './Icon.svelte';
 	import SourceAvatar from './SourceAvatar.svelte';
@@ -127,7 +127,7 @@
 									<li class="flex items-center gap-2 text-xs">
 										<SourceAvatar domain={src?.domain ?? ''} size={16} />
 										<a
-											href={t.url}
+											href={safeHref(t.url)}
 											target="_blank"
 											rel="noopener noreferrer"
 											class="min-w-0 flex-1 truncate text-fg-2 hover:text-fg hover:underline"

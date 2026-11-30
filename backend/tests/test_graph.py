@@ -97,6 +97,15 @@ def test_api_end_to_end(client):
     assert client.post(f"/api/runs/{rid}/plan", json={"subquestions": plan}).status_code == 409
 
 
+def test_bad_after_param_is_not_a_500(client):
+    r = client.post("/api/runs", json={"question": "What is the NIST AI RMF and when was it released?"})
+    rid = r.json()["id"]
+    with client.stream("GET", f"/api/runs/{rid}/events?after=abc") as s:
+        assert s.status_code == 200
+        break_after_first = next(s.iter_lines())
+        assert break_after_first is not None
+
+
 def test_input_validation(client):
     assert client.post("/api/runs", json={"question": "short"}).status_code == 422
     assert client.post("/api/runs", json={"question": "x" * 600}).status_code == 422

@@ -13,8 +13,21 @@ import re
 from typing import Protocol, TypeVar
 
 # substrings that only occur in adult / piracy domains or titles
-_BLOCK_SUBSTR = ("porn", "xnxx", "xvideos", "xhamster", "redtube", "youporn", "hentai", "bokep",
-                 "onlyfans", "camgirl", "avtub", "123movies", "fmovies")
+_BLOCK_SUBSTR = (
+    "porn",
+    "xnxx",
+    "xvideos",
+    "xhamster",
+    "redtube",
+    "youporn",
+    "hentai",
+    "bokep",
+    "onlyfans",
+    "camgirl",
+    "avtub",
+    "123movies",
+    "fmovies",
+)
 # short words that need word boundaries (avoid blocking "Sussex", "sexual harassment policy")
 _BLOCK_WORDS = ("xxx", "sex", "nsfw", "nude", "milf", "escort", "slot88", "togel")
 _BLOCK_RX = re.compile(
@@ -56,4 +69,10 @@ T = TypeVar("T", bound=_Hit)
 
 
 def filter_hits(query: str, hits: list[T]) -> list[T]:
-    return [h for h in hits if not is_blocked(h.url, h.title) and is_relevant(query, h)]
+    return [
+        h
+        for h in hits
+        if h.url.lower().startswith(("https://", "http://"))
+        and not is_blocked(h.url, h.title)
+        and is_relevant(query, h)
+    ]

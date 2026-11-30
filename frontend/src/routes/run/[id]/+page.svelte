@@ -22,6 +22,8 @@
 	let actionError = $state<string | null>(null);
 	let tab = $state<'report' | 'trace'>('trace');
 	let demoCtl: ReturnType<typeof replay> | null = null;
+	/** current SSE connection; replaced on approval (a stream replayed from storage may have ended) */
+	let disconnect: (() => void) | null = null;
 
 	// (re)load whenever the route id changes
 	$effect(() => {
@@ -59,7 +61,11 @@
 				run = rs;
 				if (detail.status === 'done') tab = 'report';
 				if (detail.status !== 'done' && detail.status !== 'failed') {
-					cleanup = connect(rs, (msg) => (actionError = msg));
+					disconnect = connect(rs, (msg) => (actionError = msg));
+					cleanup = () => {
+						disconnect?.();
+						disconnect = null;
+					};
 				}
 			} catch (e) {
 				if (e instanceof ApiError && e.status === 404) {
@@ -111,6 +117,9 @@
 		approving = true;
 		try {
 			await api.approvePlan(run.id, plan);
+			// resume streaming from the last event we have (no duplicates: the reducer skips seen seqs)
+			disconnect?.();
+			disconnect = connect(run, (msg) => (actionError = msg));
 		} catch (e) {
 			actionError = e instanceof Error ? e.message : 'Could not start research';
 		} finally {

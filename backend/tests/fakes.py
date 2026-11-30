@@ -60,28 +60,36 @@ class FakeLLM:
     async def complete_json(self, system, user, schema, *, fast=False):
         self.calls.append(schema.__name__)
         if schema is Plan:
-            return Plan(subquestions=[
-                SubQuestion(id="q1", question="When was the NIST AI RMF released?", rationale="date"),
-                SubQuestion(id="q2", question="What are the core functions of the NIST AI RMF?",
-                            rationale="structure"),
-            ]), _u()
+            return Plan(
+                subquestions=[
+                    SubQuestion(id="q1", question="When was the NIST AI RMF released?", rationale="date"),
+                    SubQuestion(
+                        id="q2", question="What are the core functions of the NIST AI RMF?", rationale="structure"
+                    ),
+                ]
+            ), _u()
         if schema is Extraction:
             sid = source_id_for(NIST)
             ev = [
                 ExtractedEvidence(
                     claim="NIST released the AI RMF in January 2023.",
                     quote="The AI Risk Management Framework was released by NIST in January 2023.",
-                    source_id=sid),
+                    source_id=sid,
+                ),
                 ExtractedEvidence(
                     claim="The AI RMF has four functions: Govern, Map, Measure, Manage.",
                     quote="The framework is organized around four functions: Govern, Map, Measure, and Manage.",
-                    source_id=sid),
+                    source_id=sid,
+                ),
             ]
             if self.hallucinate:
-                ev.append(ExtractedEvidence(
-                    claim="The RMF is mandatory for all US companies.",
-                    quote="The RMF is mandatory for all companies in the United States.",
-                    source_id=sid))
+                ev.append(
+                    ExtractedEvidence(
+                        claim="The RMF is mandatory for all US companies.",
+                        quote="The RMF is mandatory for all companies in the United States.",
+                        source_id=sid,
+                    )
+                )
             return Extraction(evidence=ev), _u()
         if schema is Verification:
             ids = re.findall(r'evidence_id="([^"]+)"', user)
@@ -93,9 +101,11 @@ class FakeLLM:
 
     async def stream_text(self, system, user, on_token):
         self.calls.append("stream")
-        text = ("# NIST AI RMF\n\nNIST released the AI RMF in January 2023 [1]. "
-                "It defines four functions: Govern, Map, Measure and Manage [1]. "
-                "This sentence cites a made-up source and must lose its marker [9].\n")
+        text = (
+            "# NIST AI RMF\n\nNIST released the AI RMF in January 2023 [1]. "
+            "It defines four functions: Govern, Map, Measure and Manage [1]. "
+            "This sentence cites a made-up source and must lose its marker [9].\n"
+        )
         for i in range(0, len(text), 20):
             await on_token(text[i : i + 20])
         return text, _u()

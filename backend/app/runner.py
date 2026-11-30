@@ -26,6 +26,7 @@ from .store import RunStore
 
 log = structlog.get_logger()
 RUN_TIMEOUT_S = 420
+EVICT_AFTER_S = 300  # keep finished runs in memory briefly for late SSE subscribers
 TERMINAL = {RunStatus.done, RunStatus.failed}
 
 
@@ -103,9 +104,8 @@ class RunManager:
         detail = await self.store.get(run_id)  # e.g. awaiting approval across a restart
         if detail is None:
             return None
-        h = RunHandle(detail=detail)
-        self.handles[run_id] = h
-        return h
+        # another request may have loaded it while we awaited the store: keep the first handle
+        return self.handles.setdefault(run_id, RunHandle(detail=detail))
 
     async def _event(self, h: RunHandle, type_: str, node: str | None, **data: Any) -> None:
         async with h.cond:
@@ -151,8 +151,18 @@ class RunManager:
             if h.detail.status != RunStatus.awaiting_approval:
                 h.detail.status = RunStatus.done
                 h.detail.latency_s = round(h.active_seconds, 2)
-                await self._event(h, "run_status", None, status="done", latency_s=h.detail.latency_s,
-                                  usage=h.detail.usage.model_dump())
+                await self._event(
+                    h,
+                    "run_status",
+                    None,
+                    status="done",
+                    latency_s=h.detail.latency_s,
+                    usage=h.detail.usage.model_dump(),
+                )
+        except asyncio.CancelledError:
+            h.detail.status = RunStatus.failed
+            h.detail.error = "The server restarted during this run."
+            raise
         except Exception as e:
             log.exception("run_failed", run=h.detail.id)
             h.detail.status = RunStatus.failed
@@ -163,6 +173,20 @@ class RunManager:
             await self.store.save(h.detail)
             async with h.cond:
                 h.cond.notify_all()
+            if h.detail.status in TERMINAL:  # free memory; the store serves it from now on
+                asyncio.get_running_loop().call_later(EVICT_AFTER_S, self._evict, h.detail.id)
+
+    async def shutdown(self) -> None:
+        """Cancel in-flight runs so each records its final state before the store closes."""
+        tasks = [h.task for h in self.handles.values() if h.task and not h.task.done()]
+        for t in tasks:
+            t.cancel()
+        await asyncio.gather(*tasks, return_exceptions=True)
+
+    def _evict(self, run_id: str) -> None:
+        h = self.handles.get(run_id)
+        if h and h.detail.status in TERMINAL:
+            del self.handles[run_id]
 
     async def _on_update(self, h: RunHandle, chunk: dict) -> None:
         if "__interrupt__" in chunk:

@@ -17,12 +17,21 @@ JUNK = [
     SearchHit("https://techcrunch.com/2026/11/29/rocket-an-indian-rival", "Rocket, an Indian rival to Lovable", ""),
 ]
 GOOD = [
-    SearchHit("https://redis.io/blog/reciprocal-rank-fusion/", "Reciprocal Rank Fusion: How Hybrid Search Really Works",
-              "RRF combines rankings from multiple retrievers using 1/(k+rank)."),
-    SearchHit("https://medium.com/@x/mathematical-intuition-behind-reciprocal-rank-fusion", "RRF explained in 4 mins",
-              "The formula sums the reciprocal of each document's rank."),
-    SearchHit("https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf", "Reciprocal Rank Fusion vs Condorcet",
-              "Cormack, Clarke, Buettcher. SIGIR 2009."),
+    SearchHit(
+        "https://redis.io/blog/reciprocal-rank-fusion/",
+        "Reciprocal Rank Fusion: How Hybrid Search Really Works",
+        "RRF combines rankings from multiple retrievers using 1/(k+rank).",
+    ),
+    SearchHit(
+        "https://medium.com/@x/mathematical-intuition-behind-reciprocal-rank-fusion",
+        "RRF explained in 4 mins",
+        "The formula sums the reciprocal of each document's rank.",
+    ),
+    SearchHit(
+        "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
+        "Reciprocal Rank Fusion vs Condorcet",
+        "Cormack, Clarke, Buettcher. SIGIR 2009.",
+    ),
 ]
 
 

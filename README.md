@@ -127,14 +127,18 @@ flowchart TD
 - **Human-in-the-loop as a real graph interrupt.** The plan pause is a LangGraph `interrupt()` persisted by the checkpointer, so approval works across requests (and restarts, with Postgres). A race between "checkpoint flushed" and "resume" was caught by tests and fixed by awaiting the paused task under a per-run lock.
 - **Thin LLM adapter instead of LiteLLM.** All target providers speak the OpenAI wire format; a ~150-line adapter (retries, fallback model, JSON-schema validation with one repair turn, streaming, cost tracking) keeps the container at ~120 MB RSS, well inside Render's 512 MB.
 - **Cheap model everywhere, a different model as judge.** Flash-Lite runs every agent step (≈1 cent per run at list price, $0 on the free tier). The eval judge is a *different* model with fallback disabled, so every score in a run comes from the same judge; a stronger judge is one env var away.
-- **3D that never costs a first paint.** The agent network is Three.js, loaded only after the page is interactive (first input or ~5 s), shaders compiled with `compileAsync`, paused off-screen, skipped on software-only GPUs and for `prefers-reduced-motion` (a static SVG of the same network is shown instead). Glass panels avoid `backdrop-filter`, which would re-blur every animation frame.
+- **3D that never costs a first paint.** The agent network is Three.js, loaded only after the visitor's first real input (pointer, touch, key or wheel), shaders compiled with `compileAsync`, paused off-screen, skipped on software-only GPUs and for `prefers-reduced-motion` (a static SVG of the same network is shown instead). Glass panels avoid `backdrop-filter`, which would re-blur every animation frame.
 - **One reducer for live, reload and demo.** The UI is event-sourced: the same `apply(event)` renders a live SSE stream, a reloaded run, and the recorded demo (which pauses at plan approval just like a live run).
 - **Privacy on a public demo.** There is no "list all runs" endpoint; the browser keeps its own history and can only fetch runs by id.
-- **Free-tier trade-off.** SQLite on Render's ephemeral disk means server-side history resets on restart. `DATABASE_URL` / `REDIS_URL` switch to Postgres / Redis without code changes.
+- **Free-tier trade-off.** SQLite on Render's ephemeral disk means server-side run history resets on restart (interrupted runs are marked failed, never left spinning; your browser keeps its own history). `DATABASE_URL` moves LangGraph checkpoints to Postgres and `REDIS_URL` shares the search/fetch cache; the run store itself is SQLite-only today (see future work).
 
 ### Security & cost controls
 
-Per-IP (5/h) and global daily (30/day) run limits · question length cap · max sub-questions, tool calls (30) and tokens (120 k) per run · 7-minute run timeout · retrieved text wrapped in `<untrusted_source>` tags with known injection phrases neutralised (count shown in the UI) · rendered Markdown sanitised with DOMPurify · CORS locked to the UI origin · no secrets in the repo (`.env` is git-ignored).
+**Abuse & cost:** per-IP (5/h, keyed on the proxy-appended address so it can't be spoofed via `X-Forwarded-For`) and global daily (30/day) run limits · ≤4 live streams per IP · question length cap · budgets checked before every research step (≤6 sub-questions, 30 tool calls, 120 k tokens) plus a 7-minute run timeout.
+
+**Untrusted web content:** the fetcher is SSRF-safe (http(s) on ports 80/443 only, every address the host resolves to must be public, redirects re-checked per hop, 1.5 MB / 20 s cap per page) · search hits must be http(s), relevant to the query and not on an adult/piracy blocklist · page text is wrapped in `<untrusted_source>` tags with known injection phrases neutralised (count shown in the UI) · LLM Markdown is sanitised with DOMPurify (no scripts, images, iframes, forms or non-http links) · strict Content-Security-Policy on the site · CORS locked to the UI origin.
+
+**Secrets:** none in the repo — `.env` is git-ignored and keys live only in Render's environment settings.
 
 ## Run locally
 
@@ -166,7 +170,8 @@ backend/
   app/tools/      web.py (search/fetch/cache) · text.py (quote + citation checks) · credibility.py · guards.py
   app/            main.py (API) · runner.py (runs + SSE fan-out) · llm.py (adapter) · store.py · models.py
   eval/           dataset.json · run_eval.py · results/RESULTS.md
-  tests/          offline graph/API/guard tests with fakes
+  tests/          34 offline tests with fakes: graph + HITL resume, API/SSE, citation & quote checks,
+                  injection sanitiser, search filters, SSRF rules, rate-limit spoofing, restart recovery
 frontend/
   src/lib/        run.svelte.ts (event reducer) · components/ (Timeline, PlanEditor, ReportView, ...)
   src/routes/     / (ask) · /run/[id] (plan → trace → report)
@@ -178,7 +183,7 @@ frontend/
 - **Search quality is the ceiling.** Keyless search works from a home connection but is blocked from cloud IPs (on Render it returned nothing — or unrelated, unsafe pages, now filtered by a blocklist + relevance gate), so the deployed demo uses Tavily. The published eval ran locally with DuckDuckGo.
 - **Credibility scoring is heuristic** (domain lists, institutional TLDs, HTTPS) — transparent but shallow. Next: cross-source agreement and publication dates.
 - **The judge is an LLM.** Coverage/faithfulness are LLM-judged against hand-written key points; treat them as indicative, and see the per-question table for what was missed.
-- **Single-process runtime.** Run state and SSE fan-out live in one worker (fine for the free tier). Horizontal scaling would need Postgres checkpoints + Redis pub/sub for events.
+- **Single-process runtime.** Run state and SSE fan-out live in one worker (fine for the free tier). Horizontal scaling would need a Postgres run store + Redis pub/sub for events.
 - Next: PDF ingestion as a source type, per-claim confidence in the report, and Langfuse/OTel export of the existing span events.
 
 ---

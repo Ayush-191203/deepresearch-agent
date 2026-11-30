@@ -18,7 +18,7 @@ jobs:
           version: "0.11.9"
       - run: uv sync --frozen --python 3.12
       - run: uv run ruff check .
-      - run: uv run ruff format --check . || true # formatting is advisory
+      - run: uv run ruff format --check .
       - run: uv run pytest -q # offline: fake LLM + fake web tools, no secrets needed
 
   frontend:

@@ -25,8 +25,11 @@ from .store import RunStore
 settings = get_settings()
 logging.basicConfig(level=settings.log_level, format="%(message)s")
 structlog.configure(
-    processors=[structlog.processors.add_log_level, structlog.processors.TimeStamper(fmt="iso"),
-                structlog.processors.JSONRenderer()],
+    processors=[
+        structlog.processors.add_log_level,
+        structlog.processors.TimeStamper(fmt="iso"),
+        structlog.processors.JSONRenderer(),
+    ],
 )
 log = structlog.get_logger()
 
@@ -49,6 +52,7 @@ async def lifespan(app: FastAPI):
         app.state.runs = RunManager(build_graph(saver), store)
         log.info("startup", model=settings.llm_model, search="tavily" if settings.tavily_api_key else "ddg")
         yield
+        await app.state.runs.shutdown()
     await store.close()
 
 
@@ -67,29 +71,46 @@ class RateLimiter:
         self.by_ip: dict[str, deque[float]] = {}
         self.day: tuple[date, int] = (date.today(), 0)
 
+    def _prune(self, now: float) -> None:
+        """Drop IPs with no runs in the last hour so the map can't grow without bound."""
+        if len(self.by_ip) > 2000:
+            self.by_ip = {ip: q for ip, q in self.by_ip.items() if q and now - q[-1] < 3600}
+
     def check(self, ip: str) -> None:
         now = time.time()
-        q = self.by_ip.setdefault(ip, deque())
+        q = self.by_ip.get(ip, deque())
         while q and now - q[0] > 3600:
             q.popleft()
         if len(q) >= settings.runs_per_ip_per_hour:
-            raise HTTPException(429, f"Rate limit: {settings.runs_per_ip_per_hour} runs/hour per IP. "
-                                     "Try the demo run meanwhile.")
+            raise HTTPException(
+                429, f"Rate limit: {settings.runs_per_ip_per_hour} runs/hour per IP. Try the demo run meanwhile."
+            )
         d, n = self.day
         if d != date.today():
             d, n = date.today(), 0
         if n >= settings.runs_per_day_global:
             raise HTTPException(429, "Daily run budget for this public demo is used up. Try the demo run.")
-        q.append(now)
+        q.append(now)  # only accepted requests are recorded
+        self.by_ip[ip] = q
         self.day = (d, n + 1)
+        self._prune(now)
 
 
 limiter = RateLimiter()
+MAX_STREAMS_PER_IP = 4
+_streams: dict[str, int] = {}
 
 
 def client_ip(req: Request) -> str:
+    """Client IP as seen by our proxy (Render): the RIGHT-most X-Forwarded-For entry.
+
+    Left-most entries are whatever the client chose to send, so trusting them would let anyone
+    dodge the per-IP limit by inventing a new address per request.
+    """
     fwd = req.headers.get("x-forwarded-for")
-    return fwd.split(",")[0].strip() if fwd else (req.client.host if req.client else "unknown")
+    if fwd:
+        return fwd.split(",")[-1].strip()
+    return req.client.host if req.client else "unknown"
 
 
 def runs(req: Request) -> RunManager:
@@ -123,8 +144,10 @@ async def public_config() -> dict:
             "max_tokens_per_run": settings.max_tokens_per_run,
             "max_verify_loops": settings.max_verify_loops,
         },
-        "limits": {"runs_per_ip_per_hour": settings.runs_per_ip_per_hour,
-                   "max_question_chars": settings.max_question_chars},
+        "limits": {
+            "runs_per_ip_per_hour": settings.runs_per_ip_per_hour,
+            "max_question_chars": settings.max_question_chars,
+        },
     }
 
 
@@ -176,14 +199,23 @@ async def approve_plan(run_id: str, body: PlanEdit, req: Request) -> RunSummary:
 async def run_events(run_id: str, req: Request):
     if await runs(req).get(run_id) is None:
         raise HTTPException(404, "run not found")
-    last = req.headers.get("last-event-id")
-    after = int(last) if last and last.isdigit() else int(req.query_params.get("after", -1))
+    last = req.headers.get("last-event-id") or req.query_params.get("after", "")
+    after = int(last) if last.isdigit() else -1
+    ip = client_ip(req)
+    if _streams.get(ip, 0) >= MAX_STREAMS_PER_IP:
+        raise HTTPException(429, "Too many open live streams from this IP")
+    _streams[ip] = _streams.get(ip, 0) + 1
 
     async def gen():
-        async for e in runs(req).subscribe(run_id, after):
-            if await req.is_disconnected():
-                break
-            yield {"id": str(e.seq), "event": "message", "data": json.dumps(e.model_dump(mode="json"))}
-        yield {"event": "end", "data": "{}"}
+        try:
+            async for e in runs(req).subscribe(run_id, after):
+                if await req.is_disconnected():
+                    break
+                yield {"id": str(e.seq), "event": "message", "data": json.dumps(e.model_dump(mode="json"))}
+            yield {"event": "end", "data": "{}"}
+        finally:
+            _streams[ip] -= 1
+            if _streams[ip] <= 0:
+                _streams.pop(ip, None)
 
     return EventSourceResponse(gen(), ping=15)

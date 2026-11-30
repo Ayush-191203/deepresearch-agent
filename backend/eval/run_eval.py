@@ -105,7 +105,7 @@ async def score(item: dict, res: dict, judge: OpenAICompatLLM) -> dict:
     for i in range(0, len(sents), 20):
         chunk = sents[i : i + 20]
         body = "\n\n".join(
-            f"<sentence index=\"{j}\">{s}\nCITED QUOTES:\n"
+            f'<sentence index="{j}">{s}\nCITED QUOTES:\n'
             + "\n".join(f"- [{n}] {q}" for n in nums for q in quotes.get(n, ["(missing source)"]))
             + "\n</sentence>"
             for j, (s, nums) in enumerate(chunk)
@@ -130,8 +130,9 @@ async def score(item: dict, res: dict, judge: OpenAICompatLLM) -> dict:
         "dropped_citations": rep.get("dropped_citations", 0),
         "extracted_claims": len(ev),
         "quotes_not_verbatim": sum(1 for e in ev if not e["quote_found"]),
-        "verifier_rejected": sum(1 for e in ev if e["quote_found"] and e["verdict"] == "unsupported"
-                                 and not e.get("duplicate")),
+        "verifier_rejected": sum(
+            1 for e in ev if e["quote_found"] and e["verdict"] == "unsupported" and not e.get("duplicate")
+        ),
         "critic_loops": loops,
         "sources_read": sum(1 for s in res["sources"].values() if s.get("fetched")),
         "sources_cited": len(rep["sources"]),
@@ -161,7 +162,8 @@ def aggregate(rows: list[dict], n_total: int) -> dict:
         "coverage_mean": round(statistics.mean(r["coverage"] for r in ok), 3) if ok else 0,
         "faithfulness_supported": round(sum(r["faith_supported"] for r in ok) / sent, 3),
         "faithfulness_supported_or_partial": round(
-            sum(r["faith_supported"] + r["faith_partial"] for r in ok) / sent, 3),
+            sum(r["faith_supported"] + r["faith_partial"] for r in ok) / sent, 3
+        ),
         "cited_sentence_ratio_mean": round(statistics.mean(r["cited_sentence_ratio"] for r in ok), 3) if ok else 0,
         "invalid_citations_removed": sum(r["dropped_citations"] for r in ok),
         "quotes_not_verbatim_rate": round(sum(r["quotes_not_verbatim"] for r in ok) / claims, 3),
@@ -252,10 +254,16 @@ async def main() -> None:
                 row = await score(item, res, judge)
             except Exception as e:  # recorded, never silently dropped
                 row = {"id": item["id"], "ok": False, "error": f"{type(e).__name__}: {e}", "cost_usd": 0}
-            print(f"[{time.time() - t0:5.0f}s] {item['id']:<20} "
-                  + (f"cov={row['coverage']:.2f} faith={row['faith_supported']}/{row['cited_sentences']} "
-                     f"${row['cost_usd']:.4f}" if row.get("ok") else f"FAILED {row.get('error', '')[:100]}"),
-                  flush=True)
+            print(
+                f"[{time.time() - t0:5.0f}s] {item['id']:<20} "
+                + (
+                    f"cov={row['coverage']:.2f} faith={row['faith_supported']}/{row['cited_sentences']} "
+                    f"${row['cost_usd']:.4f}"
+                    if row.get("ok")
+                    else f"FAILED {row.get('error', '')[:100]}"
+                ),
+                flush=True,
+            )
             return row
 
     fresh = {r["id"]: r for r in await asyncio.gather(*(one(i) for i in items))}
@@ -269,8 +277,9 @@ async def main() -> None:
         "judge": judge.s.llm_model,
         "search": "tavily" if s.tavily_api_key else "duckduckgo",
     }
-    (OUT / "latest.json").write_text(json.dumps({"meta": meta, "aggregate": agg, "rows": rows}, indent=1),
-                                     encoding="utf-8")
+    (OUT / "latest.json").write_text(
+        json.dumps({"meta": meta, "aggregate": agg, "rows": rows}, indent=1), encoding="utf-8"
+    )
     (OUT / "RESULTS.md").write_text(markdown(agg, meta, rows), encoding="utf-8")
     print(json.dumps(agg, indent=1))
 

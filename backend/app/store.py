@@ -30,7 +30,9 @@ class RunStore:
         await self._db.executescript(_SCHEMA)
         # runs interrupted by a restart can't continue: mark them failed (awaiting_approval can resume)
         await self._db.execute(
-            "UPDATE runs SET status='failed' WHERE status IN ('planning','researching','writing')"
+            "UPDATE runs SET status='failed', "
+            "data=json_set(data, '$.status', 'failed', '$.error', 'The server restarted during this run.') "
+            "WHERE status IN ('planning','researching','writing')"
         )
         await self._db.commit()
 
@@ -57,8 +59,6 @@ class RunStore:
 
     async def list(self, limit: int = 50) -> list[RunSummary]:
         assert self._db
-        async with self._db.execute(
-            "SELECT data FROM runs ORDER BY created_at DESC LIMIT ?", (limit,)
-        ) as cur:
+        async with self._db.execute("SELECT data FROM runs ORDER BY created_at DESC LIMIT ?", (limit,)) as cur:
             rows = await cur.fetchall()
         return [RunSummary.model_validate_json(r[0]) for r in rows]

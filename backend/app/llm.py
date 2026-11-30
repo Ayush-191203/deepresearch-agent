@@ -74,8 +74,13 @@ class OpenAICompatLLM:
         primary = (self.s.llm_base_url, self.s.llm_api_key, self.s.fast_model if fast else self.s.llm_model)
         eps = [primary]
         if self.s.llm_fallback_model and self.s.llm_fallback_model != primary[2]:
-            eps.append((self.s.llm_fallback_base_url or self.s.llm_base_url,
-                        self.s.llm_fallback_api_key or self.s.llm_api_key, self.s.llm_fallback_model))
+            eps.append(
+                (
+                    self.s.llm_fallback_base_url or self.s.llm_base_url,
+                    self.s.llm_fallback_api_key or self.s.llm_api_key,
+                    self.s.llm_fallback_model,
+                )
+            )
         return eps
 
     def _usage(self, data: dict | None, prompt: str, completion: str) -> Usage:
@@ -116,9 +121,7 @@ class OpenAICompatLLM:
             log.warning("llm_endpoint_failed", model=model)
         raise LLMError(f"all LLM endpoints failed: {last}")
 
-    async def complete_json(
-        self, system: str, user: str, schema: type[T], *, fast: bool = False
-    ) -> tuple[T, Usage]:
+    async def complete_json(self, system: str, user: str, schema: type[T], *, fast: bool = False) -> tuple[T, Usage]:
         schema_hint = json.dumps(schema.model_json_schema(), separators=(",", ":"))
         sys = f"{system}\n\nRespond with ONLY a JSON object matching this JSON Schema:\n{schema_hint}"
         messages = [{"role": "system", "content": sys}, {"role": "user", "content": user}]
